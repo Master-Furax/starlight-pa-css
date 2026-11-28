@@ -7016,9 +7016,9 @@ html body#modernbb #preview .sc-tl-row::after {
     box-shadow: 0 0 8px #ee5574 !important;
 }
 
-html body#modernbb .message-contenu-arte .sc-tl-card,
-html body#modernbb .postbody .sc-tl-card,
-html body#modernbb #preview .sc-tl-card {
+html body#modernbb .message-contenu-arte .sc-timeline .sc-tl-card,
+html body#modernbb .postbody .sc-timeline .sc-tl-card,
+html body#modernbb #preview .sc-timeline .sc-tl-card {
     display: flex !important;
     flex-direction: column !important;
     width: 100% !important;
@@ -7035,9 +7035,9 @@ html body#modernbb #preview .sc-tl-card {
     box-sizing: border-box !important;
 }
 
-html body#modernbb .message-contenu-arte .sc-tl-header,
-html body#modernbb .postbody .sc-tl-header,
-html body#modernbb #preview .sc-tl-header {
+html body#modernbb .message-contenu-arte .sc-timeline .sc-tl-header,
+html body#modernbb .postbody .sc-timeline .sc-tl-header,
+html body#modernbb #preview .sc-timeline .sc-tl-header {
     display: flex !important;
     flex-direction: column !important;
     align-items: stretch !important;
@@ -7049,9 +7049,9 @@ html body#modernbb #preview .sc-tl-header {
     margin: 0 0 8px 0 !important;
 }
 
-html body#modernbb .message-contenu-arte .sc-tl-header img,
-html body#modernbb .postbody .sc-tl-header img,
-html body#modernbb #preview .sc-tl-header img {
+html body#modernbb .message-contenu-arte .sc-timeline .sc-tl-header img,
+html body#modernbb .postbody .sc-timeline .sc-tl-header img,
+html body#modernbb #preview .sc-timeline .sc-tl-header img {
     display: block !important;
     width: calc(100% + 24px) !important;
     min-width: calc(100% + 24px) !important;
@@ -7064,9 +7064,9 @@ html body#modernbb #preview .sc-tl-header img {
     border-radius: 0 !important;
 }
 
-html body#modernbb .message-contenu-arte .sc-tl-date,
-html body#modernbb .postbody .sc-tl-date,
-html body#modernbb #preview .sc-tl-date {
+html body#modernbb .message-contenu-arte .sc-timeline .sc-tl-date,
+html body#modernbb .postbody .sc-timeline .sc-tl-date,
+html body#modernbb #preview .sc-timeline .sc-tl-date {
     display: block !important;
     width: 100% !important;
     font-family: 'Teko', sans-serif !important;
@@ -10956,13 +10956,25 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     color: #1f1d1a !important;
 }
 
-.sc-tab-wrap .sc-tab-panel {
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card {
+    padding: 16px 20px !important;
+    border-radius: 14px 0 !important;
+    background: #212126 !important;
+    color: #e8e2d7 !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tab-wrap .sc-tl-card {
+    background: #eae3d5 !important;
+    color: #28282b !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-panel {
     display: none !important;
 }
 
-.sc-tab-wrap #sc-tab-res:checked ~ .sc-panel-res,
-.sc-tab-wrap #sc-tab-ins:checked ~ .sc-panel-ins,
-.sc-tab-wrap #sc-tab-mis:checked ~ .sc-panel-mis {
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-panel-res,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-panel-ins,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-mis:checked ~ .sc-panel-mis {
     display: block !important;
 }
 
@@ -10989,6 +11001,7 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     font-weight: 700 !important;
     vertical-align: middle !important;
 }
+
 
 /* Correctif d'affichage du texte et des émojis dans les fiches .sc-tl-desc */
 html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-desc,
