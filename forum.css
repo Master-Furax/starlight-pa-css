@@ -11446,3 +11446,33 @@ html body#modernbb .sc-ls-theme-btn:hover {
     border-color: var(--jscouleur, #ffb01f) !important;
     color: var(--jscouleur, #ffb01f) !important;
 }
+/* Pastille lumineuse automatique sur les anciens boutons sans .txt-light */
+html body#modernbb .sc-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-cx-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-bt-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-admin-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-ls-theme-btn:not(:has(.txt-light))::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 9px !important;
+    height: 9px !important;
+    border-radius: 50% !important;
+    margin-right: 4px !important;
+    background: #f4efe6 !important;
+    border: 1.5px solid #e6c373 !important;
+    box-shadow: 0 0 6px #e6c373 !important;
+    flex-shrink: 0 !important;
+}
+
+/* Change la pastille en anthracite quand le mode clair/sombre est coché */
+html body#modernbb .sc-fiche-chk:checked + .sc-fiche .sc-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-fiche.sc-light-mode .sc-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-admin-doc.sc-light-mode .sc-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-codex-box:has(.sc-cx-theme-btn input:checked) .sc-cx-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-bottin-box:has(.sc-bt-theme-btn input:checked) .sc-bt-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-theme-btn:not(:has(.txt-light))::before,
+html body#modernbb .sc-liens-sheet:has(.sc-ls-theme-btn input:checked) .sc-ls-theme-btn:not(:has(.txt-light))::before {
+    background: #19191c !important;
+    border-color: #B7890B !important;
+    box-shadow: none !important;
+}
