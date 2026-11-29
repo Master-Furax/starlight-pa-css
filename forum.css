@@ -11068,3 +11068,334 @@ html body#modernbb .postbody .sc-admin-box .sc-admin-main-title {
     margin: 0 0 14px 0 !important;
 }
 
+/* ==========================================================================
+   TEMPS SIDÉRAL (.sc-time-box) & CODEX TERMINOLOGIQUE (.sc-lex-box)
+   ========================================================================== */
+.sc-time-box,
+.sc-lex-box {
+    display: block !important;
+    width: 100% !important;
+    max-width: 900px !important;
+    margin: 15px auto !important;
+    padding: 0 !important;
+    background: #28282b !important;
+    color: #e6e2d5 !important;
+    border: 1.5px solid #454549 !important;
+    border-top: 4px solid #d89b3c !important;
+    border-radius: 20px 0 !important;
+    overflow: hidden !important;
+    font-family: var(--textes, 'Roboto', sans-serif) !important;
+    font-size: 0 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55) !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+}
+
+.sc-time-box *, .sc-time-box *::before, .sc-time-box *::after,
+.sc-lex-box *, .sc-lex-box *::before, .sc-lex-box *::after { box-sizing: border-box !important; }
+.sc-time-box br, .sc-lex-box br { display: none !important; }
+.sc-time-box p br, .sc-lex-box p br { display: inline !important; }
+
+/* Barre supérieure & Bascule Crème / Anthracite */
+.sc-time-top, .sc-lex-top {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    padding: 10px 20px !important;
+    background: #1c1c1f !important;
+    border-bottom: 1px solid #3a3a42 !important;
+}
+
+.sc-time-theme, .sc-lex-theme {
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 4px 12px !important;
+    border-radius: 10px 0 !important;
+    background: #28282b !important;
+    color: #f4efe6 !important;
+    border: 1px solid #8e887d !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 15px !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    user-select: none !important;
+}
+.sc-time-theme input, .sc-time-theme .txt-dark,
+.sc-lex-theme input, .sc-lex-theme .txt-dark { display: none !important; }
+
+.sc-time-theme .txt-light::before, .sc-time-theme .txt-dark::before,
+.sc-lex-theme .txt-light::before, .sc-lex-theme .txt-dark::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 9px !important;
+    height: 9px !important;
+    border-radius: 50% !important;
+    margin-right: 7px !important;
+    vertical-align: middle !important;
+}
+.sc-time-theme .txt-light::before, .sc-lex-theme .txt-light::before {
+    background: #f4efe6 !important;
+    border: 1.5px solid #e6c373 !important;
+    box-shadow: 0 0 6px #e6c373 !important;
+}
+.sc-time-theme .txt-dark::before, .sc-lex-theme .txt-dark::before {
+    background: #19191c !important;
+    border: 1.5px solid #B7890B !important;
+}
+
+.sc-time-badge, .sc-lex-badge {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 15px !important;
+    letter-spacing: 1px !important;
+    color: #e6c373 !important;
+    background: rgba(216, 155, 60, 0.15) !important;
+    border: 1px solid rgba(216, 155, 60, 0.5) !important;
+    padding: 2px 12px !important;
+    border-radius: 10px 0 !important;
+}
+
+/* En-tête commun */
+.sc-time-header, .sc-lex-header {
+    padding: 22px 26px 18px !important;
+    background: linear-gradient(135deg, #2b292e 0%, #1c1c1f 100%) !important;
+    border-bottom: 3px solid #d89b3c !important;
+}
+.sc-time-kicker, .sc-lex-kicker {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px !important;
+    color: #e6c373 !important;
+    text-transform: uppercase !important;
+}
+.sc-time-title, .sc-lex-title {
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    line-height: 1.05 !important;
+    color: #f4efe6 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+}
+
+.sc-time-body, .sc-lex-body { padding: 20px 24px !important; }
+
+/* --- SPÉCIFIQUE SUJET 1 : LE TEMPS SUR L'ATRIUM --- */
+.sc-time-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    margin-bottom: 18px !important;
+}
+.sc-time-unit {
+    background: #d8d2c7 !important;
+    color: #19191c !important;
+    border: 1px solid #8e887d !important;
+    border-top: 3px solid #B7890B !important;
+    border-radius: 14px 0 !important;
+    padding: 14px 16px !important;
+    text-align: center !important;
+}
+.sc-time-val {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    color: #7c4d00 !important;
+    text-transform: uppercase !important;
+}
+.sc-time-lbl {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #19191c !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin: 3px 0 6px !important;
+}
+.sc-time-eq {
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    color: #3a3732 !important;
+    background: rgba(25, 25, 28, 0.08) !important;
+    padding: 4px 8px !important;
+    border-radius: 6px !important;
+}
+
+.sc-time-card {
+    background: #d8d2c7 !important;
+    color: #19191c !important;
+    border: 1px solid #8e887d !important;
+    border-left: 5px solid #B7890B !important;
+    border-radius: 0 14px !important;
+    padding: 16px 20px !important;
+    margin-bottom: 14px !important;
+}
+.sc-time-card:last-child { margin-bottom: 0 !important; }
+.sc-time-card h4 {
+    margin: 0 0 8px 0 !important;
+    padding: 0 0 4px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    color: #7c4d00 !important;
+    border-bottom: 1px solid rgba(25, 25, 28, 0.16) !important;
+}
+.sc-time-card p {
+    margin: 0 0 8px 0 !important;
+    font-size: 13.5px !important;
+    line-height: 1.55 !important;
+    color: #19191c !important;
+    text-align: justify !important;
+}
+.sc-time-card p:last-child { margin-bottom: 0 !important; }
+
+.sc-time-note {
+    margin-top: 10px !important;
+    padding: 10px 14px !important;
+    background: rgba(78, 56, 106, 0.14) !important;
+    border-left: 3px solid #6a3d9a !important;
+    border-radius: 0 8px !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    color: #2c1645 !important;
+}
+
+/* --- SPÉCIFIQUE SUJET 2 : LE CODEX (LEXIQUE À 6 ONGLETS) --- */
+.sc-lex-nav {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    width: 100% !important;
+    margin-bottom: 18px !important;
+}
+.sc-lex-tab {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    padding: 8px 10px !important;
+    border-radius: 10px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 15.5px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    background: #1c1c1f !important;
+    color: #b8b2a6 !important;
+    border: 1px solid #3c3c40 !important;
+    transition: all 0.2s ease !important;
+    user-select: none !important;
+}
+.sc-lex-tab input { display: none !important; }
+.sc-lex-tab:has(input:checked) {
+    background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
+    color: #ffffff !important;
+    border-color: #f4efe6 !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;
+}
+
+.sc-lex-page { display: none !important; }
+.sc-lex-box:has(#lex-t1:checked) .l-page-1,
+.sc-lex-box:has(#lex-t2:checked) .l-page-2,
+.sc-lex-box:has(#lex-t3:checked) .l-page-3,
+.sc-lex-box:has(#lex-t4:checked) .l-page-4,
+.sc-lex-box:has(#lex-t5:checked) .l-page-5,
+.sc-lex-box:has(#lex-t6:checked) .l-page-6 { display: block !important; }
+
+.sc-lex-item {
+    background: #d8d2c7 !important;
+    color: #19191c !important;
+    border-radius: 0 14px !important;
+    padding: 13px 18px !important;
+    margin-bottom: 10px !important;
+    border: 1px solid #8e887d !important;
+    border-left: 5px solid #B7890B !important;
+}
+.sc-lex-item:last-child { margin-bottom: 0 !important; }
+
+.sc-lex-term {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 0 0 5px 0 !important;
+    padding: 0 0 3px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 20.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    color: #7c4d00 !important;
+    border-bottom: 1px solid rgba(25, 25, 28, 0.16) !important;
+}
+.sc-lex-alias {
+    font-family: var(--textes, 'Roboto', sans-serif) !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    padding: 1px 8px !important;
+    border-radius: 6px 0 !important;
+    background: #19191c !important;
+    color: #e6c373 !important;
+    border: 1px solid #d89b3c !important;
+}
+.sc-lex-item p {
+    margin: 0 !important;
+    font-size: 13.5px !important;
+    line-height: 1.5 !important;
+    color: #19191c !important;
+    text-align: justify !important;
+}
+.sc-lex-patho {
+    margin-top: 8px !important;
+    padding: 7px 12px !important;
+    background: rgba(171, 7, 7, 0.12) !important;
+    border-left: 3px solid #ab0707 !important;
+    border-radius: 0 8px !important;
+    font-size: 12.8px !important;
+    line-height: 1.45 !important;
+    color: #5c0606 !important;
+}
+
+/* --- BASCULE MODE ANTHRACITE POUR LES DEUX FICHES --- */
+.sc-time-box:has(.sc-time-theme input:checked),
+.sc-lex-box:has(.sc-lex-theme input:checked) { background: #18181b !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-theme,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-theme { background: #d8d2c7 !important; color: #19191c !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-theme .txt-light,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-theme .txt-light { display: none !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-theme .txt-dark,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-theme .txt-dark { display: inline !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-unit,
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-card,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item {
+background: #212126 !important;
+color: #f4efe6 !important;
+border-color: #d89b3c !important;
+}
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-val,
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-card h4,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-term { color: #e6c373 !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-lbl,
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-card p,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item p { color: #e8e2d7 !important; }
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-eq {
+background: rgba(255, 255, 255, 0.08) !important;
+color: #b8b2a6 !important;
+}
+.sc-time-box:has(.sc-time-theme input:checked) .sc-time-note {
+background: rgba(140, 58, 207, 0.2) !important;
+color: #e0c3fc !important;
+}
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-patho {
+background: rgba(171, 7, 7, 0.22) !important;
+color: #ff9999 !important;
+}
