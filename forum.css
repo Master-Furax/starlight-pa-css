@@ -11501,3 +11501,24 @@ html body#modernbb .sc-admin-theme-btn input { display: none !important; }
 html body#modernbb .sc-admin-theme-btn .txt-dark { display: none !important; }
 html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-theme-btn .txt-light { display: none !important; }
 html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-theme-btn .txt-dark { display: inline !important; }
+
+/* Pastille lumineuse & sombre sur le Registre ArsTek (.sc-tech-theme-btn) */
+html body#modernbb .sc-tech-theme-btn .txt-light::before,
+html body#modernbb .sc-tech-theme-btn .txt-dark::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 9px !important;
+    height: 9px !important;
+    border-radius: 50% !important;
+    margin-right: 7px !important;
+    vertical-align: middle !important;
+}
+html body#modernbb .sc-tech-theme-btn .txt-light::before {
+    background: #f4efe6 !important;
+    border: 1.5px solid #e6c373 !important;
+    box-shadow: 0 0 6px #e6c373 !important;
+}
+html body#modernbb .sc-tech-theme-btn .txt-dark::before {
+    background: #19191c !important;
+    border: 1.5px solid #B7890B !important;
+}
