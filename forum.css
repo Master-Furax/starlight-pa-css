@@ -11640,3 +11640,24 @@ html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > em:first-ch
         grid-template-columns: 1fr !important;
     }
 }
+
+/* ==========================================================================
+   LIENS INTERACTIFS SUR LES PILULES DE LIEUX (.sc-bt-member)
+   ========================================================================== */
+html body#modernbb a.sc-bt-member,
+html body#modernbb .sc-bt-member a {
+    color: #f4efe6 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease !important;
+}
+
+html body#modernbb a.sc-bt-member:hover,
+html body#modernbb .sc-bt-member:has(a):hover {
+    background: var(--jscouleur, #d89b3c) !important;
+    color: #141416 !important;
+    transform: translateY(-1px) !important;
+}
+html body#modernbb .sc-bt-member:has(a):hover a {
+    color: #141416 !important;
+}
