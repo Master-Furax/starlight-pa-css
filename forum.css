@@ -11642,17 +11642,6 @@ html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > em:first-ch
 }
 
 /* ==========================================================================
-   LIENS INTERACTIFS SUR LES PILULES DE LIEUX (.sc-bt-member)
-   ========================================================================== */
-html body#modernbb a.sc-bt-member,
-html body#modernbb .sc-bt-member a {
-    color: #f4efe6 !important;
-    text-decoration: none !important;
-    cursor: pointer !important;
-    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease !important;
-}
-
-/* ==========================================================================
    HOVER DÉGRADÉ PRUNE-FUCHSIA-GOLD SUR LES LIENS DE LIEUX (.sc-bt-member)
    ========================================================================== */
 html body#modernbb a.sc-bt-member,
@@ -11683,4 +11672,3 @@ html body#modernbb .sc-bt-member:has(a):hover {
 html body#modernbb .sc-bt-member:has(a):hover a {
     color: #ffffff !important;
 }
-
