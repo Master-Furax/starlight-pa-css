@@ -11663,20 +11663,20 @@ html body#modernbb .sc-bt-member a {
 }
 
 html body#modernbb .sc-bt-member:has(a) {
-    border: 1.5px solid transparent !important;
+    border: 2px solid transparent !important;
     transition: all 0.25s ease !important;
 }
 
 html body#modernbb a.sc-bt-member:hover,
 html body#modernbb .sc-bt-member:has(a):hover {
     background-image:
-        linear-gradient(#1a181d, #1a181d),
-        linear-gradient(135deg, #581c87 0%, #d946ef 50%, #f3c678 100%) !important;
+        linear-gradient(135deg, #2b1838 0%, #241926 60%, #2e2518 100%),
+        linear-gradient(135deg, #7e22ce 0%, #e879f9 50%, #f3c678 100%) !important;
     background-origin: border-box !important;
     background-clip: padding-box, border-box !important;
-    border: 1.5px solid transparent !important;
+    border: 2px solid transparent !important;
     color: #ffffff !important;
-    box-shadow: 0 0 12px rgba(217, 70, 239, 0.4), 0 0 6px rgba(243, 198, 120, 0.3) !important;
+    box-shadow: 0 0 12px rgba(232, 121, 249, 0.45), 0 0 6px rgba(243, 198, 120, 0.35) !important;
     transform: translateY(-1px) !important;
 }
 
