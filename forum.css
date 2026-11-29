@@ -10288,7 +10288,7 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     background: #28282b !important;
     color: #e6e2d5 !important;
     border: 1.5px solid #B7890B !important;
-    border-top: 4px solid #ee5574 !important;
+    border-top: 4px solid #B7890B !important;
     border-radius: 20px 0 !important;
     overflow: hidden !important;
     font-family: var(--textes, 'Roboto', sans-serif) !important;
@@ -10395,7 +10395,7 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     background: #d8d2c7 !important;
     color: #19191c !important;
     border: 1.5px solid #B7890B !important;
-    border-left: 5px solid #ee5574 !important;
+    border-left: 5px solid #B7890B !important;
     border-radius: 0 16px !important;
     padding: 18px 22px !important;
     font-size: 13.5px !important;
