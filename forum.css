@@ -6762,15 +6762,14 @@ html body#modernbb .sc-admin-theme-btn .txt-dark::before {
     margin-right: 7px !important;
     vertical-align: middle !important;
 }
-html body#modernbb .sc-admin-theme-btn .txt-dark::before {
+html body#modernbb .sc-admin-theme-btn .txt-light::before {
     background: #f4efe6 !important;
     border: 1.5px solid #e6c373 !important;
     box-shadow: 0 0 6px #e6c373 !important;
 }
-html body#modernbb .sc-admin-theme-btn .txt-light::before {
+html body#modernbb .sc-admin-theme-btn .txt-dark::before {
     background: #19191c !important;
     border: 1.5px solid #B7890B !important;
-    box-shadow: none !important;
 }
 
 
