@@ -11476,3 +11476,8 @@ html body#modernbb .sc-liens-sheet:has(.sc-ls-theme-btn input:checked) .sc-ls-th
     border-color: #B7890B !important;
     box-shadow: none !important;
 }
+/* Bascule texte + pastille sur .sc-admin-theme-btn (Répertoires & Chronologie) */
+html body#modernbb .sc-admin-theme-btn input { display: none !important; }
+html body#modernbb .sc-admin-theme-btn .txt-dark { display: none !important; }
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-theme-btn .txt-light { display: none !important; }
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-theme-btn .txt-dark { display: inline !important; }
