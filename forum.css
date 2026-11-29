@@ -2087,4 +2087,447 @@ border-bottom: 1.5px solid var(--req-accent); display: flex; justify-content: sp
 .sc-req-grid { grid-template-columns: 1fr; }
 }
 
+/* ==========================================================================
+   28. FICHES ADMINISTRATIVES, CODEX, BOTTINS & CHRONOMÉTRIE
+   (.sc-admin-box, .sc-codex-box, .sc-bottin-box, .sc-time-box)
+   ========================================================================== */
+.sc-admin-box, .sc-codex-box, .sc-bottin-box, .sc-time-box {
+    --adm-accent: var(--jscouleur, #d89b3c);
+    --adm-bg: #1e1e20;
+    --adm-card: #141416;
+    --adm-cream: #e8e2d5;
+    --adm-muted: #b8b2a6;
+    --adm-border: rgba(216, 155, 60, 0.35);
 
+    width: 100%;
+    max-width: 780px;
+    margin: 20px auto;
+    background: var(--adm-bg) !important;
+    color: var(--adm-cream) !important;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    border: 1.5px solid #3a3a40 !important;
+    border-left: 4px solid var(--adm-accent) !important;
+    border-radius: 26px 0 26px 0 !important;
+    overflow: hidden !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.78) !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    transition: background 0.3s ease, color 0.3s ease !important;
+}
+
+/* Mode clair quand la case "Changer d'ambiance" est cochée */
+.sc-admin-box:has(input[type="checkbox"]:checked),
+.sc-codex-box:has(input[type="checkbox"]:checked),
+.sc-bottin-box:has(input[type="checkbox"]:checked),
+.sc-time-box:has(input[type="checkbox"]:checked) {
+    --adm-bg: #ebe5d8;
+    --adm-card: #dfd7c6;
+    --adm-cream: #19191c;
+    --adm-muted: #4a4843;
+    --adm-border: rgba(25, 25, 28, 0.25);
+}
+
+.sc-admin-box *, .sc-codex-box *, .sc-bottin-box *, .sc-time-box * {
+    box-sizing: border-box;
+}
+
+/* Barre supérieure + Bouton d'ambiance harmonisé */
+.sc-admin-topbar, .sc-cx-topbar, .sc-bt-topbar, .sc-time-top {
+    background: #141416 !important;
+    border-bottom: 1.5px solid var(--adm-accent) !important;
+    padding: 10px 20px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    color: #e8e2d5 !important;
+}
+
+.sc-admin-topbar label, .sc-cx-theme-btn, .sc-bt-theme-btn, .sc-time-top label {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    background: #222226 !important;
+    border: 1.5px solid var(--adm-accent) !important;
+    border-radius: 10px 0 10px 0 !important;
+    padding: 4px 12px !important;
+    color: var(--adm-accent) !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+}
+.sc-admin-topbar label:hover, .sc-cx-theme-btn:hover, .sc-bt-theme-btn:hover, .sc-time-top label:hover {
+    background: var(--adm-accent) !important;
+    color: #141416 !important;
+}
+.sc-admin-topbar input[type="checkbox"], .sc-cx-theme-btn input[type="checkbox"],
+.sc-bt-theme-btn input[type="checkbox"], .sc-time-top input[type="checkbox"] {
+    accent-color: var(--adm-accent) !important;
+    cursor: pointer !important;
+}
+
+.sc-bt-badge-top {
+    color: var(--adm-accent) !important;
+    font-weight: 700 !important;
+}
+
+/* En-têtes & Bannières */
+.sc-cx-header, .sc-time-header {
+    padding: 20px 24px 14px !important;
+    background: linear-gradient(125deg, #141416 0%, color-mix(in srgb, var(--adm-accent) 22%, #141416) 100%) !important;
+    border-bottom: 1px solid var(--adm-border) !important;
+    color: #e8e2d5 !important;
+}
+
+.sc-bt-banner {
+    width: 100% !important;
+    max-height: 240px !important;
+    overflow: hidden !important;
+    border-bottom: 1.5px solid var(--adm-accent) !important;
+}
+.sc-bt-banner img {
+    width: 100% !important;
+    height: 240px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.sc-time-kicker {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 15px !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+    color: var(--adm-accent) !important;
+    margin-bottom: 4px !important;
+}
+
+h1.sc-admin-main-title, .sc-cx-header h1, .sc-cx-header h2, .sc-bt-body h1, .sc-bt-body h2, h2.sc-time-title {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 38px !important;
+    font-weight: 700 !important;
+    line-height: 1.05 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.5px !important;
+    color: var(--adm-accent) !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5) !important;
+    margin: 0 !important;
+    padding: 18px 24px 12px !important;
+    border-bottom: 1px solid var(--adm-border) !important;
+}
+.sc-cx-header h1, .sc-cx-header h2, h2.sc-time-title {
+    padding: 0 !important;
+    border-bottom: none !important;
+    color: #ffffff !important;
+}
+
+/* Corps & Cartes internes */
+.sc-admin-box > *:not(.sc-admin-topbar):not(.sc-admin-main-title),
+.sc-cx-page, .sc-bt-body, .sc-time-body {
+    padding: 16px 24px !important;
+    color: var(--adm-cream) !important;
+}
+
+.sc-admin-card, .sc-tl-card {
+    background: var(--adm-card) !important;
+    border: 1px solid var(--adm-border) !important;
+    border-left: 3px solid var(--adm-accent) !important;
+    border-radius: 16px 0 16px 0 !important;
+    padding: 16px 18px !important;
+    margin: 14px 24px !important;
+    color: var(--adm-cream) !important;
+}
+
+/* Onglets de navigation Codex (.sc-cx-nav) */
+.sc-cx-nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    padding: 12px 24px !important;
+    background: #141416 !important;
+    border-bottom: 1px solid var(--adm-border) !important;
+}
+.sc-cx-nav label {
+    background: #222226 !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 10px 0 10px 0 !important;
+    padding: 5px 14px !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 15px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    color: #e8e2d5 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+.sc-cx-nav label:hover {
+    border-color: var(--adm-accent) !important;
+    color: var(--adm-accent) !important;
+}
+
+/* Gestion des onglets Codex par boutons radio */
+.sc-codex-box input[type="radio"] { display: none !important; }
+.sc-codex-box:has(#cx-tab1:checked) .sc-cx-page:not(.p-forge),
+.sc-codex-box:has(#cx-tab2:checked) .sc-cx-page:not(.p-sylve),
+.sc-codex-box:has(#cx-tab3:checked) .sc-cx-page:not(.p-phase),
+.sc-codex-box:has(#cx-tab4:checked) .sc-cx-page:not(.p-abysse),
+.sc-codex-box:has(#cx-tab5:checked) .sc-cx-page:not(.p-cimes) {
+    display: none !important;
+}
+
+/* Titres de sections internes & Tableaux */
+.sc-cx-page h3, .sc-bt-body h3, .sc-time-body h3 {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 25px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.2px !important;
+    color: var(--adm-accent) !important;
+    border-bottom: 1px solid var(--adm-border) !important;
+    padding-bottom: 4px !important;
+    margin: 18px 0 10px 0 !important;
+}
+
+.sc-admin-box table, .sc-codex-box table, .sc-bottin-box table, .sc-time-box table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    background: var(--adm-card) !important;
+    border: 1px solid var(--adm-border) !important;
+    border-radius: 14px 0 14px 0 !important;
+    overflow: hidden !important;
+    margin: 12px 0 !important;
+}
+.sc-admin-box th, .sc-codex-box th, .sc-bottin-box th, .sc-time-box th {
+    background: #141416 !important;
+    color: var(--adm-accent) !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    padding: 10px 14px !important;
+    border-bottom: 1px solid var(--adm-border) !important;
+}
+.sc-admin-box td, .sc-codex-box td, .sc-bottin-box td, .sc-time-box td {
+    padding: 9px 14px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: var(--adm-cream) !important;
+}
+
+/* ==========================================================================
+   29. FICHE DE PRÉSENTATION OFFICIELLE (.sc-fiche) & LECTEUR AUDIO
+   ========================================================================== */
+.sc-fiche-chk { display: none !important; }
+
+.sc-fiche {
+    --f-accent: #f3c678;
+    --f-bg: #1e1e20;
+    --f-card: #141416;
+    --f-cream: #e8e2d5;
+    --f-muted: #b8b2a6;
+    --f-border: rgba(216, 155, 60, 0.35);
+
+    width: 100% !important;
+    max-width: 780px !important;
+    margin: 22px auto !important;
+    background: var(--f-bg) !important;
+    color: var(--f-cream) !important;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    border: 1.5px solid #3a3a40 !important;
+    border-left: 4px solid var(--f-accent) !important;
+    border-radius: 26px 0 26px 0 !important;
+    overflow: hidden !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.78) !important;
+    box-sizing: border-box !important;
+    transition: background 0.3s ease, color 0.3s ease !important;
+}
+
+/* Couleurs dynamiques selon la classe ou le sélecteur de groupe */
+.sc-fiche.grp-umbra,        .sc-fiche:has(option[value="umbra"]:checked)        { --f-accent: #d8d2c7; }
+.sc-fiche.grp-tiamat,       .sc-fiche:has(option[value="tiamat"]:checked)       { --f-accent: #f3c678; }
+.sc-fiche.grp-synchronyste, .sc-fiche:has(option[value="synchronyste"]:checked) { --f-accent: #c084fc; }
+.sc-fiche.grp-ancre,        .sc-fiche:has(option[value="ancre"]:checked)        { --f-accent: #f472b6; }
+.sc-fiche.grp-harmoniseur,  .sc-fiche:has(option[value="harmoniseur"]:checked)  { --f-accent: #fb923c; }
+.sc-fiche.grp-asynchrone,   .sc-fiche:has(option[value="asynchrone"]:checked)   { --f-accent: #4ade80; }
+.sc-fiche.grp-insulaire,    .sc-fiche:has(option[value="insulaire"]:checked)    { --f-accent: #f87171; }
+.sc-fiche.grp-lesteur,      .sc-fiche:has(option[value="lesteur"]:checked)      { --f-accent: #38bdf8; }
+
+/* Bascule Mode Clair / Crème */
+.sc-fiche-chk:checked + .sc-fiche,
+.sc-fiche-chk:checked ~ .sc-fiche {
+    --f-bg: #ebe5d8;
+    --f-card: #dfd7c6;
+    --f-cream: #19191c;
+    --f-muted: #4a4843;
+    --f-border: rgba(25, 25, 28, 0.25);
+}
+
+.sc-fiche * { box-sizing: border-box; }
+.sc-fiche > br { display: none !important; }
+
+/* Barre supérieure : Ambiance, Sélecteur de Groupe & Mini-Lecteur */
+.sc-topbar {
+    background: #141416 !important;
+    border-bottom: 1.5px solid var(--f-accent) !important;
+    padding: 10px 20px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+}
+
+.sc-theme-btn, .sc-group-select {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    background: #222226 !important;
+    border: 1.5px solid var(--f-accent) !important;
+    border-radius: 10px 0 10px 0 !important;
+    padding: 5px 12px !important;
+    color: var(--f-accent) !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+}
+.sc-theme-btn:hover, .sc-group-select:hover {
+    background: var(--f-accent) !important;
+    color: #141416 !important;
+}
+.sc-group-select option {
+    background: #141416 !important;
+    color: #e8e2d5 !important;
+}
+
+/* Mini-lecteur audio intégré (.sc-pa-player) */
+.sc-pa-player {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: #222226 !important;
+    border: 1.5px solid var(--f-accent) !important;
+    border-radius: 12px 0 12px 0 !important;
+    padding: 4px 12px !important;
+}
+.sc-pa-btns {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+.sc-pa-circle {
+    position: relative !important;
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    background: var(--f-accent) !important;
+    color: #141416 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    overflow: hidden !important;
+}
+.sc-yt-crop {
+    position: absolute !important;
+    inset: 0 !important;
+    opacity: 0.01 !important;
+    overflow: hidden !important;
+}
+.sc-yt-crop iframe {
+    width: 120px !important;
+    height: 120px !important;
+    margin: -45px 0 0 -45px !important;
+}
+.sc-pa-track-info {
+    display: flex !important;
+    flex-direction: column !important;
+    line-height: 1.15 !important;
+}
+.sc-pa-track-title {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.8px !important;
+    text-transform: uppercase !important;
+    color: #ffffff !important;
+}
+.sc-pa-track-artist {
+    font-size: 11px !important;
+    color: var(--f-accent) !important;
+}
+
+/* Bannière & Nom du personnage */
+.sc-banner {
+    position: relative !important;
+    padding: 24px 28px !important;
+    background: linear-gradient(125deg, #141416 0%, color-mix(in srgb, var(--f-accent) 22%, #141416) 100%) !important;
+    border-bottom: 1.5px solid var(--f-accent) !important;
+    text-align: center !important;
+}
+.sc-banner img {
+    width: 100% !important;
+    max-width: 640px !important;
+    height: 250px !important;
+    object-fit: cover !important;
+    border-radius: 18px 0 18px 0 !important;
+    border: 2px solid var(--f-accent) !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.85) !important;
+    margin: 0 auto 14px !important;
+    display: block !important;
+}
+.sc-banner h1, .sc-banner h2, .sc-fiche-name {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 44px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    color: #ffffff !important;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9) !important;
+    margin: 0 !important;
+}
+
+/* Corps & Sections de la fiche */
+.sc-fiche-body, .sc-fiche-sec {
+    padding: 20px 26px !important;
+    color: var(--f-cream) !important;
+}
+.sc-fiche h2, .sc-fiche h3, .sc-fiche-sec-title {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.5px !important;
+    color: var(--f-accent) !important;
+    border-bottom: 1px solid var(--f-border) !important;
+    padding-bottom: 4px !important;
+    margin: 22px 26px 12px !important;
+}
+.sc-fiche-box, .sc-fiche-card {
+    background: var(--f-card) !important;
+    border: 1px solid var(--f-border) !important;
+    border-left: 3px solid var(--f-accent) !important;
+    border-radius: 16px 0 16px 0 !important;
+    padding: 16px 18px !important;
+    margin: 12px 26px !important;
+    text-align: justify !important;
+    color: var(--f-cream) !important;
+}
