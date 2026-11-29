@@ -11652,12 +11652,32 @@ html body#modernbb .sc-bt-member a {
     transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease !important;
 }
 
+/* ==========================================================================
+   HOVER DÉGRADÉ PRUNE-FUCHSIA-GOLD SUR LES LIENS DE LIEUX (.sc-bt-member)
+   ========================================================================== */
+html body#modernbb a.sc-bt-member,
+html body#modernbb .sc-bt-member a {
+    color: #f4efe6 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+}
+
+html body#modernbb .sc-bt-member:has(a) {
+    border: 1.5px solid transparent !important;
+    transition: all 0.25s ease !important;
+}
+
 html body#modernbb a.sc-bt-member:hover,
 html body#modernbb .sc-bt-member:has(a):hover {
-    background: var(--jscouleur, #d89b3c) !important;
-    color: #141416 !important;
+    background:
+        linear-gradient(#1a181d, #1a181d) padding-box,
+        linear-gradient(135deg, #581c87 0%, #d946ef 50%, #f3c678 100%) border-box !important;
+    border: 1.5px solid transparent !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 12px rgba(217, 70, 239, 0.35), 0 0 6px rgba(243, 198, 120, 0.25) !important;
     transform: translateY(-1px) !important;
 }
+
 html body#modernbb .sc-bt-member:has(a):hover a {
-    color: #141416 !important;
+    color: #ffffff !important;
 }
