@@ -11628,6 +11628,12 @@ html body#modernbb .sc-admin-box .sc-mission-item > div:first-child strong {
     margin-top: 5px !important;
 }
 
+/* Étire le texte d'introduction sur toute la largeur au-dessus de la grille 2x2 */
+html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > em:first-child {
+    grid-column: 1 / -1 !important;
+    margin-bottom: 4px !important;
+}
+
 /* Responsive mobile : 1 colonne sur petit écran */
 @media (max-width: 640px) {
     html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) {
