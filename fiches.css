@@ -4605,61 +4605,108 @@ border-top-color: #b5afa4 !important;
 .sc-med-box:has(.sc-med-theme input:checked) .sc-med-card p { color: #e8e2d7 !important; }
 
 /* ==========================================================================
-   ONGLETS D'INTRIGUES, QUÊTES & MISSIONS (.sc-tab-wrap)
+   ONGLETS D'INTRIGUES & MISSIONS (.sc-tab-wrap)
    ========================================================================== */
 .sc-tab-wrap {
-    margin: 12px 0 !important;
+    margin: 18px 0 22px 0 !important;
     font-size: 0 !important;
 }
-.sc-tab-wrap input[type="radio"] {
+
+.sc-tab-wrap input[type="radio"],
+.sc-tab-wrap input[type="checkbox"] {
     display: none !important;
 }
-.sc-tab-wrap label.sc-tab-btn {
-    display: inline-block !important;
-    padding: 5px 15px !important;
-    margin: 0 6px 10px 0 !important;
-    background: #19191c !important;
-    color: #d8d2c7 !important;
-    border: 1px solid #8e887d !important;
-    border-radius: 10px 0 !important;
+
+/* Barre des boutons centrée */
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-labels {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 14px !important;
+    margin: 0 0 14px 0 !important;
+}
+
+/* Boutons encadrés en Teko à coins biseautés */
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    flex: 0 1 auto !important;
+    min-width: 220px !important;
+    padding: 9px 22px !important;
+    background: #141416 !important;
+    color: #e6c373 !important;
+    border: 1.5px solid #d49b35 !important;
+    border-radius: 12px 0 !important;
     font-family: 'Teko', sans-serif !important;
-    font-size: 16.5px !important;
-    letter-spacing: 0.7px !important;
+    font-size: 19px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.9px !important;
+    line-height: 1.1 !important;
     text-transform: uppercase !important;
+    text-align: center !important;
     cursor: pointer !important;
-    transition: all 0.2s ease !important;
     user-select: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
+    transition: all 0.25s ease !important;
 }
-.sc-tab-wrap label.sc-tab-btn:hover {
-    border-color: #ffb01f !important;
-    color: #ffb01f !important;
-}
-.sc-tab-wrap input[type="radio"]:checked + label.sc-tab-btn {
-    background: linear-gradient(90deg, #4e386a 0%, #ee5574 50%, #ffb01f 100%) !important;
-    color: #f4efe6 !important;
+
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl:hover {
+    background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
+    color: #ffffff !important;
     border-color: #f4efe6 !important;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;
+    transform: translateY(-2px) !important;
 }
-.sc-tab-wrap .sc-tab-panel {
+
+/* Bouton actif (onglet ouvert) */
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-tab-labels label[for="sc-tab-res"],
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-tab-labels label[for="sc-tab-ins"],
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-mis:checked ~ .sc-tab-labels label[for="sc-tab-mis"] {
+    background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
+    color: #ffffff !important;
+    border-color: #f4efe6 !important;
+    box-shadow: 0 0 14px rgba(230, 195, 115, 0.4) !important;
+}
+
+/* Panneau de contenu fermé par défaut */
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-panel {
     display: none !important;
+    padding: 18px 22px !important;
+    margin: 0 !important;
+    border-radius: 14px 0 !important;
+    background: #212126 !important;
+    color: #e8e2d7 !important;
+    border: 1px solid #3a3a42 !important;
+    border-top: 3px solid #d49b35 !important;
     font-size: 13.5px !important;
-    line-height: 1.55 !important;
-    padding: 14px 18px !important;
-    background: #e2dcd0 !important;
+    line-height: 1.65 !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Mode clair quand Changer d'ambiance est activé */
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tab-wrap .sc-tab-panel,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tab-wrap .sc-tab-panel {
+    background: #eae3d5 !important;
     color: #19191c !important;
-    border: 1px solid #8e887d !important;
-    border-left: 4px solid #ee5574 !important;
-    border-radius: 0 14px !important;
+    border-color: rgba(142, 136, 125, 0.45) !important;
+    border-top: 3px solid #d49b35 !important;
 }
-.sc-tab-wrap .sc-tab-panel br {
-    display: inline !important;
-}
-.sc-tab-wrap #sc-t1:checked ~ .sc-panel-1,
-.sc-tab-wrap #sc-t2:checked ~ .sc-panel-2,
-.sc-tab-wrap #sc-t3:checked ~ .sc-panel-3,
-.sc-tab-wrap #sc-t4:checked ~ .sc-panel-4 {
+
+/* Ouverture au clic */
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-panel-res,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-panel-ins,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-mis:checked ~ .sc-panel-mis {
     display: block !important;
 }
+
+/* Correctif d'affichage du texte et des émojis dans les fiches .sc-tl-desc */
+html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-desc,
+html body#modernbb .postbody .sc-admin-box .sc-tl-desc {
+    display: block !important;
+}
+
 
 /* ==========================================================================
    DOSSIER D'ÉVALUATION DES GROUPES (.sc-grp-card) — 2 COLONNES + THÈME
