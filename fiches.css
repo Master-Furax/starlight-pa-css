@@ -5842,4 +5842,31 @@ color: #19191c !important;
 .sc-time-box:has(.sc-time-theme input:checked) .sc-time-cal-lbl { color: #e6c373 !important; }
 
 
+/* ==========================================================================
+   CORRECTIF ÉPISODE 0 : ZÉRO SCROLLBAR INTERNE & TIROIRS FERMÉS PAR DÉFAUT
+   ========================================================================== */
+html body#modernbb .sc-admin-box .sc-tl-card,
+html body#modernbb .sc-admin-box .sc-tl-card[style] {
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+}
 
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card.sc-tab-panel {
+    display: none !important;
+    margin-top: 12px !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-tl-card.sc-panel-res,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-tl-card.sc-panel-ins,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-mis:checked ~ .sc-tl-card.sc-panel-mis {
+    display: block !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tl-card,
+html body#modernbb .sc-admin-box .sc-tl-card[style],
+html body#modernbb .sc-admin-box .sc-tl-desc {
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+}
