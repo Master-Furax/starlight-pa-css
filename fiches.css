@@ -2792,7 +2792,6 @@ html body#modernbb .arstek-msg > br:first-child {
   white-space: nowrap !important;
 }
 
-
 .sc-bt-sec-desc {
   font-size: 12.5px !important;
   font-style: italic !important;
@@ -2856,16 +2855,68 @@ html body#modernbb .arstek-msg > br:first-child {
   margin-right: 4px !important;
 }
 
-.sc-bt-member {
+html body#modernbb .message-contenu-arte .sc-bt-member,
+html body#modernbb .sc-bottin-box .sc-bt-member {
   display: inline-flex !important;
   align-items: center !important;
-  padding: 2px 10px !important;
-  border-radius: 12px !important;
+  padding: 4px 14px !important;
+  border-radius: 14px !important;
   font-size: 11.5px !important;
   font-weight: 700 !important;
-  color: #ffffff !important;
-  background: #4a4742 !important;
+  color: #f4efe6 !important;
+  background: #2b2927 !important;
+  border: 2px solid #59554e !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, background 0.25s ease !important;
 }
+
+html body#modernbb .message-contenu-arte a.sc-bt-member,
+html body#modernbb .message-contenu-arte .sc-bt-member a,
+html body#modernbb .sc-bottin-box a.sc-bt-member,
+html body#modernbb .sc-bottin-box .sc-bt-member a {
+  color: #f4efe6 !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+/* Effet Hover : dégradé intérieur + bordure lumineuse Prune -> Rose -> Or (captures 6 & 7) */
+html body#modernbb .message-contenu-arte a.sc-bt-member:hover,
+html body#modernbb .message-contenu-arte .sc-bt-member:hover,
+html body#modernbb .message-contenu-arte .sc-bt-member:has(a:hover),
+html body#modernbb .sc-bottin-box a.sc-bt-member:hover,
+html body#modernbb .sc-bottin-box .sc-bt-member:hover,
+html body#modernbb .sc-bottin-box .sc-bt-member:has(a:hover) {
+  background-image:
+    linear-gradient(135deg, rgb(43, 24, 56) 0%, rgb(36, 25, 38) 60%, rgb(46, 37, 24) 100%),
+    linear-gradient(135deg, rgb(126, 34, 206) 0%, rgb(232, 121, 249) 50%, rgb(243, 198, 120) 100%) !important;
+  background-origin: border-box !important;
+  background-clip: padding-box, border-box !important;
+  border: 2px solid transparent !important;
+  color: #ffffff !important;
+  box-shadow: rgba(232, 121, 249, 0.45) 0px 4px 12px, rgba(243, 198, 120, 0.35) 0px 0px 0px 1px !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Variante Hover encore plus contrastée en Mode Clair */
+html body#modernbb .sc-bottin-box:has(.sc-bt-theme-btn input:checked) a.sc-bt-member:hover,
+html body#modernbb .sc-bottin-box:has(.sc-bt-theme-btn input:checked) .sc-bt-member:hover,
+html body#modernbb .sc-bottin-box:has(.sc-bt-theme-btn input:checked) .sc-bt-member:has(a:hover) {
+  background-image:
+    linear-gradient(135deg, rgb(39, 21, 51) 0%, rgb(28, 24, 32) 55%, rgb(43, 33, 20) 100%),
+    linear-gradient(135deg, rgb(88, 28, 135) 0%, rgb(192, 38, 211) 50%, rgb(217, 119, 6) 100%) !important;
+  box-shadow: rgba(88, 28, 135, 0.35) 0px 4px 10px, rgba(192, 38, 211, 0.45) 0px 0px 0px 1px !important;
+}
+
+html body#modernbb .message-contenu-arte a.sc-bt-member:hover,
+html body#modernbb .message-contenu-arte .sc-bt-member:hover a,
+html body#modernbb .sc-bottin-box a.sc-bt-member:hover,
+html body#modernbb .sc-bottin-box .sc-bt-member:hover a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
 
 .sc-bt-member.grp-umbra { background: #7C828D !important; }
 .sc-bt-member.grp-tiamat { background: #B7890B !important; }
@@ -5372,6 +5423,38 @@ html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-badg
     color: #5ce6a1 !important;
 }
 
+/* Grille 2 par 2 pour les missions dans le Tableau des Missions */
+html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > em:first-child {
+    grid-column: 1 / -1 !important;
+    margin-bottom: 4px !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > br {
+    display: none !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) .sc-mission-item {
+    margin: 0 !important;
+    height: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Bandeaux d'alerte A.S.T.R.A. (haut & bas de l'Épisode 0) en teinte sombre d'alerte en Mode Sombre */
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) > div[style],
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) > div[style],
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card + div[style],
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card + div[style] {
+    background: rgba(171, 7, 7, 0.16) !important;
+    background-color: rgba(171, 7, 7, 0.16) !important;
+    color: #f4efe6 !important;
+    border-color: rgba(238, 85, 116, 0.55) !important;
+}
 
 /* ==========================================================================
 CHRONOMÉTRIE SIDÉRALE & TEMPORALITÉ (.sc-time-box)
