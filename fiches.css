@@ -4540,7 +4540,7 @@ border-top-color: #b5afa4 !important;
 .sc-med-box .sc-med-card.psi h4 { color: #67269e !important; }
 .sc-med-box .sc-med-card p { margin: 0 0 8px 0 !important; font-size: 13.5px !important; line-height: 1.55 !important; color: #19191c !important; }
 .sc-med-box .sc-med-card p:last-child { margin-bottom: 0 !important; }
-.sc-med-box .sc-med-tag { display: inline-block !important; padding: 1px 8px !important; margin-right: 6px !important; border-radius: 6px 0 !important; font-family: 'Teko', sans-serif !important; font-size: 14px !important; letter-spacing: 0.6px !important; text-transform: uppercase !important; background: #19191c !important; color: #ffb01f !important; }
+.sc-med-box .sc-med-tag { display: inline-block !important; padding: 1px 8px !important; margin-right: 6px !important; border-radius: 6px 0 !important; font-family: 'Teko', sans-serif !important; font-size: 14px !important; letter-spacing: 0.6px !important; text-transform: uppercase !important; background: #19191c !important; color: #e6c373 !important; border: 1px solid #e6c373 !important; }
 
 .sc-med-box:has(.sc-med-theme input:checked) { background: #18181b !important; }
 .sc-med-box:has(.sc-med-theme input:checked) .sc-med-theme { background: #d8d2c7 !important; color: #19191c !important; }
@@ -5182,112 +5182,196 @@ html body#modernbb .sc-welcome-mp a.sc-wm-btn:hover {
 
 /* 1. .sc-admin-box (Intrigues Épisode 0, Tableau des missions, Dossiers A.S.T.R.A.) */
 .sc-admin-box {
---adm-col: #ffb01f;
-width: 100% !important;
-max-width: 860px !important;
-margin: 18px auto !important;
-background: #28282b !important;
-color: #e6e2d5 !important;
-border: 1.5px solid #454549 !important;
-border-top: 4px solid var(--adm-col) !important;
-border-radius: 20px 0 !important;
-overflow: hidden !important;
-font-family: var(--textes, 'Roboto', sans-serif) !important;
-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55) !important;
-box-sizing: border-box !important;
+    --adm-col: #e6c373;
+    width: 100% !important;
+    max-width: 860px !important;
+    margin: 18px auto !important;
+    background: #19191c !important;
+    color: #e6e2d5 !important;
+    border: 1.5px solid #8e887d !important;
+    border-top: 4px solid var(--adm-col) !important;
+    border-radius: 20px 0 !important;
+    padding: 24px !important;
+    overflow: hidden !important;
+    font-family: var(--textes, 'Roboto', sans-serif) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65) !important;
+    box-sizing: border-box !important;
 }
-.sc-admin-box > br,
-.sc-admin-topbar br { display: none !important; }
+
+.sc-admin-box br { display: none !important; }
+.sc-admin-box .sc-tl-desc br,
+.sc-admin-box .sc-mission-item br,
+.sc-admin-box .sc-tab-panel br { display: inline !important; }
+
 .sc-admin-topbar {
-display: flex !important;
-justify-content: space-between !important;
-align-items: center !important;
-flex-wrap: wrap !important;
-gap: 10px !important;
-padding: 10px 20px !important;
-background: #1c1c1f !important;
-border-bottom: 1px solid #3a3a42 !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    margin-bottom: 16px !important;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid rgba(142, 136, 125, 0.3) !important;
 }
+
 .sc-admin-badge {
-font-family: 'Teko', sans-serif !important;
-font-size: 16px !important;
-font-weight: 700 !important;
-letter-spacing: 1px !important;
-text-transform: uppercase !important;
-padding: 2px 14px !important;
-border-radius: 8px 0 !important;
-background: rgba(255, 176, 31, 0.14) !important;
-color: #ffb01f !important;
-border: 1px solid rgba(255, 176, 31, 0.45) !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    padding: 2px 14px !important;
+    border-radius: 8px 0 !important;
+    background: rgba(230, 195, 115, 0.14) !important;
+    color: #e6c373 !important;
+    border: 1px solid rgba(230, 195, 115, 0.45) !important;
 }
+
 .sc-admin-main-title {
-margin: 0 !important;
-padding: 18px 24px !important;
-background: linear-gradient(90deg, #4e386a 0%, #ee5574 50%, #ffb01f 100%) !important;
-border-bottom: 2px solid #f4efe6 !important;
-font-family: 'Teko', sans-serif !important;
-font-size: 32px !important;
-font-weight: 700 !important;
-line-height: 1.05 !important;
-letter-spacing: 1.2px !important;
-text-transform: uppercase !important;
-color: #ffffff !important;
-text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85) !important;
+    display: block !important;
+    margin: 0 0 18px 0 !important;
+    padding: 8px 20px !important;
+    background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
+    border: 1px solid rgba(244, 239, 230, 0.45) !important;
+    border-radius: 16px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 500 !important;
+    line-height: 1.1 !important;
+    letter-spacing: 1.3px !important;
+    text-transform: uppercase !important;
+    color: #f4efe6 !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.85) !important;
 }
-.sc-admin-box .sc-tl-card {
-background: #d8d2c7 !important;
-color: #19191c !important;
-border: 1px solid #8e887d !important;
-border-left: 5px solid #d49b35 !important;
-border-radius: 0 14px !important;
-padding: 16px 20px !important;
-margin: 16px 24px !important;
-font-size: 13.5px !important;
-line-height: 1.6 !important;
-text-align: justify !important;
+
+/* Cartes internes d'Intrigue / Tableau des missions (Sombres par défaut) */
+html body#modernbb .sc-admin-box .sc-tl-card,
+html body#modernbb .sc-admin-box .sc-tl-card[style] {
+    background: #212126 !important;
+    background-color: #212126 !important;
+    color: #e8e2d7 !important;
+    border: 1px solid #3a3a42 !important;
+    border-top: 3px solid #d49b35 !important;
+    border-radius: 14px 0 !important;
+    padding: 16px 20px !important;
+    margin: 0 0 16px 0 !important;
+    font-size: 13.5px !important;
+    line-height: 1.6 !important;
+    text-align: justify !important;
 }
-html body#modernbb .sc-admin-box .sc-tl-header,
-.sc-admin-box .sc-tl-card h3,
-.sc-admin-box .sc-tl-card h4 {
-margin: 0 0 8px 0 !important;
-padding: 0 0 4px 0 !important;
-font-family: 'Teko', sans-serif !important;
-font-size: 23px !important;
-font-weight: 700 !important;
-line-height: 1.15 !important;
-text-transform: uppercase !important;
-letter-spacing: 0.7px !important;
-color: #7c4d00 !important;
-border-bottom: 1.5px solid rgba(183, 137, 11, 0.35) !important;
+html body#modernbb .sc-admin-box .sc-tl-card:last-child { margin-bottom: 0 !important; }
+
+html body#modernbb .sc-admin-box .sc-tl-header {
+    margin: 0 0 10px 0 !important;
+    padding: 0 0 5px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 22px !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+    color: #e6c373 !important;
+    border-bottom: 1px solid rgba(230, 195, 115, 0.3) !important;
 }
-/* Mode Sombre sur .sc-admin-box (écrase les style="" en dur dans le HTML) */
-html body#modernbb .sc-admin-box.sc-light-mode,
+
+html body#modernbb .sc-admin-box .sc-tl-desc {
+    color: #e8e2d7 !important;
+}
+
+/* Cartes individuelles des missions (.sc-mission-item) */
+html body#modernbb .sc-mission-item {
+    background: #18181c !important;
+    color: #e8e2d7 !important;
+    border: 1px solid #3a3a42 !important;
+    border-left: 4px solid #e6c373 !important;
+    border-radius: 12px 0 !important;
+    padding: 12px 16px !important;
+    margin: 10px 0 !important;
+    font-size: 13px !important;
+    line-height: 1.55 !important;
+}
+
+html body#modernbb .sc-mission-item strong {
+    color: #e6c373 !important;
+}
+
+/* Badges de statut de mission (OUVERTE / EN COURS / FERMÉE) */
+html body#modernbb .sc-badge-open,
+html body#modernbb .sc-badge-prog,
+html body#modernbb .sc-badge-closed {
+    display: inline-block !important;
+    padding: 1px 9px !important;
+    margin-right: 8px !important;
+    border-radius: 6px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 14.5px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.7px !important;
+    text-transform: uppercase !important;
+}
+
+html body#modernbb .sc-badge-open {
+    background: rgba(42, 145, 94, 0.22) !important;
+    color: #5ce6a1 !important;
+    border: 1px solid #2A915E !important;
+}
+
+html body#modernbb .sc-badge-prog {
+    background: rgba(230, 195, 115, 0.2) !important;
+    color: #e6c373 !important;
+    border: 1px solid #e6c373 !important;
+}
+
+html body#modernbb .sc-badge-closed {
+    background: rgba(171, 7, 7, 0.22) !important;
+    color: #ff7a7a !important;
+    border: 1px solid #AB0707 !important;
+}
+
+/* Bascule Mode Clair (quand on coche Changer d'ambiance sur .sc-admin-box) */
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked),
 html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) {
-background: #161619 !important;
-color: #e8e2d7 !important;
+    background: #28282b !important;
 }
-html body#modernbb .sc-admin-box.sc-light-mode > div[style],
-html body#modernbb .sc-admin-box.sc-light-mode .sc-tl-card,
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) > div[style],
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card,
 html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card {
-background: #212126 !important;
-background-color: #212126 !important;
-color: #e8e2d7 !important;
-border-color: #d49b35 !important;
+    background: #eae3d5 !important;
+    background-color: #eae3d5 !important;
+    color: #19191c !important;
+    border-color: rgba(142, 136, 125, 0.45) !important;
 }
-html body#modernbb .sc-admin-box.sc-light-mode .sc-tl-header,
-html body#modernbb .sc-admin-box.sc-light-mode .sc-tl-card h3,
-html body#modernbb .sc-admin-box.sc-light-mode .sc-tl-card h4,
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-header,
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card h3,
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card h4 {
-color: #ffb01f !important;
-border-bottom-color: rgba(255, 176, 31, 0.35) !important;
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-header,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-header {
+    color: #8a5a00 !important;
+    border-bottom-color: rgba(138, 90, 0, 0.25) !important;
 }
-html body#modernbb .sc-admin-box.sc-light-mode .sc-tl-desc,
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-desc,
 html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-desc {
-color: #e8e2d7 !important;
+    color: #19191c !important;
 }
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item {
+    background: #dfd8ca !important;
+    color: #19191c !important;
+    border-color: #b5afa4 !important;
+    border-left-color: #ae820d !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item strong,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item strong {
+    color: #8a5a00 !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-badge-open,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-badge-open {
+    background: #19191c !important;
+    color: #5ce6a1 !important;
+}
+
 
 /* ==========================================================================
 CHRONOMÉTRIE SIDÉRALE & TEMPORALITÉ (.sc-time-box)
