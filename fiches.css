@@ -2769,10 +2769,10 @@ html body#modernbb .arstek-msg > br:first-child {
 
 .sc-bt-sec-title {
   margin: 0 !important;
-  font-size: 15px !important;
+  font-size: 14px !important;
   font-weight: 800 !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.8px !important;
+  letter-spacing: 0.4px !important;
   color: var(--sec-col) !important;
   min-width: 0 !important;
   flex: 1 1 auto !important;
@@ -5427,7 +5427,7 @@ html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-badg
 html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px !important;
+    gap: 14px !important;
 }
 
 html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > em:first-child {
@@ -5442,18 +5442,59 @@ html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) > br {
 html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) .sc-mission-item {
     margin: 0 !important;
     height: 100% !important;
+    padding: 14px 16px !important;
     box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
 }
 
-/* Bandeaux d'alerte A.S.T.R.A. (haut & bas de l'Épisode 0) en teinte sombre d'alerte en Mode Sombre */
-html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) > div[style],
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) > div[style],
-html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card + div[style],
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card + div[style] {
+/* Titre mis en valeur dans chaque carte de mission (01. La Spirale, 02. Chasse...) */
+html body#modernbb .sc-mission-item > strong:first-of-type {
+    display: inline-block !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    color: #e6c373 !important;
+    border-bottom: 1px solid rgba(230, 195, 115, 0.25) !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 4px !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item > strong:first-of-type,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item > strong:first-of-type {
+    color: #8a5a00 !important;
+    border-bottom-color: rgba(138, 90, 0, 0.25) !important;
+}
+
+/* Bandeaux d'alerte A.S.T.R.A. (haut & bas de l'Épisode 0) : style alerte sombre dans LES DEUX MODES, sans jamais toucher .sc-tl-card */
+html body#modernbb .sc-admin-box > div[style]:not(.sc-tl-card):not(.sc-admin-topbar),
+html body#modernbb .sc-admin-box .sc-tl-card + div[style]:not(.sc-tl-card) {
     background: rgba(171, 7, 7, 0.16) !important;
     background-color: rgba(171, 7, 7, 0.16) !important;
     color: #f4efe6 !important;
-    border-color: rgba(238, 85, 116, 0.55) !important;
+    border: 1.5px solid rgba(238, 85, 116, 0.55) !important;
+    border-radius: 12px 0 !important;
+    padding: 12px 16px !important;
+}
+
+/* Formulaire de Demande d'Affectation : retrouve son cadre propre (non alerte) */
+html body#modernbb .sc-admin-box .sc-tl-card[style] {
+    background: #212126 !important;
+    background-color: #212126 !important;
+    color: #e8e2d7 !important;
+    border: 1px solid #3a3a42 !important;
+    border-top: 3px solid #d49b35 !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card[style],
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-card[style] {
+    background: #eae3d5 !important;
+    background-color: #eae3d5 !important;
+    color: #19191c !important;
+    border-color: rgba(142, 136, 125, 0.45) !important;
 }
 
 /* ==========================================================================
