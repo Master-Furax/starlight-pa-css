@@ -5163,7 +5163,7 @@ html body#modernbb .sc-ic-theme:has(input:checked)::before,
 html body#modernbb .sc-part-theme-btn:has(input:checked)::before,
 html body#modernbb .arstek-theme-btn:has(input:checked)::before,
 html body#modernbb .sc-fiche:has(#sc-fiche-mode:checked) .sc-theme-btn::before {
-    background: transparent !important;
+    background: #000000c7 !important;
     border-color: #9c6500 !important;
     box-shadow: none !important;
 }
