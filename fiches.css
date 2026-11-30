@@ -5117,11 +5117,12 @@ html body#modernbb .arstek-theme-btn::before {
     width: 8px !important;
     height: 8px !important;
     border-radius: 50% !important;
-    background: #ffb01f !important;
-    border: 1.5px solid #ffb01f !important;
-    box-shadow: 0 0 8px #ffb01f !important;
+    background: #fadca6 !important;
+    border: 1.5px solid #e6c373 !important;
+    box-shadow: 0 0 8px #e6c373 !important;
     flex-shrink: 0 !important;
     transition: all 0.2s ease !important;
+   
 }
 
 /* État coché / mode crème : bouton clair & pastille creuse */
