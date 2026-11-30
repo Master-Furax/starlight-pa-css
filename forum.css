@@ -9173,6 +9173,15 @@ border-top-color: #b5afa4 !important;
   margin-bottom: 8px !important;
 }
 
+.sc-codex-box,
+.sc-cx-page,
+.sc-cx-grid,
+.sc-cx-mob-card {
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
 .sc-cx-pill {
   font-size: 10px !important;
   font-weight: 800 !important;
@@ -9182,6 +9191,8 @@ border-top-color: #b5afa4 !important;
   background: rgba(255, 255, 255, 0.08) !important;
   color: #eae3d5 !important;
   border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  white-space: normal !important;
+  word-break: break-word !important;
 }
 
 .sc-cx-pill.p-primordial { background: var(--bx-col) !important; color: #ffffff !important; border: none !important; }
