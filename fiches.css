@@ -1023,7 +1023,7 @@ html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-topbar 
 border-bottom-color: rgba(142, 136, 125, 0.35) !important;
 }
 
-html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-badge { color: #c97b00 !important; }
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-admin-badge { color: #f3c885 !important; }
 html body#modernbb .message-contenu-arte .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card,
 html body#modernbb .postbody .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card,
 html body#modernbb #preview .sc-admin-box:has(.sc-admin-toggle:checked) .sc-tl-card {
@@ -5273,7 +5273,7 @@ html body#modernbb .sc-welcome-mp a.sc-wm-btn:hover {
     text-transform: uppercase !important;
     padding: 2px 14px !important;
     border-radius: 8px 0 !important;
-    background: rgba(230, 195, 115, 0.14) !important;
+    background: rgb(230 195 115 / 14%) !important;
     color: #e6c373 !important;
     border: 1px solid rgba(230, 195, 115, 0.45) !important;
 }
