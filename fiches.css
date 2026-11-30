@@ -5450,34 +5450,72 @@ html body#modernbb .sc-admin-box .sc-tl-desc:has(.sc-mission-item) .sc-mission-i
 }
 
 /* Titre mis en valeur dans chaque carte de mission (01. La Spirale, 02. Chasse...) */
-html body#modernbb .sc-mission-item > strong:first-of-type {
-    display: inline-block !important;
+html body#modernbb .sc-mission-item > div:first-child {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding-bottom: 6px !important;
+    margin-bottom: 6px !important;
+    border-bottom: 1px solid rgba(230, 195, 115, 0.28) !important;
+}
+
+html body#modernbb .sc-mission-item > div:first-child strong {
     font-family: 'Teko', sans-serif !important;
-    font-size: 19px !important;
+    font-size: 20px !important;
     font-weight: 500 !important;
+    line-height: 1.1 !important;
     letter-spacing: 0.6px !important;
     text-transform: uppercase !important;
     color: #e6c373 !important;
-    border-bottom: 1px solid rgba(230, 195, 115, 0.25) !important;
-    padding-bottom: 4px !important;
-    margin-bottom: 4px !important;
 }
 
-html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item > strong:first-of-type,
-html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item > strong:first-of-type {
-    color: #8a5a00 !important;
+html body#modernbb .sc-mission-item > div:first-child em {
+    font-size: 12px !important;
+    color: #b5afa4 !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item > div:first-child,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item > div:first-child {
     border-bottom-color: rgba(138, 90, 0, 0.25) !important;
 }
 
-/* Bandeaux d'alerte A.S.T.R.A. (haut & bas de l'Épisode 0) : style alerte sombre dans LES DEUX MODES, sans jamais toucher .sc-tl-card */
-html body#modernbb .sc-admin-box > div[style]:not(.sc-tl-card):not(.sc-admin-topbar),
-html body#modernbb .sc-admin-box .sc-tl-card + div[style]:not(.sc-tl-card) {
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item > div:first-child strong,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item > div:first-child strong {
+    color: #8a5a00 !important;
+}
+
+html body#modernbb .sc-admin-box:has(.sc-admin-toggle:checked) .sc-mission-item > div:first-child em,
+html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-mission-item > div:first-child em {
+    color: #59554e !important;
+}
+
+/* Bandeaux d'alerte A.S.T.R.A. (haut & bas de l'Épisode 0) : exclut .sc-tab-wrap ! */
+html body#modernbb .sc-admin-box > div[style]:not(.sc-tl-card):not(.sc-admin-topbar):not(.sc-tab-wrap),
+html body#modernbb .sc-admin-box .sc-tl-card + div[style]:not(.sc-tl-card):not(.sc-tab-wrap) {
     background: rgba(171, 7, 7, 0.16) !important;
     background-color: rgba(171, 7, 7, 0.16) !important;
     color: #f4efe6 !important;
     border: 1.5px solid rgba(238, 85, 116, 0.55) !important;
     border-radius: 12px 0 !important;
     padding: 12px 16px !important;
+}
+
+/* Rétablit l'affichage, la taille du texte et le fond normal des onglets .sc-tab-wrap */
+html body#modernbb .sc-admin-box .sc-tab-wrap {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-panel {
+    font-size: 13.5px !important;
+    line-height: 1.65 !important;
+}
+
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-tab-panel-res,
+html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-tab-panel-ins {
+    display: block !important;
 }
 
 /* Formulaire de Demande d'Affectation : retrouve son cadre propre (non alerte) */
@@ -5496,6 +5534,7 @@ html body#modernbb .sc-admin-box:has(.sc-admin-theme-btn input:checked) .sc-tl-c
     color: #19191c !important;
     border-color: rgba(142, 136, 125, 0.45) !important;
 }
+
 
 /* ==========================================================================
 CHRONOMÉTRIE SIDÉRALE & TEMPORALITÉ (.sc-time-box)
