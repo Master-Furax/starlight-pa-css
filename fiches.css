@@ -2773,9 +2773,8 @@ html body#modernbb .arstek-msg > br:first-child {
   font-weight: 800 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.4px !important;
+  text-align: left !important;
   color: var(--sec-col) !important;
-  min-width: 0 !important;
-  flex: 1 1 auto !important;
 }
 
 .sc-bt-biome-tag {
@@ -3140,9 +3139,9 @@ border-top-color: #b5afa4 !important;
 .sc-bottin-box pre br,
 .sc-bottin-box code br { display: inline !important; }
 .sc-bt-sec-title-wrap {
-  display: flex !important;
-  align-items: center !important;
-  gap: 12px !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  text-align: left !important;
 }
 .sc-grp-emblem {
   width: 38px !important;
