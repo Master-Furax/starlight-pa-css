@@ -4615,11 +4615,21 @@ html body#modernbb .sc-admin-box .sc-tab-wrap {
     align-items: flex-start !important;
     gap: 14px !important;
     margin: 18px 0 22px 0 !important;
+    width: 100% !important;
 }
 
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item {
-    display: contents !important;
+    display: inline-flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
     outline: none !important;
+}
+
+/* Quand un bouton est cliqué (focus), l'item prend toute la largeur pour afficher le tiroir proprement */
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus,
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within {
+    flex-basis: 100% !important;
+    width: 100% !important;
 }
 
 /* Boutons encadrés en Teko à coins biseautés */
@@ -4628,7 +4638,6 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
     align-items: center !important;
     justify-content: center !important;
     gap: 8px !important;
-    order: 1 !important;
     min-width: 230px !important;
     padding: 9px 22px !important;
     background: #141416 !important;
@@ -4658,28 +4667,20 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within .sc-tab-
     transform: translateY(-2px) !important;
 }
 
-/* Panneau fermé par défaut, s'affiche sur toute la largeur en dessous quand le bouton a le focus */
+/* Panneau fermé par défaut, s'affiche au clic sur le bouton et disparaît dès qu'on clique ailleurs */
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card.sc-tab-panel {
     display: none !important;
-    order: 2 !important;
-    flex-basis: 100% !important;
     width: 100% !important;
-    margin: 6px 0 0 0 !important;
+    margin: 14px 0 0 0 !important;
     padding: 18px 22px !important;
     border-radius: 14px 0 !important;
     font-size: 13.5px !important;
     line-height: 1.65 !important;
+    box-sizing: border-box !important;
 }
 
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus .sc-tl-card.sc-tab-panel,
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within .sc-tl-card.sc-tab-panel {
-    display: block !important;
-}
-
-
-/* Correctif d'affichage du texte et des émojis dans les fiches .sc-tl-desc */
-html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-desc,
-html body#modernbb .postbody .sc-admin-box .sc-tl-desc {
     display: block !important;
 }
 
