@@ -4630,6 +4630,29 @@ border-top-color: #b5afa4 !important;
 .sc-lex-box br { display: none !important; }
 .sc-lex-box .sc-lex-item p br { display: inline !important; }
 
+.sc-lex-box .sc-lex-item > div,
+.sc-lex-box .sc-lex-item > span,
+.sc-lex-box .sc-lex-warn,
+.sc-lex-box .sc-lex-note {
+    display: block !important;
+    margin-top: 8px !important;
+    padding: 7px 12px !important;
+    background: rgba(171, 7, 7, 0.1) !important;
+    border-left: 3px solid #ab0707 !important;
+    border-radius: 0 8px !important;
+    font-size: 12.5px !important;
+    line-height: 1.45 !important;
+    color: #5c1a1a !important;
+}
+
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item > div,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item > span,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-warn,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-note {
+    background: rgba(171, 7, 7, 0.2) !important;
+    color: #ff9c9c !important;
+}
+
 .sc-lex-box .sc-lex-top {
     display: flex !important;
     justify-content: space-between !important;
@@ -5328,7 +5351,8 @@ html body#modernbb .sc-ava-theme-btn,
 html body#modernbb .sc-tech-theme-btn,
 html body#modernbb .sc-gc-theme,
 html body#modernbb .sc-ic-theme,
-html body#modernbb .arstek-theme-btn {
+html body#modernbb .arstek-theme-btn,
+html body#modernbb .sc-lex-theme {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -5365,7 +5389,8 @@ html body#modernbb .sc-ava-theme-btn::before,
 html body#modernbb .sc-tech-theme-btn::before,
 html body#modernbb .sc-gc-theme::before,
 html body#modernbb .sc-ic-theme::before,
-html body#modernbb .arstek-theme-btn::before {
+html body#modernbb .arstek-theme-btn::before,
+html body#modernbb .sc-lex-theme::before {
     content: "" !important;
     display: inline-block !important;
     width: 8px !important;
@@ -5393,6 +5418,7 @@ html body#modernbb .sc-tech-theme-btn:has(input:checked),
 html body#modernbb .sc-gc-theme:has(input:checked),
 html body#modernbb .sc-ic-theme:has(input:checked),
 html body#modernbb .arstek-theme-btn:has(input:checked),
+html body#modernbb .sc-lex-theme:has(input:checked),
 html body#modernbb .sc-fiche:has(#sc-fiche-mode:checked) .sc-theme-btn {
     background: #e8e2d7 !important;
     color: #19191b !important;
@@ -5413,6 +5439,7 @@ html body#modernbb .sc-tech-theme-btn:has(input:checked)::before,
 html body#modernbb .sc-gc-theme:has(input:checked)::before,
 html body#modernbb .sc-ic-theme:has(input:checked)::before,
 html body#modernbb .arstek-theme-btn:has(input:checked)::before,
+html body#modernbb .sc-lex-theme:has(input:checked)::before,
 html body#modernbb .sc-fiche:has(#sc-fiche-mode:checked) .sc-theme-btn::before {
     background: #000000c7 !important;
     border-color: #9c6500 !important;
