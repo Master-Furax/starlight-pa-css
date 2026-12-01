@@ -6051,7 +6051,7 @@ html body#modernbb #preview .postbody .sc-admin-box .sc-tl-desc {
 
 
 /* ==========================================================================
-   ENCART SÉPARÉ DES LIENS POUR FICHES PRÉDÉFINIS (.sc-predef-links-box)
+   ENCART DES LIENS DANS LES FICHES PRÉDÉFINIS (.sc-predef-links-box)
    ========================================================================== */
 html body#modernbb .sc-predef-box .sc-predef-text {
     max-height: none !important;
@@ -6059,22 +6059,20 @@ html body#modernbb .sc-predef-box .sc-predef-text {
     overflow: visible !important;
 }
 
-html body#modernbb .sc-predef-links-box {
+html body#modernbb .sc-predef-box .sc-predef-links-box {
     display: block !important;
-    width: 100% !important;
-    max-width: 860px !important;
-    margin: 12px auto 28px auto !important;
-    padding: 18px 22px !important;
+    margin: 14px 24px 24px 24px !important;
+    padding: 18px 20px !important;
     background: #212126 !important;
     color: #e8e2d7 !important;
     border: 1.5px solid #3a3a42 !important;
     border-top: 3px solid #d89b3c !important;
-    border-radius: 18px 0 !important;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    border-radius: 16px 0 !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35) !important;
     box-sizing: border-box !important;
 }
 
-html body#modernbb .sc-predef-links-box .sc-predef-links-title {
+html body#modernbb .sc-predef-box .sc-predef-links-title {
     margin: 0 0 14px 0 !important;
     padding-bottom: 6px !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -6086,25 +6084,25 @@ html body#modernbb .sc-predef-links-box .sc-predef-links-title {
     color: #e6c373 !important;
 }
 
-html body#modernbb .sc-predef-links-box .sc-ls-rel-list {
+html body#modernbb .sc-predef-box .sc-predef-links-box .sc-ls-rel-list {
     display: flex !important;
     flex-direction: column !important;
     gap: 10px !important;
     margin: 0 !important;
 }
 
-html body#modernbb .sc-predef-links-box .sc-ls-rel-card {
+html body#modernbb .sc-predef-box .sc-predef-links-box .sc-ls-rel-card {
     background: #18181b !important;
     border: 1px solid #35353d !important;
     border-left: 5px solid var(--rel-grp, #d89b3c) !important;
     color: #e8e2d7 !important;
 }
 
-html body#modernbb .sc-predef-links-box .sc-ls-rel-card:nth-child(even) {
+html body#modernbb .sc-predef-box .sc-predef-links-box .sc-ls-rel-card:nth-child(even) {
     border-left: 1px solid #35353d !important;
     border-right: 5px solid var(--rel-grp, #d89b3c) !important;
 }
 
-html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
+html body#modernbb .sc-predef-box .sc-predef-links-box .sc-ls-rel-text {
     color: #d8d2c7 !important;
 }
