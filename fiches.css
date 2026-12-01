@@ -4630,7 +4630,7 @@ border-top-color: #b5afa4 !important;
 .sc-lex-box br { display: none !important; }
 .sc-lex-box .sc-lex-item p br { display: inline !important; }
 
-.sc-lex-box .sc-lex-item > div,
+.sc-lex-box .sc-lex-item > div:not(.sc-lex-term),
 .sc-lex-box .sc-lex-item > span,
 .sc-lex-box .sc-lex-warn,
 .sc-lex-box .sc-lex-note {
@@ -4645,13 +4645,14 @@ border-top-color: #b5afa4 !important;
     color: #5c1a1a !important;
 }
 
-.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item > div,
+.sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item > div:not(.sc-lex-term),
 .sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-item > span,
 .sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-warn,
 .sc-lex-box:has(.sc-lex-theme input:checked) .sc-lex-note {
     background: rgba(171, 7, 7, 0.2) !important;
     color: #ff9c9c !important;
 }
+
 
 .sc-lex-box .sc-lex-top {
     display: flex !important;
