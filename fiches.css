@@ -5845,11 +5845,15 @@ color: #19191c !important;
 /* ==========================================================================
    CORRECTIF ÉPISODE 0 : ZÉRO SCROLLBAR INTERNE & TIROIRS FERMÉS PAR DÉFAUT
    ========================================================================== */
-html body#modernbb .sc-admin-box .sc-tl-card,
-html body#modernbb .sc-admin-box .sc-tl-card[style] {
+html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-card,
+html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-card[style],
+html body#modernbb .message-contenu-arte .sc-admin-box .sc-tl-desc,
+html body#modernbb .postbody .sc-admin-box .sc-tl-card,
+html body#modernbb .postbody .sc-admin-box .sc-tl-desc {
     max-height: none !important;
     height: auto !important;
     overflow: visible !important;
+    overflow-y: visible !important;
 }
 
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card.sc-tab-panel {
@@ -5861,12 +5865,4 @@ html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-res:checked ~ .sc-tl-card.
 html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-ins:checked ~ .sc-tl-card.sc-panel-ins,
 html body#modernbb .sc-admin-box .sc-tab-wrap #sc-tab-mis:checked ~ .sc-tl-card.sc-panel-mis {
     display: block !important;
-}
-
-html body#modernbb .sc-admin-box .sc-tl-card,
-html body#modernbb .sc-admin-box .sc-tl-card[style],
-html body#modernbb .sc-admin-box .sc-tl-desc {
-    max-height: none !important;
-    height: auto !important;
-    overflow: visible !important;
 }
