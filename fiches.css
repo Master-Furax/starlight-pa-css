@@ -4612,27 +4612,13 @@ html body#modernbb .sc-admin-box .sc-tab-wrap {
     display: flex !important;
     flex-wrap: wrap !important;
     justify-content: center !important;
-    align-items: flex-start !important;
+    align-items: center !important;
     gap: 14px !important;
     margin: 18px 0 22px 0 !important;
     width: 100% !important;
 }
 
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item {
-    display: inline-flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    outline: none !important;
-}
-
-/* Quand un bouton est cliqué (focus), l'item prend toute la largeur pour afficher le tiroir proprement */
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus,
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within {
-    flex-basis: 100% !important;
-    width: 100% !important;
-}
-
-/* Boutons encadrés en Teko à coins biseautés */
+/* Boutons encadrés en Teko à coins biseautés (toujours côte à côte et fixes) */
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
     display: inline-flex !important;
     align-items: center !important;
@@ -4653,13 +4639,13 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
     text-align: center !important;
     cursor: pointer !important;
     user-select: none !important;
+    outline: none !important;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
     transition: all 0.25s ease !important;
 }
 
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl:hover,
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus .sc-tab-lbl,
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within .sc-tab-lbl {
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl:focus {
     background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
     color: #ffffff !important;
     border-color: #f4efe6 !important;
@@ -4667,11 +4653,12 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within .sc-tab-
     transform: translateY(-2px) !important;
 }
 
-/* Panneau fermé par défaut, s'affiche au clic sur le bouton et disparaît dès qu'on clique ailleurs */
+/* Panneau fermé par défaut, s'affiche pleine largeur sous les 2 boutons sans les déplacer */
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card.sc-tab-panel {
     display: none !important;
+    flex-basis: 100% !important;
     width: 100% !important;
-    margin: 14px 0 0 0 !important;
+    margin: 6px 0 0 0 !important;
     padding: 18px 22px !important;
     border-radius: 14px 0 !important;
     font-size: 13.5px !important;
@@ -4679,8 +4666,8 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tl-card.sc-tab-panel {
     box-sizing: border-box !important;
 }
 
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus .sc-tl-card.sc-tab-panel,
-html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-item:focus-within .sc-tl-card.sc-tab-panel {
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-btn-res:focus ~ .sc-panel-res,
+html body#modernbb .sc-admin-box .sc-tab-wrap .sc-btn-ins:focus ~ .sc-panel-ins {
     display: block !important;
 }
 
