@@ -6062,7 +6062,8 @@ html body#modernbb .sc-predef-box .sc-predef-text {
 html body#modernbb .sc-predef-box .sc-predef-links-box,
 html body#modernbb .sc-predef-links-box {
     display: block !important;
-    margin: 16px 24px 24px 24px !important;
+    width: 100% !important;
+    margin: 16px 0 0 0 !important;
     padding: 18px 22px !important;
     background: #212126 !important;
     color: #e8e2d7 !important;
@@ -6072,6 +6073,7 @@ html body#modernbb .sc-predef-links-box {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35) !important;
     box-sizing: border-box !important;
 }
+
 
 html body#modernbb .sc-predef-box .sc-predef-links-title,
 html body#modernbb .sc-predef-links-title {
