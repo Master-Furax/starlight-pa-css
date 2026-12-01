@@ -5376,6 +5376,8 @@ html body#modernbb .sc-lex-theme {
     transition: all 0.2s ease !important;
 }
 
+html body#modernbb .sc-theme-btn input { display: none !important; }
+
 /* Pastille lumineuse (pleine en mode sombre) */
 html body#modernbb .sc-theme-btn::before,
 html body#modernbb .sc-cx-theme-btn::before,
