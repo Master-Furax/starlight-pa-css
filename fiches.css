@@ -4748,8 +4748,8 @@ border-top-color: #b5afa4 !important;
     display: flex !important;
     flex-wrap: wrap !important;
     align-items: center !important;
-    justify-content: space-between !important;
-    gap: 8px !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
     margin: 0 0 6px 0 !important;
     padding: 0 0 4px 0 !important;
     font-family: 'Teko', sans-serif !important;
@@ -4760,6 +4760,7 @@ border-top-color: #b5afa4 !important;
     color: #7c4d00 !important;
     border-bottom: 1px solid rgba(25, 25, 28, 0.16) !important;
 }
+
 
 .sc-lex-box .sc-lex-alias {
     display: inline-block !important;
