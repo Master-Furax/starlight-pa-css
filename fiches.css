@@ -6116,7 +6116,7 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
 
 
 
-/* 1. En-tête des secteurs : décalage à gauche UNIQUEMENT s'il y a un emblème de groupe */
+/* 1. En-têtes .sc-bt-sec-head : décalage à gauche UNIQUEMENT s'il y a un emblème de groupe */
 .sc-bt-sec-head {
   display: flex !important;
   flex-direction: column !important;
@@ -6124,6 +6124,7 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
   justify-content: center !important;
   position: relative !important;
   padding: 12px 16px !important;
+  min-height: auto !important;
   gap: 6px !important;
 }
 
@@ -6155,13 +6156,16 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
   align-self: flex-start !important;
 }
 
-/* 2. Réalignement à gauche des titres des métiers dans les cartes */
-.sc-bt-job-card h3,
-.sc-bt-job-card h4,
-.sc-bt-job-title,
-.sc-bt-job-head {
+/* 2. Réalignement à gauche de tous les titres dans les cartes (.sc-bt-job-card) */
+.sc-bt-job-card > h1,
+.sc-bt-job-card > h2,
+.sc-bt-job-card > h3,
+.sc-bt-job-card > h4,
+.sc-bt-job-card [class*="title"],
+.sc-bt-job-card [class*="head"] {
   margin-left: 0 !important;
   padding-left: 0 !important;
   text-indent: 0 !important;
   text-align: left !important;
 }
+
