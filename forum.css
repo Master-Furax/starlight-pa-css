@@ -5674,4 +5674,16 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
   object-position: top center !important;
 }
 
+/* Empêche les smileys de s'étirer à 100% dans les messages */
+.message-contenu-arte img[src*="smiles"],
+.message-contenu-arte img.emojione,
+.postbody img[src*="smiles"] {
+  width: auto !important;
+  height: auto !important;
+  max-width: 32px !important;
+  max-height: 32px !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
 
