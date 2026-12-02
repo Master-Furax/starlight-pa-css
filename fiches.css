@@ -6114,3 +6114,40 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
     color: #19191b !important;
 }
 
+/* Réalignement de l'en-tête des groupes (Registre des Groupes) */
+.sc-bt-sec-head {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  position: relative !important;
+  padding-left: 78px !important; /* Espace réservé pour le badge à gauche */
+  min-height: 68px !important;
+  gap: 6px !important;
+}
+
+.sc-bt-sec-title-wrap {
+  display: contents !important; /* Permet de positionner l'icône indépendamment du titre */
+}
+
+.sc-bt-sec-title-wrap .sc-grp-emblem {
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 50px !important;
+  height: 50px !important;
+  object-fit: cover !important;
+  margin: 0 !important;
+}
+
+.sc-bt-sec-title {
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+.sc-bt-biome-tag {
+  align-self: flex-start !important;
+  margin: 0 !important;
+}
+
