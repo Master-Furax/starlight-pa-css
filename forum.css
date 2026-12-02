@@ -5668,3 +5668,10 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
+
+.avatar-du-membre-post img {
+  object-fit: cover !important;
+  object-position: top center !important;
+}
+
+
