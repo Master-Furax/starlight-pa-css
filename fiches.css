@@ -6148,13 +6148,20 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
   margin: 0 !important;
 }
 
-.sc-bt-sec-title,
-.sc-bt-biome-tag {
+.sc-bt-sec-title {
   margin: 0 !important;
   padding-left: 0 !important;
   text-align: left !important;
   align-self: flex-start !important;
 }
+
+.sc-bt-biome-tag {
+  margin: 0 !important;
+  padding: 3px 10px !important; /* Redonne l'espace intérieur gauche/droite dans la pilule */
+  text-align: left !important;
+  align-self: flex-start !important;
+}
+
 
 /* 2. Réalignement à gauche de tous les titres dans les cartes (.sc-bt-job-card) */
 .sc-bt-job-card > h1,
