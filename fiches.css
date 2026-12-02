@@ -6114,20 +6114,26 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
     color: #19191b !important;
 }
 
-/* Réalignement de l'en-tête des groupes (Registre des Groupes) */
+
+
+/* 1. En-tête des secteurs : décalage à gauche UNIQUEMENT s'il y a un emblème de groupe */
 .sc-bt-sec-head {
   display: flex !important;
   flex-direction: column !important;
   align-items: flex-start !important;
   justify-content: center !important;
   position: relative !important;
-  padding-left: 78px !important; /* Espace réservé pour le badge à gauche */
-  min-height: 68px !important;
+  padding: 12px 16px !important;
   gap: 6px !important;
 }
 
+.sc-bt-sec-head:has(.sc-grp-emblem) {
+  padding-left: 78px !important;
+  min-height: 68px !important;
+}
+
 .sc-bt-sec-title-wrap {
-  display: contents !important; /* Permet de positionner l'icône indépendamment du titre */
+  display: contents !important;
 }
 
 .sc-bt-sec-title-wrap .sc-grp-emblem {
@@ -6141,13 +6147,21 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
   margin: 0 !important;
 }
 
-.sc-bt-sec-title {
+.sc-bt-sec-title,
+.sc-bt-biome-tag {
   margin: 0 !important;
+  padding-left: 0 !important;
+  text-align: left !important;
+  align-self: flex-start !important;
+}
+
+/* 2. Réalignement à gauche des titres des métiers dans les cartes */
+.sc-bt-job-card h3,
+.sc-bt-job-card h4,
+.sc-bt-job-title,
+.sc-bt-job-head {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  text-indent: 0 !important;
   text-align: left !important;
 }
-
-.sc-bt-biome-tag {
-  align-self: flex-start !important;
-  margin: 0 !important;
-}
-
