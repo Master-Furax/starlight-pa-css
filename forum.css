@@ -5696,4 +5696,13 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
   vertical-align: middle !important;
 }
 
+/* Remplace le rose par défaut (#9d2b6b) par le gris Umbra (#7c828d) pour les invités */
+.un-message-artemis:not([style*="--jscouleur"]) {
+  --jscouleur: #7c828d !important;
+}
+
+.un-message-artemis:not([style*="--jscouleur"]) .infos-membre-arte {
+  background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
+}
+
 
