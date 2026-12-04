@@ -59,25 +59,25 @@ div#page-header {
     line-height: 0 !important;
 }
 
+#banniere-header,
 banniere,
 #parallax,
-#parallax a,
-#banniere-header {
+#parallax a {
     display: block !important;
     width: 100% !important;
-    max-height: 527px !important; /* Remplacez par votre valeur testée */
+    height: 527px !important; /* Hauteur fixe du conteneur (ajustez selon vos besoins) */
+    min-height: 527px !important;
     position: relative !important;
     overflow: hidden !important;
 }
 
-#parallax img,
-#banniere-header img {
+#banniere-header img,
+#parallax img {
     display: block !important;
     width: 100% !important;
-    height: 527px !important; /* Même valeur que max-height */
-    max-height: 527px !important;
+    height: 100% !important; /* Remplit exactement les 450px du parent */
     object-fit: cover !important;
-    object-position: center bottom !important; /* Garde le bas de la bannière visible */
+    object-position: center bottom !important;
 }
 
 .headerbar {
