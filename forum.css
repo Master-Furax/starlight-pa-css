@@ -61,19 +61,23 @@ div#page-header {
 
 banniere,
 #parallax,
-#parallax a {
+#parallax a,
+#banniere-header {
     display: block !important;
     width: 100% !important;
-    height: auto !important;
+    max-height: 527px !important; /* Remplacez par votre valeur testée */
     position: relative !important;
     overflow: hidden !important;
 }
 
-#parallax img {
+#parallax img,
+#banniere-header img {
     display: block !important;
     width: 100% !important;
-    height: auto !important;
+    height: 527px !important; /* Même valeur que max-height */
+    max-height: 527px !important;
     object-fit: cover !important;
+    object-position: center bottom !important; /* Garde le bas de la bannière visible */
 }
 
 .headerbar {
