@@ -1915,7 +1915,7 @@ html body#modernbb .corps-message-artemis {
 
 html body#modernbb .corps-message-artemis {
     display: grid !important;
-    grid-template-columns: 200px 1fr !important;
+    grid-template-columns: 200px minmax(0, 1fr) !important;
     align-items: start !important;
     gap: 20px !important;
     border-radius: 0 0 27px;
@@ -5654,8 +5654,12 @@ html body#modernbb .fil-ariane-arte > span a {
 }
 
 /* ==========================================================================
-   ALIGNEMENT À 1220PX DU BAS DE PAGE, RÉPONSE RAPIDE & NAVIGATION DES SUJETS
+   ÉLARGISSEMENT DE LA ZONE DES SUJETS & ALIGNEMENT GLOBAL (1380PX)
    ========================================================================== */
+#wrap,
+.wrap,
+#page-body,
+.un-message-artemis,
 html body#modernbb .titre-sujet-arte,
 html body#modernbb .fil-ariane-arte,
 html body#modernbb .nouveau-repondre-arte,
@@ -5665,9 +5669,28 @@ html body#modernbb fieldset.quickmod,
 html body#modernbb .panel:not(:has(#PA)),
 html body#modernbb #page-footer,
 html body#modernbb ul.linkbottom {
-    max-width: 1220px !important;
+    max-width: 1380px !important;
     width: 96% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
     box-sizing: border-box !important;
+}
+
+html body#modernbb .corps-message-artemis {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+html body#modernbb .message-contenu-arte {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Permet aux cartes PNJ et Bestiaire d'utiliser toute la largeur disponible */
+.sc-pnj-card {
+    max-width: 100% !important;
 }
 
 /* Étire la zone de texte SCEditor à 100 % de la largeur de la réponse rapide */
