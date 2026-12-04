@@ -77,7 +77,7 @@ banniere,
     width: 100% !important;
     height: 100% !important; /* Remplit exactement les 450px du parent */
     object-fit: cover !important;
-    object-position: center bottom !important;
+    object-position: center 60% !important;
 }
 
 .headerbar {
