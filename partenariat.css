@@ -88,7 +88,7 @@
     width: 100% !important;
     height: 220px !important;
     overflow: hidden !important;
-    border-bottom: 3px solid #ee5574 !important;
+    border-bottom: 3px solid #d89b3c !important;
     background: #161619 !important;
 }
 
@@ -211,7 +211,7 @@
     padding: 16px 20px !important;
     margin-bottom: 14px !important;
     border: 1px solid #8e887d !important;
-    border-left: 5px solid #ee5574 !important;
+    border-left: 5px solid #d89b3c !important;
 }
 .sc-part-box .sc-part-card:last-child { margin-bottom: 0 !important; }
 .sc-part-box .sc-part-card h4 {
@@ -354,7 +354,7 @@
     background: #19191c !important;
     color: #f4efe6 !important;
     border: 1px solid #3a3a42 !important;
-    border-left: 4px solid #ee5574 !important;
+    border-left: 4px solid #d89b3c !important;
     border-radius: 8px 0 !important;
     padding: 10px 12px !important;
     font-family: monospace !important;
@@ -402,7 +402,7 @@
     background: #28282b !important;
     color: #e6e2d5 !important;
     border: 1.5px solid #454549 !important;
-    border-top: 4px solid #ee5574 !important;
+    border-top: 4px solid #d89b3c !important;
     border-radius: 18px 0 !important;
     overflow: hidden !important;
     font-family: 'Roboto', sans-serif !important;
