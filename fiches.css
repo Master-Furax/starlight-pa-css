@@ -6433,7 +6433,7 @@ font-family: 'Courier New', Courier, monospace;
 .async-hero { text-align: center; margin-bottom: 24px; }
 .async-hero img { max-width: 100%; border-radius: 4px; margin-bottom: 14px; }
 .async-title { font-size: 24px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #f8f9fa; text-shadow: -2px 0 #c92a42, 2px 0 #3b82f6; }
-.async-quote { margin: 8px 0 0 !important; font-style: italic; color: #ff758f; font-size: 14px !important; }
+.async-quote { margin: 8px 0 0 !important; font-style: italic; color: #de284a; font-size: 14px !important; }
 .async-intro {
 background: linear-gradient(135deg, #16131a 0%, #0f1117 100%);
 border-left: 3px solid #e09f3e;
