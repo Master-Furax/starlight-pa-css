@@ -6515,5 +6515,40 @@ border-top-color: #b5afa4 !important;
 color: #5c5852 !important;
 }
 
+/* === JAUGES D'IMPORTANCE DES SCÉNARIOS === */
+.sc-scen-gauge {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 8px 0 14px !important;
+  padding: 6px 12px !important;
+  background: rgba(0, 0, 0, 0.06) !important;
+  border-radius: 4px !important;
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 11.5px !important;
+  font-weight: bold !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-gauge {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+.sc-scen-track {
+  flex: 1 !important;
+  height: 8px !important;
+  background: rgba(0, 0, 0, 0.16) !important;
+  border-radius: 99px !important;
+  overflow: hidden !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-track {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+.sc-scen-fill {
+  display: block !important;
+  height: 100% !important;
+  border-radius: 99px !important;
+}
+.sc-scen-fill.lvl-high { width: 100% !important; background: linear-gradient(90deg, #b7890b, #f5b942) !important; box-shadow: 0 0 8px rgba(245, 185, 66, 0.5) !important; }
+.sc-scen-fill.lvl-mid  { width: 65% !important;  background: linear-gradient(90deg, #8c3acf, #ec4899) !important; }
+.sc-scen-fill.lvl-low  { width: 35% !important;  background: linear-gradient(90deg, #14532d, #22c55e) !important; }
+
 
 
