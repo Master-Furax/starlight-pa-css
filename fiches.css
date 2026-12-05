@@ -6550,5 +6550,63 @@ color: #5c5852 !important;
 .sc-scen-fill.lvl-mid  { width: 65% !important;  background: linear-gradient(90deg, #8c3acf, #ec4899) !important; }
 .sc-scen-fill.lvl-low  { width: 35% !important;  background: linear-gradient(90deg, #14532d, #22c55e) !important; }
 
+/* === TABLEAUX & STATUTS DU REGISTRE DES SCÉNARIOS === */
+.sc-scen-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 12px 0 22px !important;
+  font-size: 13px !important;
+  border: 1px solid #b5afa4 !important;
+}
+.sc-scen-table th {
+  background-color: #dfd8ca !important;
+  color: #7c4d00 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 11.5px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  padding: 9px 12px !important;
+  text-align: left !important;
+  border-bottom: 2px solid #b7890b !important;
+}
+.sc-scen-table td {
+  padding: 10px 12px !important;
+  border-bottom: 1px solid rgba(181, 175, 164, 0.55) !important;
+  vertical-align: top !important;
+  line-height: 1.55 !important;
+}
+.sc-scen-table tr:nth-child(even) td { background-color: rgba(0, 0, 0, 0.03) !important; }
+
+/* Mode Sombre optionnel pour les tableaux */
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-table { border-color: #3b2754 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-table th {
+  background-color: #1b1430 !important;
+  color: #fcd34d !important;
+  border-bottom-color: #f5b942 !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-table td { border-bottom-color: rgba(192, 132, 252, 0.18) !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .sc-scen-table tr:nth-child(even) td { background-color: rgba(255, 255, 255, 0.025) !important; }
+
+/* Pastilles de statut (Vacant / Réservé / Pourvu) */
+.scen-stat {
+  display: inline-block !important;
+  padding: 3px 8px !important;
+  border-radius: 4px !important;
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  letter-spacing: 0.8px !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+}
+.scen-stat.st-open  { background: rgba(34, 197, 94, 0.18) !important; color: #14532d !important; border: 1px solid #22c55e !important; }
+.scen-stat.st-res   { background: rgba(245, 158, 11, 0.2) !important; color: #78350f !important; border: 1px solid #f59e0b !important; }
+.scen-stat.st-taken { background: rgba(220, 38, 38, 0.16) !important; color: #7f1d1d !important; border: 1px solid #ef4444 !important; }
+
+.fiche-astra:has(.astra-theme-btn input:checked) .scen-stat.st-open  { color: #86efac !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .scen-stat.st-res   { color: #fcd34d !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .scen-stat.st-taken { color: #fca5a5 !important; }
+
+
 
 
