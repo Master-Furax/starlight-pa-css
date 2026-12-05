@@ -6324,21 +6324,28 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
   color: #8f9ba8;
 }
 
-/* === VARIANTES DE COULEURS PAR GROUPE === */
-.grp-tiamat { border-left-color: #fcd34d !important; }
-.grp-tiamat .astra-h2 { color: #fde68a; border-left-color: #fcd34d; background: linear-gradient(90deg, rgba(252,211,77,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* === VARIANTES DE COULEURS EXACTES PAR GROUPE === */
 
-.grp-sync { border-left-color: #38bdf8 !important; }
-.grp-sync .astra-h2 { color: #7dd3fc; border-left-color: #38bdf8; background: linear-gradient(90deg, rgba(56,189,248,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* 01 // Cercle Tiamat (Or & Ambre) */
+.grp-tiamat { border-left: 5px solid #f5b942 !important; }
+.grp-tiamat .astra-h2 { color: #fef3c7; border-left: 4px solid #f5b942; background: linear-gradient(90deg, rgba(156,107,25,0.45) 0%, rgba(245,185,66,0.12) 55%, transparent 100%); }
 
-.grp-harmoniseurs { border-left-color: #34d399 !important; }
-.grp-harmoniseurs .astra-h2 { color: #6ee7b7; border-left-color: #34d399; background: linear-gradient(90deg, rgba(52,211,153,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* 02 & 03 // Synchronystes & Ancres (Dégradé Violet -> Rose Magenta) */
+.grp-sync { border-left: 5px solid #ec4899 !important; border-image: linear-gradient(180deg, #a855f7, #ec4899) 1; }
+.grp-sync .astra-h2 { color: #f5d0fe; border-left: 4px solid #a855f7; background: linear-gradient(90deg, rgba(75,29,120,0.5) 0%, rgba(236,72,153,0.18) 60%, transparent 100%); }
 
-.grp-veilleurs { border-left-color: #60a5fa !important; }
-.grp-veilleurs .astra-h2 { color: #93c5fd; border-left-color: #60a5fa; background: linear-gradient(90deg, rgba(96,165,250,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* 04 // Harmoniseurs (Orange Solaire & Cuivre) */
+.grp-harmoniseurs { border-left: 5px solid #f97316 !important; }
+.grp-harmoniseurs .astra-h2 { color: #ffedd5; border-left: 4px solid #f97316; background: linear-gradient(90deg, rgba(154,52,18,0.48) 0%, rgba(249,115,22,0.14) 55%, transparent 100%); }
 
-.grp-insulaires { border-left-color: #fb923c !important; }
-.grp-insulaires .astra-h2 { color: #fdba74; border-left-color: #fb923c; background: linear-gradient(90deg, rgba(251,146,60,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* 05 // Lesteurs & Veilleurs (Bleu Nuit -> Cyan) */
+.grp-veilleurs { border-left: 5px solid #2892ac !important; }
+.grp-veilleurs .astra-h2 { color: #cffafe; border-left: 4px solid #2892ac; background: linear-gradient(90deg, rgba(17,44,112,0.55) 0%, rgba(40,146,172,0.18) 55%, transparent 100%); }
 
-.grp-umbra { border-left-color: #94a3b8 !important; }
-.grp-umbra .astra-h2 { color: #cbd5e1; border-left-color: #94a3b8; background: linear-gradient(90deg, rgba(148,163,184,0.18) 0%, rgba(13,10,20,0) 100%); }
+/* 06 // Insulaires & Somnolents (Vert Émeraude) */
+.grp-insulaires { border-left: 5px solid #22c55e !important; }
+.grp-insulaires .astra-h2 { color: #dcfce7; border-left: 4px solid #22c55e; background: linear-gradient(90deg, rgba(20,83,45,0.55) 0%, rgba(34,197,94,0.15) 55%, transparent 100%); }
+
+/* Statut Transitoire // Umbra (Gris Sidéral) */
+.grp-umbra { border-left: 5px solid #94a3b8 !important; }
+.grp-umbra .astra-h2 { color: #f1f5f9; border-left: 4px solid #94a3b8; background: linear-gradient(90deg, rgba(71,85,105,0.45) 0%, rgba(148,163,184,0.12) 55%, transparent 100%); }
