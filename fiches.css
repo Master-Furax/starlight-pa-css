@@ -6196,182 +6196,50 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
 .fiche-astra ul, .fiche-async ul { margin: 10px 0 18px; padding-left: 20px; }
 .fiche-astra li, .fiche-async li { margin-bottom: 6px; }
 
-/* === THÈME 1 : TERMINAL OFFICIEL A.S.T.R.A. (SURFACE : MAUVE & OR) === */
-.fiche-astra {
-  background-color: #0d0a14;
-  border: 1px solid #3b2754;
-  border-left: 4px solid #c084fc;
-  color: #ede9fe;
-}
-.astra-header {
-  background-color: #161024;
-  border: 1px solid #6b21a8;
-  padding: 14px 18px;
-  margin-bottom: 24px;
-  border-radius: 4px;
-  font-family: 'Courier New', Courier, monospace;
-}
-.astra-header-top { color: #fcd34d; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: bold; }
-.astra-header-sub { color: #d8b4fe; font-size: 11px; margin-top: 4px; }
+/* ==========================================================================
+   FICHES DE GROUPES : A.S.T.R.A. (CLAIR PAR DÉFAUT) & ASYNCHRONES (SOMBRE)
+   ========================================================================== */
 
-.astra-hero { text-align: center; margin-bottom: 24px; }
-.astra-hero img { max-width: 100%; border-radius: 4px; margin-bottom: 14px; }
-.astra-title { font-size: 24px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #faf5ff; text-shadow: 0 0 14px rgba(192, 132, 252, 0.5); }
-.astra-subtitle { margin-top: 4px; font-size: 15px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #fcd34d; }
-.astra-quote { margin: 8px 0 0 !important; font-style: italic; color: #d8b4fe; font-size: 14px !important; }
-
-.astra-intro {
-  background: linear-gradient(135deg, #1b132b 0%, #0d0a14 100%);
-  border-left: 3px solid #fcd34d;
-  padding: 16px 20px;
-  margin-bottom: 26px;
-  border-radius: 0 4px 4px 0;
-  font-family: 'Courier New', Courier, monospace;
-  color: #f3e8ff;
+/* === 1. BASE COMMUNE & TYPOGRAPHIE UNIFORME === */
+.fiche-astra, .fiche-async {
+  max-width: 820px;
+  margin: 20px auto;
+  border-radius: 6px;
+  padding: 26px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 13.5px !important;
+  line-height: 1.65 !important;
+  box-sizing: border-box !important;
 }
-.astra-tag { color: #fcd34d; font-weight: bold; }
-
-.astra-h2, .astra-h2-gold {
-  font-size: 15px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  padding: 8px 14px;
-  margin: 24px 0 12px;
-  font-family: 'Courier New', Courier, monospace;
+.fiche-astra p, .fiche-astra ul, .fiche-astra li,
+.fiche-async p, .fiche-async ul, .fiche-async li {
+  font-size: 13.5px !important;
+  line-height: 1.65 !important;
 }
-.astra-h2 {
-  color: #d8b4fe;
-  background: linear-gradient(90deg, rgba(192, 132, 252, 0.18) 0%, rgba(13, 10, 20, 0) 100%);
-  border-left: 3px solid #c084fc;
-}
-.astra-h2-gold {
-  color: #fcd34d;
-  background: linear-gradient(90deg, rgba(252, 211, 77, 0.18) 0%, rgba(13, 10, 20, 0) 100%);
-  border-left: 3px solid #fcd34d;
-}
-.fiche-astra strong { color: #fef3c7; }
-.astra-speech { font-style: italic; color: #fef3c7 !important; }
-.astra-footer {
-  margin: 22px 0 0 !important;
-  padding-top: 14px;
-  border-top: 1px solid #3b2754;
-  text-align: right;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 11px !important;
-  color: #a78bfa;
-}
+.fiche-astra p, .fiche-async p { margin: 10px 0; }
+.fiche-astra ul, .fiche-async ul { margin: 10px 0 18px; padding-left: 20px; }
+.fiche-astra li, .fiche-async li { margin-bottom: 6px; }
 
-/* === THÈME 2 : SIGNAL PIRATÉ ASYNCHRONES (UNDER-ATRIUM : ROUGE & AMBRE) === */
-.fiche-async {
-  background-color: #0b0c10;
-  border: 1px solid #3a1c24;
-  border-left: 4px solid #c92a42;
-  color: #d8dee9;
-}
-.async-header {
-  background-color: #141016;
-  border: 1px dashed #c92a42;
-  padding: 14px 18px;
-  margin-bottom: 24px;
-  border-radius: 4px;
-  font-family: 'Courier New', Courier, monospace;
-}
-.async-header-top { color: #ff4d6d; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: bold; }
-.async-header-sub { color: #8f9ba8; font-size: 11px; margin-top: 4px; }
-
-.async-hero { text-align: center; margin-bottom: 24px; }
-.async-hero img { max-width: 100%; border-radius: 4px; margin-bottom: 14px; }
-.async-title { font-size: 24px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #f8f9fa; text-shadow: -2px 0 #c92a42, 2px 0 #3b82f6; }
-.async-quote { margin: 8px 0 0 !important; font-style: italic; color: #ff758f; font-size: 14px !important; }
-
-.async-intro {
-  background: linear-gradient(135deg, #16131a 0%, #0f1117 100%);
-  border-left: 3px solid #e09f3e;
-  padding: 16px 20px;
-  margin-bottom: 26px;
-  border-radius: 0 4px 4px 0;
-  font-family: 'Courier New', Courier, monospace;
-  color: #e2e8f0;
-}
-.async-h2, .async-h2-gold {
-  font-size: 15px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  padding: 8px 14px;
-  margin: 24px 0 12px;
-  font-family: 'Courier New', Courier, monospace;
-}
-.async-h2 {
-  color: #ff4d6d;
-  background: linear-gradient(90deg, rgba(201, 42, 66, 0.2) 0%, rgba(11, 12, 16, 0) 100%);
-  border-left: 3px solid #c92a42;
-}
-.async-h2-gold {
-  color: #e09f3e;
-  background: linear-gradient(90deg, rgba(224, 159, 62, 0.18) 0%, rgba(11, 12, 16, 0) 100%);
-  border-left: 3px solid #e09f3e;
-}
-.fiche-async strong { color: #f8f9fa; }
-.async-footer {
-  margin: 22px 0 0 !important;
-  padding-top: 14px;
-  border-top: 1px dashed #3a1c24;
-  text-align: right;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 11px !important;
-  color: #8f9ba8;
-}
-
-/* === VARIANTES DE COULEURS EXACTES PAR GROUPE === */
-
-/* 01 // Cercle Tiamat (Or & Ambre) */
-.grp-tiamat { border-left: 5px solid #f5b942 !important; }
-.grp-tiamat .astra-h2 { color: #fef3c7; border-left: 4px solid #f5b942; background: linear-gradient(90deg, rgba(156,107,25,0.45) 0%, rgba(245,185,66,0.12) 55%, transparent 100%); }
-
-/* 02 & 03 // Synchronystes & Ancres (Dégradé Violet -> Rose Magenta) */
-.grp-sync { border-left: 5px solid #ec4899 !important; border-image: linear-gradient(180deg, #a855f7, #ec4899) 1; }
-.grp-sync .astra-h2 { color: #f5d0fe; border-left: 4px solid #a855f7; background: linear-gradient(90deg, rgba(75,29,120,0.5) 0%, rgba(236,72,153,0.18) 60%, transparent 100%); }
-
-/* 04 // Harmoniseurs (Orange Solaire & Cuivre) */
-.grp-harmoniseurs { border-left: 5px solid #f97316 !important; }
-.grp-harmoniseurs .astra-h2 { color: #ffedd5; border-left: 4px solid #f97316; background: linear-gradient(90deg, rgba(154,52,18,0.48) 0%, rgba(249,115,22,0.14) 55%, transparent 100%); }
-
-/* 05 // Lesteurs & Veilleurs (Bleu Nuit -> Cyan) */
-.grp-veilleurs { border-left: 5px solid #2892ac !important; }
-.grp-veilleurs .astra-h2 { color: #cffafe; border-left: 4px solid #2892ac; background: linear-gradient(90deg, rgba(17,44,112,0.55) 0%, rgba(40,146,172,0.18) 55%, transparent 100%); }
-
-/* 06 // Insulaires & Somnolents (Vert Émeraude) */
-.grp-insulaires { border-left: 5px solid #22c55e !important; }
-.grp-insulaires .astra-h2 { color: #dcfce7; border-left: 4px solid #22c55e; background: linear-gradient(90deg, rgba(20,83,45,0.55) 0%, rgba(34,197,94,0.15) 55%, transparent 100%); }
-
-/* Statut Transitoire // Umbra (Gris Sidéral) */
-.grp-umbra { border-left: 5px solid #94a3b8 !important; }
-.grp-umbra .astra-h2 { color: #f1f5f9; border-left: 4px solid #94a3b8; background: linear-gradient(90deg, rgba(71,85,105,0.45) 0%, rgba(148,163,184,0.12) 55%, transparent 100%); }
-
-/* === TOPBAR & BOUTON AMBIANCE POUR FICHES A.S.T.R.A. & ASYNCHRONES === */
+/* === 2. BARRE SUPÉRIEURE & BOUTON AMBIANCE === */
 .astra-topbar {
   display: flex !important;
   justify-content: space-between !important;
   align-items: center !important;
   margin-bottom: 16px !important;
   padding-bottom: 10px !important;
-  border-bottom: 1px solid rgba(192, 132, 252, 0.25) !important;
+  border-bottom: 1px solid #b5afa4 !important;
 }
+.fiche-async .astra-topbar { border-bottom-color: rgba(201, 42, 66, 0.35) !important; }
 
 .astra-sys-tag {
   font-family: 'Courier New', Courier, monospace !important;
   font-size: 11px !important;
   font-weight: bold !important;
   letter-spacing: 1px !important;
-  color: #fcd34d !important;
+  color: #8a5a00 !important;
 }
-
 .fiche-async .astra-sys-tag { color: #ff4d6d !important; }
-.fiche-async .astra-topbar { border-bottom-color: rgba(201, 42, 66, 0.3) !important; }
 
-/* Intégration au style global des boutons d'ambiance à pastille lumineuse */
 html body#modernbb .astra-theme-btn {
   display: inline-flex !important;
   align-items: center !important;
@@ -6389,9 +6257,7 @@ html body#modernbb .astra-theme-btn {
   cursor: pointer !important;
   user-select: none !important;
 }
-
 html body#modernbb .astra-theme-btn input { display: none !important; }
-
 html body#modernbb .astra-theme-btn::before {
   content: "" !important;
   display: inline-block !important;
@@ -6402,87 +6268,252 @@ html body#modernbb .astra-theme-btn::before {
   border: 1.5px solid #e6c373 !important;
   box-shadow: 0 0 8px #e6c373 !important;
 }
-
 html body#modernbb .astra-theme-btn:has(input:checked) {
   background: #e8e2d7 !important;
   color: #19191b !important;
   border-color: #9e988e !important;
 }
-
 html body#modernbb .astra-theme-btn:has(input:checked)::before {
   background: #000000c7 !important;
   border-color: #9c6500 !important;
   box-shadow: none !important;
 }
 
-/* === MODE CLAIR / CRÈME CHAUD (.fiche-astra & .fiche-async) === */
-.fiche-astra:has(.astra-theme-btn input:checked),
-.fiche-async:has(.astra-theme-btn input:checked) {
-  background-color: #e8e2d7 !important;
-  color: #19191c !important;
-  border-color: #b5afa4 !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+/* === 3. TERMINAL OFFICIEL A.S.T.R.A. (CLAIR / CRÈME PAR DÉFAUT) === */
+.fiche-astra {
+  background-color: #e8e2d7;
+  border: 1px solid #b5afa4;
+  border-left: 5px solid #966d00;
+  color: #19191c;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.astra-header {
+  background-color: #dfd8ca;
+  border: 1px solid #b5afa4;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+}
+.astra-header-top { color: #8a5a00; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: bold; }
+.astra-header-sub { color: #5b21b6; font-size: 11px; margin-top: 4px; font-weight: 600; }
+
+.astra-hero { text-align: center; margin-bottom: 24px; }
+.astra-hero img { max-width: 100%; border-radius: 4px; margin-bottom: 14px; }
+.astra-title { font-size: 24px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #19191c; }
+.astra-subtitle { margin-top: 4px; font-size: 15px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #8a5a00; }
+.astra-quote { margin: 8px 0 0 !important; font-style: italic; color: #6b21a8; font-size: 14px !important; }
+
+.astra-intro {
+  background: #dfd8ca;
+  border-left: 3px solid #8a5a00;
+  padding: 16px 20px;
+  margin-bottom: 26px;
+  border-radius: 0 4px 4px 0;
+  font-family: 'Courier New', Courier, monospace;
+  color: #19191c;
+}
+.astra-tag { color: #8a5a00; font-weight: bold; }
+
+.astra-h2, .astra-h2-gold {
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 8px 14px;
+  margin: 24px 0 12px;
+  font-family: 'Courier New', Courier, monospace;
+}
+.astra-h2 {
+  color: #5b21b6;
+  background: linear-gradient(90deg, rgba(107, 33, 168, 0.14) 0%, transparent 100%);
+  border-left: 4px solid #7e22ce;
+}
+.astra-h2-gold {
+  color: #7c4d00;
+  background: linear-gradient(90deg, rgba(183, 137, 11, 0.2) 0%, transparent 100%);
+  border-left: 4px solid #b7890b;
+}
+.fiche-astra strong { color: #19191c; }
+.astra-speech { font-style: italic; color: #5c3d00 !important; }
+.astra-footer {
+  margin: 22px 0 0 !important;
+  padding-top: 14px;
+  border-top: 1px solid #b5afa4;
+  text-align: right;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 11px !important;
+  color: #5c5852;
 }
 
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-header,
-.fiche-async:has(.astra-theme-btn input:checked) .async-header {
-  background-color: #dfd8ca !important;
-  border-color: #b5afa4 !important;
-}
+/* Couleurs officielles des Groupes (Mode Clair par défaut) */
+.grp-tiamat { border-left: 5px solid #b7890b !important; }
+.grp-tiamat .astra-h2 { color: #7c4d00; border-left-color: #b7890b; background: linear-gradient(90deg, rgba(183, 137, 11, 0.22) 0%, transparent 100%); }
 
+.grp-sync { border-left: 5px solid #ec4899 !important; border-image: linear-gradient(180deg, #8c3acf, #d50156) 1; }
+.grp-sync .astra-h2 { color: #6b21a8; border-left-color: #8c3acf; background: linear-gradient(90deg, rgba(140, 58, 207, 0.18) 0%, rgba(213, 1, 86, 0.1) 55%, transparent 100%); }
+
+.grp-harmoniseurs { border-left: 5px solid #d76609 !important; }
+.grp-harmoniseurs .astra-h2 { color: #9a3412; border-left-color: #d76609; background: linear-gradient(90deg, rgba(215, 102, 9, 0.2) 0%, transparent 100%); }
+
+.grp-veilleurs { border-left: 5px solid #2d5d8f !important; }
+.grp-veilleurs .astra-h2 { color: #1e3a8a; border-left-color: #2d5d8f; background: linear-gradient(90deg, rgba(45, 93, 143, 0.2) 0%, transparent 100%); }
+
+.grp-insulaires { border-left: 5px solid #2a915e !important; }
+.grp-insulaires .astra-h2 { color: #14532d; border-left-color: #2a915e; background: linear-gradient(90deg, rgba(42, 145, 94, 0.2) 0%, transparent 100%); }
+
+.grp-umbra { border-left: 5px solid #64748b !important; }
+.grp-umbra .astra-h2 { color: #334155; border-left-color: #64748b; background: linear-gradient(90deg, rgba(100, 116, 139, 0.2) 0%, transparent 100%); }
+
+/* === 4. MODE SOMBRE OPTIONNEL POUR A.S.T.R.A. (QUAND COCHÉ) === */
+.fiche-astra:has(.astra-theme-btn input:checked) {
+  background-color: #141022 !important;
+  border-color: #3b2754 !important;
+  color: #ede9fe !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85) !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-topbar { border-bottom-color: rgba(192, 132, 252, 0.25) !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-header {
+  background-color: #1b1430 !important;
+  border-color: #6b21a8 !important;
+}
 .fiche-astra:has(.astra-theme-btn input:checked) .astra-header-top,
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-sys-tag { color: #8a5a00 !important; }
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-header-sub { color: #5b21b6 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-sys-tag,
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-subtitle,
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-tag { color: #fcd34d !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-header-sub,
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-quote { color: #d8b4fe !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-title {
+  color: #faf5ff !important;
+  text-shadow: 0 0 14px rgba(192, 132, 252, 0.5) !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-intro {
+  background: linear-gradient(135deg, #21183b 0%, #141022 100%) !important;
+  border-left-color: #fcd34d !important;
+  color: #f3e8ff !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) strong { color: #fef3c7 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-speech { color: #fef3c7 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-h2-gold {
+  color: #fcd34d !important;
+  border-left-color: #fcd34d !important;
+  background: linear-gradient(90deg, rgba(252, 211, 77, 0.18) 0%, transparent 100%) !important;
+}
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-footer {
+  border-top-color: #3b2754 !important;
+  color: #a78bfa !important;
+}
 
+/* Couleurs officielles des Groupes (Mode Sombre quand coché) */
+.fiche-astra.grp-tiamat:has(.astra-theme-btn input:checked) .astra-h2 { color: #fef3c7 !important; border-left-color: #f5b942 !important; background: linear-gradient(90deg, rgba(156,107,25,0.45) 0%, rgba(245,185,66,0.12) 55%, transparent 100%) !important; }
+.fiche-astra.grp-sync:has(.astra-theme-btn input:checked) .astra-h2 { color: #f5d0fe !important; border-left-color: #a855f7 !important; background: linear-gradient(90deg, rgba(75,29,120,0.5) 0%, rgba(236,72,153,0.18) 60%, transparent 100%) !important; }
+.fiche-astra.grp-harmoniseurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #ffedd5 !important; border-left-color: #f97316 !important; background: linear-gradient(90deg, rgba(154,52,18,0.48) 0%, rgba(249,115,22,0.14) 55%, transparent 100%) !important; }
+.fiche-astra.grp-veilleurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #cffafe !important; border-left-color: #2892ac !important; background: linear-gradient(90deg, rgba(17,44,112,0.55) 0%, rgba(40,146,172,0.18) 55%, transparent 100%) !important; }
+.fiche-astra.grp-insulaires:has(.astra-theme-btn input:checked) .astra-h2 { color: #dcfce7 !important; border-left-color: #22c55e !important; background: linear-gradient(90deg, rgba(20,83,45,0.55) 0%, rgba(34,197,94,0.15) 55%, transparent 100%) !important; }
+.fiche-astra.grp-umbra:has(.astra-theme-btn input:checked) .astra-h2 { color: #f1f5f9 !important; border-left-color: #94a3b8 !important; background: linear-gradient(90deg, rgba(71,85,105,0.45) 0%, rgba(148,163,184,0.12) 55%, transparent 100%) !important; }
+
+/* === 5. SIGNAL PIRATÉ ASYNCHRONES (SOMBRE PAR DÉFAUT) === */
+.fiche-async {
+background-color: #0b0c10;
+border: 1px solid #3a1c24;
+border-left: 5px solid #c92a42;
+color: #d8dee9;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
+}
+.async-header {
+background-color: #141016;
+border: 1px dashed #c92a42;
+padding: 14px 18px;
+margin-bottom: 24px;
+border-radius: 4px;
+font-family: 'Courier New', Courier, monospace;
+}
+.async-header-top { color: #ff4d6d; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: bold; }
+.async-header-sub { color: #8f9ba8; font-size: 11px; margin-top: 4px; }
+.async-hero { text-align: center; margin-bottom: 24px; }
+.async-hero img { max-width: 100%; border-radius: 4px; margin-bottom: 14px; }
+.async-title { font-size: 24px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: #f8f9fa; text-shadow: -2px 0 #c92a42, 2px 0 #3b82f6; }
+.async-quote { margin: 8px 0 0 !important; font-style: italic; color: #ff758f; font-size: 14px !important; }
+.async-intro {
+background: linear-gradient(135deg, #16131a 0%, #0f1117 100%);
+border-left: 3px solid #e09f3e;
+padding: 16px 20px;
+margin-bottom: 26px;
+border-radius: 0 4px 4px 0;
+font-family: 'Courier New', Courier, monospace;
+color: #e2e8f0;
+}
+.async-h2, .async-h2-gold {
+font-size: 15px;
+font-weight: bold;
+text-transform: uppercase;
+letter-spacing: 1.5px;
+padding: 8px 14px;
+margin: 24px 0 12px;
+font-family: 'Courier New', Courier, monospace;
+}
+.async-h2 {
+color: #ff4d6d;
+background: linear-gradient(90deg, rgba(201, 42, 66, 0.2) 0%, transparent 100%);
+border-left: 4px solid #c92a42;
+}
+.async-h2-gold {
+color: #e09f3e;
+background: linear-gradient(90deg, rgba(224, 159, 62, 0.18) 0%, transparent 100%);
+border-left: 4px solid #e09f3e;
+}
+.fiche-async strong { color: #f8f9fa; }
+.async-footer {
+margin: 22px 0 0 !important;
+padding-top: 14px;
+border-top: 1px dashed #3a1c24;
+text-align: right;
+font-family: 'Courier New', Courier, monospace;
+font-size: 11px !important;
+color: #8f9ba8;
+}
+/* === 6. MODE CLAIR OPTIONNEL POUR ASYNCHRONES (QUAND COCHÉ) === */
+.fiche-async:has(.astra-theme-btn input:checked) {
+background-color: #e8e2d7 !important;
+border-color: #b5afa4 !important;
+border-left-color: #9e1111 !important;
+color: #19191c !important;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+.fiche-async:has(.astra-theme-btn input:checked) .astra-topbar { border-bottom-color: #b5afa4 !important; }
+.fiche-async:has(.astra-theme-btn input:checked) .async-header {
+background-color: #dfd8ca !important;
+border-color: #9e1111 !important;
+}
 .fiche-async:has(.astra-theme-btn input:checked) .async-header-top,
-.fiche-async:has(.astra-theme-btn input:checked) .async-sys-tag { color: #9e0606 !important; }
+.fiche-async:has(.astra-theme-btn input:checked) .astra-sys-tag,
+.fiche-async:has(.astra-theme-btn input:checked) .async-quote,
+.fiche-async:has(.astra-theme-btn input:checked) .async-h2,
+.fiche-async:has(.astra-theme-btn input:checked) .async-intro p[style],
+.fiche-async:has(.astra-theme-btn input:checked) .async-intro span[style] {
+color: #9e1111 !important;
+font-weight: 600 !important;
+}
 .fiche-async:has(.astra-theme-btn input:checked) .async-header-sub { color: #4a4640 !important; }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-title,
 .fiche-async:has(.astra-theme-btn input:checked) .async-title {
-  color: #19191c !important;
-  text-shadow: none !important;
+color: #19191c !important;
+text-shadow: none !important;
 }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-subtitle { color: #8a5a00 !important; }
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-quote { color: #6b21a8 !important; }
-.fiche-async:has(.astra-theme-btn input:checked) .async-quote { color: #9e0606 !important; }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-intro,
 .fiche-async:has(.astra-theme-btn input:checked) .async-intro {
-  background: #dfd8ca !important;
-  color: #19191c !important;
-  border-left-color: #8a5a00 !important;
+background: #dfd8ca !important;
+color: #19191c !important;
+border-left-color: #8a5a00 !important;
 }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-tag { color: #8a5a00 !important; }
-.fiche-astra:has(.astra-theme-btn input:checked) strong,
-.fiche-async:has(.astra-theme-btn input:checked) strong { color: #19191c !important; }
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-speech { color: #5c3d00 !important; }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-h2-gold,
 .fiche-async:has(.astra-theme-btn input:checked) .async-h2-gold {
-  color: #7c4d00 !important;
-  border-left-color: #b7890b !important;
-  background: linear-gradient(90deg, rgba(183, 137, 11, 0.2) 0%, transparent 100%) !important;
+color: #7c4d00 !important;
+border-left-color: #b7890b !important;
+background: linear-gradient(90deg, rgba(183, 137, 11, 0.2) 0%, transparent 100%) !important;
 }
-
-/* Titres de sections contrastés par groupe en mode clair */
-.fiche-astra.grp-tiamat:has(.astra-theme-btn input:checked) .astra-h2 { color: #7c4d00 !important; }
-.fiche-astra.grp-sync:has(.astra-theme-btn input:checked) .astra-h2 { color: #6b21a8 !important; }
-.fiche-astra.grp-harmoniseurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #9a3412 !important; }
-.fiche-astra.grp-veilleurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #1e40af !important; }
-.fiche-astra.grp-insulaires:has(.astra-theme-btn input:checked) .astra-h2 { color: #14532d !important; }
-.fiche-astra.grp-umbra:has(.astra-theme-btn input:checked) .astra-h2 { color: #334155 !important; }
-.fiche-async:has(.astra-theme-btn input:checked) .async-h2 { color: #9e0606 !important; }
-
-.fiche-astra:has(.astra-theme-btn input:checked) .astra-footer,
+.fiche-async:has(.astra-theme-btn input:checked) strong { color: #19191c !important; }
 .fiche-async:has(.astra-theme-btn input:checked) .async-footer {
-  border-top-color: #b5afa4 !important;
-  color: #5c5852 !important;
+border-top-color: #b5afa4 !important;
+color: #5c5852 !important;
 }
-
-
 
 
 
