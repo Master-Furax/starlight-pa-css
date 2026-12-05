@@ -6349,3 +6349,140 @@ html body#modernbb .sc-predef-links-box .sc-ls-rel-text {
 /* Statut Transitoire // Umbra (Gris Sidéral) */
 .grp-umbra { border-left: 5px solid #94a3b8 !important; }
 .grp-umbra .astra-h2 { color: #f1f5f9; border-left: 4px solid #94a3b8; background: linear-gradient(90deg, rgba(71,85,105,0.45) 0%, rgba(148,163,184,0.12) 55%, transparent 100%); }
+
+/* === TOPBAR & BOUTON AMBIANCE POUR FICHES A.S.T.R.A. & ASYNCHRONES === */
+.astra-topbar {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 16px !important;
+  padding-bottom: 10px !important;
+  border-bottom: 1px solid rgba(192, 132, 252, 0.25) !important;
+}
+
+.astra-sys-tag {
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 11px !important;
+  font-weight: bold !important;
+  letter-spacing: 1px !important;
+  color: #fcd34d !important;
+}
+
+.fiche-async .astra-sys-tag { color: #ff4d6d !important; }
+.fiche-async .astra-topbar { border-bottom-color: rgba(201, 42, 66, 0.3) !important; }
+
+/* Intégration au style global des boutons d'ambiance à pastille lumineuse */
+html body#modernbb .astra-theme-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  padding: 4px 12px !important;
+  background: #212126 !important;
+  color: #f4efe6 !important;
+  border: 1px solid #9e988e !important;
+  border-radius: 10px 0 !important;
+  font-family: 'Teko', sans-serif !important;
+  font-size: 16px !important;
+  letter-spacing: 0.9px !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  user-select: none !important;
+}
+
+html body#modernbb .astra-theme-btn input { display: none !important; }
+
+html body#modernbb .astra-theme-btn::before {
+  content: "" !important;
+  display: inline-block !important;
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background: #fadca6 !important;
+  border: 1.5px solid #e6c373 !important;
+  box-shadow: 0 0 8px #e6c373 !important;
+}
+
+html body#modernbb .astra-theme-btn:has(input:checked) {
+  background: #e8e2d7 !important;
+  color: #19191b !important;
+  border-color: #9e988e !important;
+}
+
+html body#modernbb .astra-theme-btn:has(input:checked)::before {
+  background: #000000c7 !important;
+  border-color: #9c6500 !important;
+  box-shadow: none !important;
+}
+
+/* === MODE CLAIR / CRÈME CHAUD (.fiche-astra & .fiche-async) === */
+.fiche-astra:has(.astra-theme-btn input:checked),
+.fiche-async:has(.astra-theme-btn input:checked) {
+  background-color: #e8e2d7 !important;
+  color: #19191c !important;
+  border-color: #b5afa4 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+}
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-header,
+.fiche-async:has(.astra-theme-btn input:checked) .async-header {
+  background-color: #dfd8ca !important;
+  border-color: #b5afa4 !important;
+}
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-header-top,
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-sys-tag { color: #8a5a00 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-header-sub { color: #5b21b6 !important; }
+
+.fiche-async:has(.astra-theme-btn input:checked) .async-header-top,
+.fiche-async:has(.astra-theme-btn input:checked) .async-sys-tag { color: #9e0606 !important; }
+.fiche-async:has(.astra-theme-btn input:checked) .async-header-sub { color: #4a4640 !important; }
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-title,
+.fiche-async:has(.astra-theme-btn input:checked) .async-title {
+  color: #19191c !important;
+  text-shadow: none !important;
+}
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-subtitle { color: #8a5a00 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-quote { color: #6b21a8 !important; }
+.fiche-async:has(.astra-theme-btn input:checked) .async-quote { color: #9e0606 !important; }
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-intro,
+.fiche-async:has(.astra-theme-btn input:checked) .async-intro {
+  background: #dfd8ca !important;
+  color: #19191c !important;
+  border-left-color: #8a5a00 !important;
+}
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-tag { color: #8a5a00 !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) strong,
+.fiche-async:has(.astra-theme-btn input:checked) strong { color: #19191c !important; }
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-speech { color: #5c3d00 !important; }
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-h2-gold,
+.fiche-async:has(.astra-theme-btn input:checked) .async-h2-gold {
+  color: #7c4d00 !important;
+  border-left-color: #b7890b !important;
+  background: linear-gradient(90deg, rgba(183, 137, 11, 0.2) 0%, transparent 100%) !important;
+}
+
+/* Titres de sections contrastés par groupe en mode clair */
+.fiche-astra.grp-tiamat:has(.astra-theme-btn input:checked) .astra-h2 { color: #7c4d00 !important; }
+.fiche-astra.grp-sync:has(.astra-theme-btn input:checked) .astra-h2 { color: #6b21a8 !important; }
+.fiche-astra.grp-harmoniseurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #9a3412 !important; }
+.fiche-astra.grp-veilleurs:has(.astra-theme-btn input:checked) .astra-h2 { color: #1e40af !important; }
+.fiche-astra.grp-insulaires:has(.astra-theme-btn input:checked) .astra-h2 { color: #14532d !important; }
+.fiche-astra.grp-umbra:has(.astra-theme-btn input:checked) .astra-h2 { color: #334155 !important; }
+.fiche-async:has(.astra-theme-btn input:checked) .async-h2 { color: #9e0606 !important; }
+
+.fiche-astra:has(.astra-theme-btn input:checked) .astra-footer,
+.fiche-async:has(.astra-theme-btn input:checked) .async-footer {
+  border-top-color: #b5afa4 !important;
+  color: #5c5852 !important;
+}
+
+
+
+
+
