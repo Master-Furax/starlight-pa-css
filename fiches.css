@@ -7096,38 +7096,44 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 .sc-sig.grp-insulaire    { --sig-accent: #2A915E !important; --sig-grad: linear-gradient(90deg, #14532d, #22c55e) !important; }
 .sc-sig.grp-lesteur      { --sig-accent: #2D5D8F !important; --sig-grad: linear-gradient(90deg, #112c70, #2892ac) !important; }
 
-/* --- SIGNATURE 01 : HAUTEUR PASSÉE À 200PX --- */
-.sc-sig1-row {
+/* --- SIGNATURE 01 : BANDEAU PANORAMIQUE & STATUT (VERROUILLÉ POST + SIGNATURE) --- */
+html body#modernbb .sc-sig .sc-sig1-row {
   display: flex !important;
+  flex-direction: row !important;
   align-items: stretch !important;
   min-height: 200px !important;
+  width: 100% !important;
 }
 
-.sc-sig1-banner {
-  width: 340px !important;
-  flex-shrink: 0 !important;
+html body#modernbb .sc-sig .sc-sig1-banner {
+  flex: 0 0 280px !important;
+  width: 280px !important;
+  max-width: 280px !important;
+  height: 200px !important;
   border-right: 2px solid var(--sig-accent) !important;
   overflow: hidden !important;
 }
 
-.sc-sig1-banner img {
-  width: 100% !important;
+html body#modernbb .sc-sig .sc-sig1-banner img {
+  width: 280px !important;
+  max-width: 280px !important;
   height: 200px !important;
   object-fit: cover !important;
   object-position: center 20% !important;
   display: block !important;
   margin: 0 !important;
-}t;
 }
 
-.sc-sig1-info {
-  flex: 1 !important;
+html body#modernbb .sc-sig .sc-sig1-info {
+  flex: 1 1 auto !important;
   min-width: 0 !important;
-  padding: 12px 14px !important;
+  min-height: 200px !important;
+  padding: 16px 18px !important;
   display: flex !important;
   flex-direction: column !important;
   justify-content: space-between !important;
   background: #141418 !important;
+  box-sizing: border-box !important;
 }
 
 .sc-sig-name {
