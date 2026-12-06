@@ -6858,18 +6858,25 @@ color: #5c5852 !important;
   filter: invert(0.9) hue-rotate(180deg) !important;
 }
 
-.sc-rp1 .sc-rp3-music iframe {
-  height: 36px !important;
-  width: 240px !important;
+.sc-rp1 .sc-rp3-yt-box {
+  position: relative !important;
+  width: 56px !important;
+  height: 38px !important;
+  overflow: hidden !important;
+  border-radius: 8px !important;
   border: 1px solid var(--rp-border) !important;
-  border-radius: 6px !important;
+  flex-shrink: 0 !important;
+  background: #000 !important;
 }
 
-.sc-rp1 .sc-rp3-music iframe {
-  height: 46px !important;
-  width: 250px !important;
-  border: 1px solid var(--rp-border) !important;
-  border-radius: 6px !important;
-  display: block !important;
+.sc-rp1 .sc-rp3-yt-box iframe {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 320px !important;
+  height: 180px !important;
+  transform: translate(-50%, -50%) !important;
+  border: 0 !important;
+  margin: 0 !important;
 }
 
