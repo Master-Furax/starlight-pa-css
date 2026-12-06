@@ -6795,4 +6795,74 @@ color: #5c5852 !important;
   margin: 0 !important;
 }
 
+/* =========================================
+   FICHE RP STARLIGHT — EN-TÊTE IMAGE & MUSIQUE (MODÈLE 03)
+   ========================================= */
+.sc-rp1 .sc-rp3-hero {
+  position: relative !important;
+  min-height: 210px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  padding: 18px 24px 20px !important;
+  background-size: cover !important;
+  background-position: center 25% !important;
+  border-bottom: 2px solid var(--rp-accent) !important;
+  overflow: hidden !important;
+}
+
+.sc-rp1 .sc-rp3-hero::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(180deg, rgba(16, 16, 20, 0.72) 0%, rgba(16, 16, 20, 0.88) 100%) !important;
+  z-index: 0 !important;
+}
+
+.sc-rp1 .sc-rp3-hero > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Barre Thème Musical */
+.sc-rp1 .sc-rp3-music {
+  background: var(--rp-head-bg) !important;
+  padding: 10px 24px !important;
+  border-bottom: 1px solid var(--rp-border) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+  flex-wrap: wrap !important;
+}
+
+.sc-rp1 .sc-rp3-track {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 11.5px !important;
+  color: #e6e1d8 !important;
+}
+
+.sc-rp1 .sc-rp3-track strong {
+  color: var(--rp-accent) !important;
+  text-transform: uppercase !important;
+  font-size: 10px !important;
+  letter-spacing: 1px !important;
+}
+
+.sc-rp1 .sc-rp3-music audio {
+  height: 28px !important;
+  max-width: 240px !important;
+  border-radius: 20px !important;
+  filter: invert(0.9) hue-rotate(180deg) !important;
+}
+
+.sc-rp1 .sc-rp3-music iframe {
+  height: 36px !important;
+  width: 240px !important;
+  border: 1px solid var(--rp-border) !important;
+  border-radius: 6px !important;
+}
+
 
