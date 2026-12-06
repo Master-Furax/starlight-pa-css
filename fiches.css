@@ -6721,7 +6721,8 @@ color: #5c5852 !important;
   box-shadow: 0 0 6px var(--rp-accent) !important;
 }
 
-.sc-rp1-title {
+html body#modernbb .sc-rp1 .sc-rp1-title,
+html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   margin: 4px 0 12px !important;
   padding: 9px 16px !important;
   font-size: 18px !important;
