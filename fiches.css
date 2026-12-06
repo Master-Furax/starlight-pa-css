@@ -7381,7 +7381,7 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 /* Grand titre Teko sans encadré avec dégradé de groupe dans les lettres */
 .sc-sig3-title {
   font-family: 'Teko', 'Segoe UI', sans-serif !important;
-  font-size: 46px !important;
+  font-size: clamp(44px, 7vw, 80px) !important;
   font-weight: 700 !important;
   line-height: 0.95 !important;
   letter-spacing: 1.5px !important;
