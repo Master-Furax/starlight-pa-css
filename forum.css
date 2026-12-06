@@ -5674,7 +5674,7 @@ html body#modernbb .panel:not(:has(#PA)),
 html body#modernbb #page-footer,
 html body#modernbb ul.linkbottom {
     max-width: 1380px !important;
-    width: 96% !important;
+    width: 90% !important;
     margin-left: auto !important;
     margin-right: auto !important;
     box-sizing: border-box !important;
