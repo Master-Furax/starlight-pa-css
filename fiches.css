@@ -6860,14 +6860,15 @@ color: #5c5852 !important;
 
 .sc-rp1 .sc-rp3-yt-box {
   position: relative !important;
-  width: 56px !important;
-  height: 38px !important;
+  width: 180px !important;
+  height: 44px !important;
   overflow: hidden !important;
   border-radius: 8px !important;
   border: 1px solid var(--rp-border) !important;
   flex-shrink: 0 !important;
   background: #000 !important;
 }
+
 
 .sc-rp1 .sc-rp3-yt-box iframe {
   position: absolute !important;
