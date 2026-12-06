@@ -7064,3 +7064,218 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   box-shadow: 0 6px 16px rgba(216, 155, 60, 0.4) !important;
   color: #ffffff !important;
 }
+
+
+/* =========================================
+   SIGNATURES RP STARLIGHT (.sc-sig) — MAX 600PX
+   ========================================= */
+.sc-sig {
+  --sig-accent: #d89b3c;
+  --sig-grad: linear-gradient(90deg, #8e245d 0%, #d89b3c 100%);
+
+  width: 100% !important;
+  max-width: 600px !important;
+  margin: 10px auto 0 !important;
+  background: #18181c !important;
+  color: #f4efe6 !important;
+  border: 1px solid rgba(216, 155, 60, 0.35) !important;
+  border-top: 3px solid var(--sig-accent) !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  font-family: 'Segoe UI', Roboto, sans-serif !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3) !important;
+  text-align: left !important;
+}
+
+.sc-sig.grp-umbra        { --sig-accent: #7C828D !important; --sig-grad: linear-gradient(90deg, #3f434a, #7C828D) !important; }
+.sc-sig.grp-tiamat       { --sig-accent: #B7890B !important; --sig-grad: linear-gradient(90deg, #9c6b19, #f5b942) !important; }
+.sc-sig.grp-synchronyste { --sig-accent: #8C3ACF !important; --sig-grad: linear-gradient(90deg, #4b1d78, #a855f7) !important; }
+.sc-sig.grp-ancre        { --sig-accent: #D50156 !important; --sig-grad: linear-gradient(90deg, #8a154b, #ec4899) !important; }
+.sc-sig.grp-harmoniseur  { --sig-accent: #D76609 !important; --sig-grad: linear-gradient(90deg, #9a3412, #f97316) !important; }
+.sc-sig.grp-asynchrone   { --sig-accent: #AB0707 !important; --sig-grad: linear-gradient(90deg, #7f1d1d, #ef4444) !important; }
+.sc-sig.grp-insulaire    { --sig-accent: #2A915E !important; --sig-grad: linear-gradient(90deg, #14532d, #22c55e) !important; }
+.sc-sig.grp-lesteur      { --sig-accent: #2D5D8F !important; --sig-grad: linear-gradient(90deg, #112c70, #2892ac) !important; }
+
+/* --- SIGNATURE 01 : BANDEAU PANORAMIQUE & STATUT (130px de haut) --- */
+.sc-sig1-row {
+  display: flex !important;
+  align-items: stretch !important;
+  min-height: 130px !important;
+}
+
+.sc-sig1-banner {
+  width: 340px !important;
+  flex-shrink: 0 !important;
+  border-right: 2px solid var(--sig-accent) !important;
+  overflow: hidden !important;
+}
+
+.sc-sig1-banner img {
+  width: 100% !important;
+  height: 130px !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+.sc-sig1-info {
+  flex: 1 !important;
+  min-width: 0 !important;
+  padding: 12px 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  background: #141418 !important;
+}
+
+.sc-sig-name {
+  display: inline-block !important;
+  padding: 3px 10px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.7px !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  background: var(--sig-grad) !important;
+  border-radius: 6px 0 6px 0 !important;
+  margin-bottom: 4px !important;
+}
+
+.sc-sig-rank {
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  color: var(--sig-accent) !important;
+  font-weight: 700 !important;
+}
+
+.sc-sig-quote {
+  font-size: 11px !important;
+  font-style: italic !important;
+  color: #c9c3b8 !important;
+  line-height: 1.35 !important;
+  margin: 6px 0 !important;
+  border-left: 2px solid var(--sig-accent) !important;
+  padding-left: 7px !important;
+}
+
+.sc-sig-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.6px !important;
+}
+
+.sc-sig-links a {
+  color: #f4efe6 !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid var(--sig-accent) !important;
+  padding-bottom: 1px !important;
+  transition: color 0.2s !important;
+}
+
+.sc-sig-links a:hover {
+  color: var(--sig-accent) !important;
+}
+
+/* --- SIGNATURE 02 : CARTE D'IDENTITÉ 200x80px + THÈME MUSICAL --- */
+.sc-sig2-top {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  padding: 12px 14px !important;
+}
+
+.sc-sig2-idimg {
+  width: 200px !important;
+  height: 80px !important;
+  flex-shrink: 0 !important;
+  border-radius: 5px !important;
+  border: 1px solid var(--sig-accent) !important;
+  overflow: hidden !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35) !important;
+}
+
+.sc-sig2-idimg img {
+  width: 200px !important;
+  height: 80px !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+.sc-sig2-meta {
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+.sc-sig2-music {
+  background: #111115 !important;
+  padding: 7px 14px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  flex-wrap: wrap !important;
+}
+
+.sc-sig2-track {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  font-size: 11px !important;
+  color: #e6e1d8 !important;
+}
+
+.sc-sig2-track strong {
+  color: var(--sig-accent) !important;
+  text-transform: uppercase !important;
+  font-size: 9.5px !important;
+  letter-spacing: 0.8px !important;
+}
+
+.sc-sig2-music audio {
+  height: 24px !important;
+  max-width: 210px !important;
+  border-radius: 20px !important;
+  filter: invert(0.9) hue-rotate(180deg) !important;
+}
+
+.sc-sig2-yt {
+  position: relative !important;
+  width: 150px !important;
+  height: 34px !important;
+  overflow: hidden !important;
+  border-radius: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  flex-shrink: 0 !important;
+  background: #000 !important;
+}
+
+.sc-sig2-yt iframe {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 320px !important;
+  height: 180px !important;
+  transform: translate(-50%, -50%) !important;
+  border: 0 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 560px) {
+  .sc-sig1-row,
+  .sc-sig2-top {
+    flex-direction: column !important;
+  }
+  .sc-sig1-banner {
+    width: 100% !important;
+    border-right: none !important;
+    border-bottom: 2px solid var(--sig-accent) !important;
+  }
+}
