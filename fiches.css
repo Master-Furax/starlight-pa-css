@@ -6978,3 +6978,22 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   }
 }
 
+/* =========================================
+   MODÈLE 06 — ENCART LATÉRAL COMPACT (100x100px)
+   ========================================= */
+.sc-rp1 .sc-rp4-aside.is-compact {
+  width: 132px !important;
+  padding: 18px 16px !important;
+  gap: 12px !important;
+}
+
+.sc-rp1 .sc-rp4-aside.is-compact img {
+  width: 100px !important;
+  height: 100px !important;
+}
+
+@media (max-width: 600px) {
+  .sc-rp1 .sc-rp4-aside.is-compact {
+    width: 100% !important;
+  }
+}
