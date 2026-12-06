@@ -4108,11 +4108,22 @@ html body#modernbb .breadcrumbs:not(:has(a)) {
     display: none !important;
 }
 
-/* 2. Rendu mobile unifié (Firefox, Chrome & Opera) */
-html body#modernbb #banniere-header,
+/* 2. Bannière verrouillée à 1380px max avec marges sombres sur grand écran */
+html body#modernbb #banniere-header {
+    width: 90% !important;
+    max-width: 1380px !important;
+    height: 480px !important;
+    min-height: 480px !important;
+    margin: 0 auto !important;
+    display: block !important;
+}
+
 html body#modernbb #banniere-header img {
     width: 100% !important;
     max-width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 55% !important;
     display: block !important;
 }
 
