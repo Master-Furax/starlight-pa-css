@@ -7320,7 +7320,8 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   letter-spacing: 0.8px !important;
 }
 
-/* --- SIGNATURE 03 : VISUEL IMMERSIF 600x350PX AVEC VOILE AU SURVOL --- */
+
+/* --- SIGNATURE 03 : VISUEL IMMERSIF (350PX OU COMPACT 225PX) + TITRE GÉANT TEKO --- */
 .sc-sig3-box {
   position: relative !important;
   width: 100% !important;
@@ -7329,9 +7330,13 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   background: #111115 !important;
 }
 
+.sc-sig3-box.is-short {
+  height: 225px !important;
+}
+
 .sc-sig3-bg {
   width: 100% !important;
-  height: 350px !important;
+  height: 100% !important;
   object-fit: cover !important;
   object-position: center 20% !important;
   display: block !important;
@@ -7342,19 +7347,23 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 .sc-sig3-box:hover .sc-sig3-bg,
 .sc-sig3-box:focus-within .sc-sig3-bg {
   transform: scale(1.04) !important;
-  filter: blur(2px) brightness(0.75) !important;
+  filter: blur(3px) brightness(0.65) !important;
 }
 
 .sc-sig3-overlay {
   position: absolute !important;
   inset: 0 !important;
-  background: linear-gradient(180deg, rgba(16, 16, 20, 0.78) 0%, rgba(16, 16, 20, 0.94) 100%) !important;
-  padding: 20px 22px !important;
+  background: linear-gradient(180deg, rgba(14, 14, 18, 0.82) 0%, rgba(14, 14, 18, 0.95) 100%) !important;
+  padding: 22px 26px !important;
   display: flex !important;
   flex-direction: column !important;
   justify-content: space-between !important;
   opacity: 0 !important;
   transition: opacity 0.35s ease !important;
+}
+
+.sc-sig3-box.is-short .sc-sig3-overlay {
+  padding: 16px 22px !important;
 }
 
 .sc-sig3-box:hover .sc-sig3-overlay,
@@ -7366,21 +7375,58 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   display: flex !important;
   justify-content: space-between !important;
   align-items: flex-start !important;
-  gap: 12px !important;
-  flex-wrap: wrap !important;
+  gap: 14px !important;
+}
+
+/* Grand titre Teko sans encadré avec dégradé de groupe dans les lettres */
+.sc-sig3-title {
+  font-family: 'Teko', 'Segoe UI', sans-serif !important;
+  font-size: 46px !important;
+  font-weight: 700 !important;
+  line-height: 0.95 !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  background: var(--sig-grad) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.7)) !important;
+  margin: 0 0 2px 0 !important;
+}
+
+.sc-sig3-box.is-short .sc-sig3-title {
+  font-size: 36px !important;
+}
+
+.sc-sig3-overlay .sc-sig-rank {
+  font-size: 11px !important;
+  letter-spacing: 1.4px !important;
 }
 
 .sc-sig3-overlay .sc-sig-quote {
-  font-size: 12px !important;
-  line-height: 1.5 !important;
-  margin: 10px 0 !important;
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+  color: #f4efe6 !important;
+  border-left: 3px solid var(--sig-accent) !important;
+  padding-left: 12px !important;
+  margin: 12px 0 !important;
+}
+
+.sc-sig3-box.is-short .sc-sig-quote {
+  font-size: 12.5px !important;
+  margin: 6px 0 !important;
+}
+
+.sc-sig3-bottom {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
 }
 
 .sc-sig3-media {
-  background: rgba(0, 0, 0, 0.45) !important;
+  background: rgba(0, 0, 0, 0.5) !important;
   border: 1px solid rgba(255, 255, 255, 0.12) !important;
   border-radius: 6px !important;
-  padding: 8px 12px !important;
+  padding: 7px 12px !important;
   display: flex !important;
   align-items: center !important;
   justify-content: space-between !important;
@@ -7394,4 +7440,3 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   border-radius: 20px !important;
   filter: invert(0.9) hue-rotate(180deg) !important;
 }
-
