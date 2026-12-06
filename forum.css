@@ -51,22 +51,37 @@ body#modernbb {
     padding: 0 !important;
 }
 
-/* Bannière pleine largeur + Liseré dégradé collé juste dessous */
+/* Bannière alignée sur le forum (1380px max) + Liseré dégradé pleine largeur dessous */
 div#page-header {
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
     line-height: 0 !important;
+    background: #141416 !important;
 }
 
-#banniere-header,
+#banniere-header {
+    display: block !important;
+    width: 90% !important;
+    max-width: 1380px !important;
+    height: 480px !important;
+    min-height: 480px !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    overflow: hidden !important;
+    border-left: 1px solid var(--border-grey) !important;
+    border-right: 1px solid var(--border-grey) !important;
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.85) !important;
+    box-sizing: border-box !important;
+}
+
 banniere,
 #parallax,
 #parallax a {
     display: block !important;
     width: 100% !important;
-    height: 527px !important; /* Hauteur fixe du conteneur (ajustez selon vos besoins) */
-    min-height: 527px !important;
+    height: 100% !important;
+    min-height: 100% !important;
     position: relative !important;
     overflow: hidden !important;
 }
@@ -75,9 +90,9 @@ banniere,
 #parallax img {
     display: block !important;
     width: 100% !important;
-    height: 100% !important; /* Remplit exactement les 450px du parent */
+    height: 100% !important;
     object-fit: cover !important;
-    object-position: center 60% !important;
+    object-position: center 55% !important;
 }
 
 .headerbar {
