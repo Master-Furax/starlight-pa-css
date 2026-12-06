@@ -6647,14 +6647,23 @@ color: #5c5852 !important;
   transition: background 0.3s ease, color 0.3s ease !important;
 }
 
-.sc-rp1.grp-umbra        { --rp-accent: #7C828D !important; }
-.sc-rp1.grp-tiamat       { --rp-accent: #B7890B !important; }
-.sc-rp1.grp-synchronyste { --rp-accent: #8C3ACF !important; }
-.sc-rp1.grp-ancre        { --rp-accent: #D50156 !important; }
-.sc-rp1.grp-harmoniseur  { --rp-accent: #D76609 !important; }
-.sc-rp1.grp-asynchrone   { --rp-accent: #AB0707 !important; }
-.sc-rp1.grp-insulaire    { --rp-accent: #2A915E !important; }
-.sc-rp1.grp-lesteur      { --rp-accent: #2D5D8F !important; }
+/* =========================================
+   FICHES RP STARLIGHT — COULEURS & DÉGRADÉS DES 8 GROUPES (.sc-rp1)
+   ========================================= */
+.sc-rp1 {
+  --rp-accent: #d89b3c;
+  --rp-grad: linear-gradient(90deg, #8e245d 0%, #d89b3c 100%);
+}
+
+.sc-rp1.grp-umbra        { --rp-accent: #7C828D !important; --rp-grad: linear-gradient(90deg, #3f434a, #7C828D) !important; }
+.sc-rp1.grp-tiamat       { --rp-accent: #B7890B !important; --rp-grad: linear-gradient(90deg, #9c6b19, #f5b942) !important; }
+.sc-rp1.grp-synchronyste { --rp-accent: #8C3ACF !important; --rp-grad: linear-gradient(90deg, #4b1d78, #a855f7) !important; }
+.sc-rp1.grp-ancre        { --rp-accent: #D50156 !important; --rp-grad: linear-gradient(90deg, #8a154b, #ec4899) !important; }
+.sc-rp1.grp-harmoniseur  { --rp-accent: #D76609 !important; --rp-grad: linear-gradient(90deg, #9a3412, #f97316) !important; }
+.sc-rp1.grp-asynchrone   { --rp-accent: #AB0707 !important; --rp-grad: linear-gradient(90deg, #7f1d1d, #ef4444) !important; }
+.sc-rp1.grp-insulaire    { --rp-accent: #2A915E !important; --rp-grad: linear-gradient(90deg, #14532d, #22c55e) !important; }
+.sc-rp1.grp-lesteur      { --rp-accent: #2D5D8F !important; --rp-grad: linear-gradient(90deg, #112c70, #2892ac) !important; }
+
 
 .sc-rp1:has(.sc-rp-toggle input:checked) {
   --rp-bg: #16161a;
@@ -6720,11 +6729,13 @@ color: #5c5852 !important;
   letter-spacing: 0.8px !important;
   text-transform: uppercase !important;
   color: #ffffff !important;
-  background: linear-gradient(90deg, #8e245d 0%, var(--rp-accent, #d89b3c) 100%) !important;
+  background: var(--rp-grad) !important;
   border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45) !important;
   border-radius: 10px 0 10px 0 !important;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25) !important;
 }
+
 
 .sc-rp1-quote {
   margin: 6px 0 0 !important;
