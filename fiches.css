@@ -7029,3 +7029,38 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
     width: 100% !important;
   }
 }
+
+/* =========================================
+   BOUTONS DE LIENS DANS LES CODEX (.sc-bottin-box)
+   ========================================= */
+.sc-bottin-box .sc-bt-job-card {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.sc-bottin-box .sc-bt-link-btn {
+  align-self: flex-end !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin-top: 10px !important;
+  padding: 6px 14px !important;
+  background: var(--grad-btn, linear-gradient(90deg, #8e245d, #d89b3c)) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  border-radius: 5px !important;
+  text-decoration: none !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+}
+
+.sc-bottin-box .sc-bt-link-btn:hover {
+  transform: translateY(-2px) !important;
+  filter: brightness(1.12) !important;
+  box-shadow: 0 6px 16px rgba(216, 155, 60, 0.4) !important;
+  color: #ffffff !important;
+}
