@@ -6789,7 +6789,8 @@ color: #5c5852 !important;
 .sc-rp1 .sc-rp2-media img {
   width: 100% !important;
   max-width: 100% !important;
-  height: 230px !important;
+  height: auto !important;
+  max-height: 450px !important;
   object-fit: cover !important;
   object-position: center 20% !important;
   border-radius: 0 !important;
@@ -6947,17 +6948,20 @@ color: #5c5852 !important;
   box-shadow: 0 -2px 0 var(--rp-accent) !important;
 }
 
+.sc-rp1 .sc-rp2-media img,
 .sc-rp1 .sc-rp5-bottom-media img {
   width: 100% !important;
   max-width: 100% !important;
-  height: 230px !important;
+  height: auto !important;
+  max-height: 450px !important;
   object-fit: cover !important;
-  object-position: center 25% !important;
+  object-position: center 20% !important;
   border-radius: 0 !important;
   border: none !important;
   display: block !important;
   margin: 0 !important;
 }
+
 
 @media (max-width: 600px) {
   .sc-rp1 .sc-rp4-split,
