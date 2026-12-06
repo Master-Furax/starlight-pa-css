@@ -6997,3 +6997,35 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
     width: 100% !important;
   }
 }
+
+/* =========================================
+   VARIANTES DE TAILLES LATÉRALES (100x100px & 80x80px)
+   ========================================= */
+.sc-rp1 .sc-rp4-aside.is-compact {
+  width: 132px !important;
+  padding: 18px 16px !important;
+  gap: 12px !important;
+}
+
+.sc-rp1 .sc-rp4-aside.is-compact img {
+  width: 100px !important;
+  height: 100px !important;
+}
+
+.sc-rp1 .sc-rp4-aside.is-mini {
+  width: 112px !important;
+  padding: 16px !important;
+  gap: 10px !important;
+}
+
+.sc-rp1 .sc-rp4-aside.is-mini img {
+  width: 80px !important;
+  height: 80px !important;
+}
+
+@media (max-width: 600px) {
+  .sc-rp1 .sc-rp4-aside.is-compact,
+  .sc-rp1 .sc-rp4-aside.is-mini {
+    width: 100% !important;
+  }
+}
