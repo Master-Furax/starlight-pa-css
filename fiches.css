@@ -6894,26 +6894,47 @@ color: #5c5852 !important;
 
 
 /* =========================================
-   FICHES RP STARLIGHT — MODÈLES 04 & 05 (COLONNE LATÉRALE & BAS DE PAGE)
+   FICHES RP STARLIGHT — COULEURS DES 8 GROUPES (.sc-rp1)
    ========================================= */
-/* Mise en page avec colonne latérale (200x200px) */
+.sc-rp1.grp-umbra        { --rp-accent: #7C828D !important; }
+.sc-rp1.grp-tiamat       { --rp-accent: #B7890B !important; }
+.sc-rp1.grp-synchronyste { --rp-accent: #8C3ACF !important; }
+.sc-rp1.grp-ancre        { --rp-accent: #D50156 !important; }
+.sc-rp1.grp-harmoniseur  { --rp-accent: #D76609 !important; }
+.sc-rp1.grp-asynchrone   { --rp-accent: #AB0707 !important; }
+.sc-rp1.grp-insulaire    { --rp-accent: #2A915E !important; }
+.sc-rp1.grp-lesteur      { --rp-accent: #2D5D8F !important; }
+
+/* =========================================
+   FICHES RP STARLIGHT — MODÈLES 04 & 05 (COLONNE LATÉRALE & BAS DE PAGE ISOLÉS)
+   ========================================= */
 .sc-rp1 .sc-rp4-split {
   display: flex !important;
-  gap: 20px !important;
-  padding: 24px !important;
-  align-items: flex-start !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  align-items: stretch !important;
 }
 
 .sc-rp1 .sc-rp4-split.is-right {
   flex-direction: row-reverse !important;
 }
 
+/* Encart anthracite dédié aux images carrées latérales */
 .sc-rp1 .sc-rp4-aside {
-  width: 200px !important;
+  width: 232px !important;
   flex-shrink: 0 !important;
+  background: var(--rp-head-bg) !important;
+  padding: 20px 16px !important;
+  border-right: 2px solid var(--rp-accent) !important;
   display: flex !important;
   flex-direction: column !important;
-  gap: 12px !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+
+.sc-rp1 .sc-rp4-split.is-right .sc-rp4-aside {
+  border-right: none !important;
+  border-left: 2px solid var(--rp-accent) !important;
 }
 
 .sc-rp1 .sc-rp4-aside img {
@@ -6923,45 +6944,49 @@ color: #5c5852 !important;
   object-position: center 20% !important;
   border-radius: 6px !important;
   border: 1px solid var(--rp-border) !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
   display: block !important;
   margin: 0 !important;
 }
 
 .sc-rp1 .sc-rp4-split .sc-rp1-body {
-  padding: 0 !important;
+  padding: 24px 26px !important;
   flex: 1 !important;
   min-width: 0 !important;
 }
 
-/* Image unique en bas de page (Modèle 05) */
+/* Encart bord à bord isolé en bas de page (Modèle 05) */
 .sc-rp1 .sc-rp5-bottom-media {
-  padding: 0 28px 24px !important;
+  padding: 0 !important;
+  background: var(--rp-head-bg) !important;
+  border-top: 2px solid var(--rp-accent) !important;
 }
 
 .sc-rp1 .sc-rp5-bottom-media img {
   width: 100% !important;
-  max-height: 240px !important;
+  max-width: 100% !important;
+  height: 230px !important;
   object-fit: cover !important;
   object-position: center 25% !important;
-  border-radius: 6px !important;
-  border: 1px solid var(--rp-border) !important;
+  border-radius: 0 !important;
+  border: none !important;
   display: block !important;
   margin: 0 !important;
 }
 
-/* Adaptation mobile pour les carrés latéraux */
+/* Adaptation mobile */
 @media (max-width: 600px) {
   .sc-rp1 .sc-rp4-split,
   .sc-rp1 .sc-rp4-split.is-right {
     flex-direction: column !important;
-    align-items: center !important;
   }
   .sc-rp1 .sc-rp4-aside {
     width: 100% !important;
     flex-direction: row !important;
     justify-content: center !important;
     flex-wrap: wrap !important;
+    border-right: none !important;
+    border-left: none !important;
+    border-bottom: 2px solid var(--rp-accent) !important;
   }
 }
-
