@@ -7320,4 +7320,78 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
   letter-spacing: 0.8px !important;
 }
 
+/* --- SIGNATURE 03 : VISUEL IMMERSIF 600x350PX AVEC VOILE AU SURVOL --- */
+.sc-sig3-box {
+  position: relative !important;
+  width: 100% !important;
+  height: 350px !important;
+  overflow: hidden !important;
+  background: #111115 !important;
+}
+
+.sc-sig3-bg {
+  width: 100% !important;
+  height: 350px !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  display: block !important;
+  margin: 0 !important;
+  transition: transform 0.5s ease, filter 0.4s ease !important;
+}
+
+.sc-sig3-box:hover .sc-sig3-bg,
+.sc-sig3-box:focus-within .sc-sig3-bg {
+  transform: scale(1.04) !important;
+  filter: blur(2px) brightness(0.75) !important;
+}
+
+.sc-sig3-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(180deg, rgba(16, 16, 20, 0.78) 0%, rgba(16, 16, 20, 0.94) 100%) !important;
+  padding: 20px 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  opacity: 0 !important;
+  transition: opacity 0.35s ease !important;
+}
+
+.sc-sig3-box:hover .sc-sig3-overlay,
+.sc-sig3-box:focus-within .sc-sig3-overlay {
+  opacity: 1 !important;
+}
+
+.sc-sig3-head {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+.sc-sig3-overlay .sc-sig-quote {
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  margin: 10px 0 !important;
+}
+
+.sc-sig3-media {
+  background: rgba(0, 0, 0, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  flex-wrap: wrap !important;
+}
+
+.sc-sig3-media audio {
+  height: 26px !important;
+  max-width: 220px !important;
+  border-radius: 20px !important;
+  filter: invert(0.9) hue-rotate(180deg) !important;
+}
 
