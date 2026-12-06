@@ -6811,18 +6811,20 @@ color: #5c5852 !important;
   overflow: hidden !important;
 }
 
+/* Remplace le dégradé anthracite par un léger voile uniforme ou transparent */
 .sc-rp1 .sc-rp3-hero::before {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
-  background: linear-gradient(180deg, rgba(16, 16, 20, 0.72) 0%, rgba(16, 16, 20, 0.88) 100%) !important;
+  background: rgba(16, 16, 20, 0.25) !important;
   z-index: 0 !important;
 }
 
-.sc-rp1 .sc-rp3-hero > * {
-  position: relative !important;
-  z-index: 1 !important;
+.sc-rp1 .sc-rp3-hero .sc-rp1-quote {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9) !important;
+  color: #ffffff !important;
 }
+
 
 /* Barre Thème Musical */
 .sc-rp1 .sc-rp3-music {
@@ -6879,5 +6881,78 @@ color: #5c5852 !important;
   transform: translate(-50%, -50%) !important;
   border: 0 !important;
   margin: 0 !important;
+}
+
+
+/* =========================================
+   FICHES RP STARLIGHT — MODÈLES 04 & 05 (COLONNE LATÉRALE & BAS DE PAGE)
+   ========================================= */
+/* Mise en page avec colonne latérale (200x200px) */
+.sc-rp1 .sc-rp4-split {
+  display: flex !important;
+  gap: 20px !important;
+  padding: 24px !important;
+  align-items: flex-start !important;
+}
+
+.sc-rp1 .sc-rp4-split.is-right {
+  flex-direction: row-reverse !important;
+}
+
+.sc-rp1 .sc-rp4-aside {
+  width: 200px !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.sc-rp1 .sc-rp4-aside img {
+  width: 200px !important;
+  height: 200px !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 6px !important;
+  border: 1px solid var(--rp-border) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+.sc-rp1 .sc-rp4-split .sc-rp1-body {
+  padding: 0 !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+/* Image unique en bas de page (Modèle 05) */
+.sc-rp1 .sc-rp5-bottom-media {
+  padding: 0 28px 24px !important;
+}
+
+.sc-rp1 .sc-rp5-bottom-media img {
+  width: 100% !important;
+  max-height: 240px !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  border-radius: 6px !important;
+  border: 1px solid var(--rp-border) !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+/* Adaptation mobile pour les carrés latéraux */
+@media (max-width: 600px) {
+  .sc-rp1 .sc-rp4-split,
+  .sc-rp1 .sc-rp4-split.is-right {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+  .sc-rp1 .sc-rp4-aside {
+    width: 100% !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
 }
 
