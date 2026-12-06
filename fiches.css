@@ -7096,11 +7096,11 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 .sc-sig.grp-insulaire    { --sig-accent: #2A915E !important; --sig-grad: linear-gradient(90deg, #14532d, #22c55e) !important; }
 .sc-sig.grp-lesteur      { --sig-accent: #2D5D8F !important; --sig-grad: linear-gradient(90deg, #112c70, #2892ac) !important; }
 
-/* --- SIGNATURE 01 : BANDEAU PANORAMIQUE & STATUT (130px de haut) --- */
+/* --- SIGNATURE 01 : HAUTEUR PASSÉE À 200PX --- */
 .sc-sig1-row {
   display: flex !important;
   align-items: stretch !important;
-  min-height: 130px !important;
+  min-height: 200px !important;
 }
 
 .sc-sig1-banner {
@@ -7112,11 +7112,12 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 
 .sc-sig1-banner img {
   width: 100% !important;
-  height: 130px !important;
+  height: 200px !important;
   object-fit: cover !important;
-  object-position: center 25% !important;
+  object-position: center 20% !important;
   display: block !important;
   margin: 0 !important;
+}t;
 }
 
 .sc-sig1-info {
@@ -7190,8 +7191,8 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 }
 
 .sc-sig2-idimg {
-  width: 200px !important;
-  height: 80px !important;
+  width: 230px !important;
+  height: 200px !important;
   flex-shrink: 0 !important;
   border-radius: 5px !important;
   border: 1px solid var(--sig-accent) !important;
@@ -7200,10 +7201,10 @@ html body#modernbb #preview .sc-rp1 .sc-rp1-title {
 }
 
 .sc-sig2-idimg img {
-  width: 200px !important;
-  height: 80px !important;
+  width: 230px !important;
+  height: 200px !important;
   object-fit: cover !important;
-  object-position: center 25% !important;
+  object-position: center 20% !important;
   display: block !important;
   margin: 0 !important;
 }
