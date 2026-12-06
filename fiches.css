@@ -6766,6 +6766,28 @@ color: #5c5852 !important;
   margin-right: 4px;
 }
 
+/* =========================================
+   FICHE RP STARLIGHT — EXTENSION VISUELS (MODÈLE 02)
+   ========================================= */
+.sc-rp2-media {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  background: var(--rp-head-bg);
+  border-bottom: 2px solid var(--rp-accent);
+}
 
+/* Quand il y a 2 images côte à côte */
+.sc-rp2-media.is-dual {
+  grid-template-columns: 1fr 1fr;
+}
+
+.sc-rp2-media img {
+  width: 100% !important;
+  height: 185px !important;
+  object-fit: cover !important;
+  display: block !important;
+  margin: 0 !important;
+}
 
 
