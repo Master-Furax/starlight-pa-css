@@ -6932,7 +6932,8 @@ color: #5c5852 !important;
 .sc-rp1 .sc-rp5-bottom-media {
   padding: 0 !important;
   background: var(--rp-head-bg) !important;
-  border-top: 2px solid var(--rp-accent) !important;
+  border-top: 7px solid var(--rp-head-bg) !important;
+  box-shadow: 0 -2px 0 var(--rp-accent) !important;
 }
 
 .sc-rp1 .sc-rp5-bottom-media img {
