@@ -6622,5 +6622,144 @@ color: #5c5852 !important;
 .fiche-astra:has(.astra-theme-btn input:checked) .scen-stat.st-taken { color: #fda4af !important; }
 
 
+/* =========================================
+   FICHE RP STARLIGHT — MODÈLE 01 (ÉPURÉ)
+   ========================================= */
+.sc-rp1 {
+  --rp-accent: #d89b3c;
+  --rp-bg: #f4efe6;
+  --rp-text: #1c1c20;
+  --rp-sub: #5c5852;
+  --rp-head-bg: #18181c;
+  --rp-head-txt: #f4efe6;
+  --rp-border: rgba(216, 155, 60, 0.35);
+
+  max-width: 680px;
+  margin: 15px auto;
+  background: var(--rp-bg);
+  color: var(--rp-text);
+  border: 1px solid var(--rp-border);
+  border-top: 3px solid var(--rp-accent);
+  border-radius: 6px;
+  overflow: hidden;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Bascule Mode Sombre (quand la case est cochée) */
+.sc-rp1:has(.sc-rp-toggle input:checked) {
+  --rp-bg: #16161a;
+  --rp-text: #e6e1d8;
+  --rp-sub: #a39e95;
+  --rp-head-bg: #101013;
+}
+
+/* En-tête : Barre supérieure + Titre + Citation */
+.sc-rp1-head {
+  background: var(--rp-head-bg);
+  color: var(--rp-head-txt);
+  padding: 18px 24px 20px;
+  border-bottom: 1px solid var(--rp-border);
+  position: relative;
+}
+
+.sc-rp1-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--rp-accent);
+}
+
+.sc-rp-toggle {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--rp-border);
+  padding: 3px 9px;
+  border-radius: 20px;
+  color: #f4efe6;
+  font-size: 10px;
+  user-select: none;
+  transition: 0.2s;
+}
+
+.sc-rp-toggle:hover {
+  background: rgba(216, 155, 60, 0.2);
+}
+
+.sc-rp-toggle input {
+  display: none;
+}
+
+.sc-rp-toggle::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f4efe6;
+  box-shadow: 0 0 6px #f4efe6;
+}
+
+.sc-rp-toggle:has(input:checked)::before {
+  background: var(--rp-accent);
+  box-shadow: 0 0 6px var(--rp-accent);
+}
+
+.sc-rp1-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.sc-rp1-quote {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  font-style: italic;
+  color: #c9c3b8;
+  border-left: 2px solid var(--rp-accent);
+  padding-left: 10px;
+}
+
+/* Corps du texte RP */
+.sc-rp1-body {
+  padding: 24px 28px;
+  font-size: 14px;
+  line-height: 1.72;
+  text-align: justify;
+}
+
+/* Bandeau bas : Lieu, Heure, Partenaire */
+.sc-rp1-foot {
+  background: var(--rp-head-bg);
+  color: #c9c3b8;
+  padding: 10px 24px;
+  border-top: 1px solid var(--rp-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+}
+
+.sc-rp1-foot span strong {
+  color: var(--rp-accent);
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-right: 4px;
+}
+
+
 
 
