@@ -4830,14 +4830,15 @@ html body#modernbb .sc-admin-box .sc-tab-wrap {
     width: 100% !important;
 }
 
-/* Boutons encadrés en Teko à coins biseautés (toujours côte à côte et fixes) */
+/* Boutons encadrés en Teko à coins biseautés (côte à côte sur PC ET mobile) */
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
     gap: 8px !important;
-    min-width: 230px !important;
-    padding: 9px 22px !important;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    padding: 9px 12px !important;
     background: #141416 !important;
     color: #e6c373 !important;
     border: 1.5px solid #d49b35 !important;
@@ -4854,6 +4855,19 @@ html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
     outline: none !important;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
     transition: all 0.25s ease !important;
+    box-sizing: border-box !important;
+}
+
+/* Ajustement léger sur très petit écran pour éviter tout débordement de texte */
+@media (max-width: 540px) {
+    html body#modernbb .sc-admin-box .sc-tab-wrap {
+        gap: 8px !important;
+    }
+    html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl {
+        font-size: 15px !important;
+        padding: 8px 8px !important;
+        letter-spacing: 0.5px !important;
+    }
 }
 
 html body#modernbb .sc-admin-box .sc-tab-wrap .sc-tab-lbl:hover,
