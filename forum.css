@@ -931,10 +931,11 @@ text-transform: uppercase; font-size: 34px !important; text-align: left; height:
    HIÉRARCHIE DES CALQUES DU QEEL (CHAT, INSULAIRES, GROUPES & GENCHI)
    ========================================================================== */
 
-/* 1. Genchi (sx1h.png) : tête devant le dragon du haut, corps derrière les boîtes */
+/* 1. Genchi (sx1h.png) : tête devant le dragon, corps derrière les boîtes, et souris traversante */
 html body#modernbb .content_qeel_arte img[src*="sx1h.png"] {
     position: relative !important;
     z-index: 2 !important;
+    pointer-events: none !important;
 }
 
 /* 2. Boîtes texte (Statistiques, Bienvenue, Visites) devant le manteau de Genchi */
@@ -960,7 +961,7 @@ html body#modernbb .content_qeel_arte .members_online {
     overflow: hidden !important;
 }
 
-/* 4. Avatar membre & chat noir (pdvz.png) au premier plan */
+/* 4. Avatar membre & chat noir (pdvz.png) tout au premier plan devant la boîte beige */
 html body#modernbb .content_qeel_arte .avaposition {
     position: relative !important;
     z-index: 10 !important;
@@ -968,7 +969,9 @@ html body#modernbb .content_qeel_arte .avaposition {
 
 html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
     position: absolute !important;
-    z-index: 20 !important;
+    left: -14px !important;
+    z-index: 50 !important;
+    pointer-events: none !important;
 }
 
 /* 5. Garde .crew_color en static pour que l'infobulle s'affiche tout à gauche au premier plan */
