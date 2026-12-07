@@ -951,13 +951,13 @@ html body#modernbb .content_qeel_arte .qeel_bloc2 {
     position: static !important;
 }
 
-html body#modernbb .content_qeel_arte .messandmember,
-html body#modernbb .content_qeel_arte .members_online {
+html body#modernbb .content_qeel_arte .messandmember {
     position: relative !important;
     z-index: 6 !important;
 }
 
 html body#modernbb .content_qeel_arte .members_online {
+    position: static !important;
     overflow: hidden !important;
 }
 
@@ -1007,7 +1007,6 @@ html body#modernbb .content_qeel_arte .groupe_qeel {
     border-radius: 0 7px !important;
     margin-left: 24px !important;
 }
-
 
 .blocks_qeel_right { width: 405px; height: 120px; position: absolute; top: 5.27em; right: 5px; background: #dbd5c7; padding: 10px; overflow: auto; border-bottom: 1px solid #fff; color: #000; margin: 1em; border-radius: 27px 0; line-height: 1.4 !important; word-spacing: normal !important; }
 .crew_color { width: 55px !important; height: 55px !important; margin-left: 6px !important; border-radius: 50% !important; position: static !important; transform: none !important; filter: none !important; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.75) !important; cursor: pointer !important; transition: box-shadow 0.25s ease !important; }
@@ -1067,7 +1066,6 @@ html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
     position: absolute !important;
     z-index: 5 !important;
 }
-
 
 /* Centre parfaitement verticalement et horizontalement le nom du groupe dans son cadre */
 .crew_color h5 {
