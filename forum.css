@@ -27,10 +27,9 @@ body#modernbb {
     min-height: 100vh !important;
     background-color: #19191c !important;
     background-image:
-        radial-gradient(circle at 12% 35%, rgba(157, 43, 107, 0.16) 0%, transparent 32%),
-        radial-gradient(circle at 88% 65%, rgba(216, 155, 60, 0.14) 0%, transparent 32%),
-        linear-gradient(90deg, #141416 0%, #28282b 22%, #28282b 78%, #141416 100%) !important;
-    background-attachment: fixed !important;
+        radial-gradient(circle at 12% 35%, rgba(157, 43, 107, 0.16) 0%, transparent 35%),
+        radial-gradient(circle at 88% 65%, rgba(216, 155, 60, 0.14) 0%, transparent 35%) !important;
+    background-attachment: scroll !important;
 }
 
 body#modernbb {
@@ -39,7 +38,6 @@ body#modernbb {
     font-family: var(--font);
     color: var(--border-cream);
 }
-
 
 #wrap {
     background: transparent !important;
@@ -50,7 +48,6 @@ body#modernbb {
     margin: 0 auto !important;
     padding: 0 !important;
 }
-
 
 /* Conteneur d'en-tête transparent pour laisser le fond du forum sur les côtés */
 div#page-header {
@@ -4135,7 +4132,7 @@ html body#modernbb #banniere-header img {
     html,
     body#modernbb {
         width: 100% !important;
-        min-width: 1000px !important;
+        min-width: 1020px !important;
         margin: 0 auto !important;
         padding: 0 !important;
         background-attachment: scroll !important;
@@ -4153,7 +4150,7 @@ html body#modernbb #banniere-header img {
         left: 0 !important;
         right: 0 !important;
         width: 100% !important;
-        min-width: 1000px !important;
+        min-width: 1020px !important;
         height: 85px !important;
         background: #4e386a !important;
         background-image: linear-gradient(90deg, #4e386a 0%, #ee5574 50%, #ffb01f 100%) !important;
@@ -4179,8 +4176,8 @@ html body#modernbb #banniere-header img {
     }
 
     html body#modernbb #wrap {
-        width: 1000px !important;
-        max-width: 1000px !important;
+        width: 1020px !important;
+        max-width: 1020px !important;
         margin: 0 auto !important;
     }
 
@@ -5630,11 +5627,15 @@ html body#modernbb #PA .sc-pa-discord-btn:hover img {
 }
 
 /* ==========================================================================
-   1. FIL D'ARIANE SUR UNE SEULE LIGNE (ARRÊTÉ PILE AVANT L'ARRONDIT DE L'ÉTOILE)
+   12. FIL D'ARIANE FLUIDE & ALIGNEMENT UNIFIÉ DES CONTENEURS (1380PX MAX)
    ========================================================================== */
+
+/* Fil d'Ariane : revient proprement à la ligne avant d'atteindre l'étoile */
 html body#modernbb .fil-ariane-arte > span {
-    flex-wrap: nowrap !important;
-    gap: 5px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
     font-size: 0 !important;
     max-width: calc(100% - 45px) !important;
 }
@@ -5645,10 +5646,7 @@ html body#modernbb .fil-ariane-arte > span a {
     padding: 5px 11px !important;
 }
 
-
-/* =========================================================
-   DÉCALAGE DE #fa_menu (BIENVENUE + PSEUDO) SUR MOBILE
-   ========================================================= */
+/* Décalage de #fa_menu sur écran intermédiaire */
 @media screen and (max-width: 1150px) {
     html body#modernbb div#fa_menu {
         top: 34px !important;
@@ -5656,40 +5654,7 @@ html body#modernbb .fil-ariane-arte > span a {
     }
 }
 
-/* =========================================
-   ÉLARGISSEMENT DE LA ZONE DES SUJETS (ARTEMIS)
-   ========================================= */
-#wrap,
-.wrap,
-#page-body,
-.un-message-artemis {
-  max-width: 1220px !important;
-  width: 96% !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.corps-message-artemis {
-  display: flex !important;
-  align-items: flex-start !important;
-  gap: 20px !important;
-  width: 100% !important;
-}
-
-.message-contenu-arte {
-  flex: 1 1 0% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-}
-
-/* Permet aux cartes PNJ et Bestiaire d'utiliser toute la largeur disponible */
-.sc-pnj-card {
-  max-width: 860px !important;
-}
-
-/* ==========================================================================
-   ÉLARGISSEMENT DE LA ZONE DES SUJETS & ALIGNEMENT GLOBAL (1380PX)
-   ========================================================================== */
+/* Largeur unifiée de tous les conteneurs principaux (Sujets, Pied de page, Panneaux) */
 #wrap,
 .wrap,
 #page-body,
@@ -5711,23 +5676,25 @@ html body#modernbb ul.linkbottom {
 }
 
 html body#modernbb .corps-message-artemis {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
     width: 100% !important;
     box-sizing: border-box !important;
 }
 
 html body#modernbb .message-contenu-arte {
+    flex: 1 1 0% !important;
     width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
 
-/* Permet aux cartes PNJ et Bestiaire d'utiliser toute la largeur disponible */
 .sc-pnj-card {
     max-width: 100% !important;
 }
 
-/* Étire la zone de texte SCEditor à 100 % de la largeur de la réponse rapide */
 html body#modernbb .reponse-rapide-artemis .sceditor-container,
 html body#modernbb .reponse-rapide-artemis .sceditor-container iframe,
 html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
@@ -5737,50 +5704,29 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
 }
 
 .avatar-du-membre-post img {
-  object-fit: cover !important;
-  object-position: top center !important;
+    object-fit: cover !important;
+    object-position: top center !important;
 }
 
 /* Empêche les smileys de s'étirer à 100% dans les messages */
 .message-contenu-arte img[src*="smiles"],
 .message-contenu-arte img.emojione,
 .postbody img[src*="smiles"] {
-  width: auto !important;
-  height: auto !important;
-  max-width: 32px !important;
-  max-height: 32px !important;
-  display: inline-block !important;
-  vertical-align: middle !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: 32px !important;
+    max-height: 32px !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
 }
 
-/* Remplace le rose par défaut (#9d2b6b) par le gris Umbra (#7c828d) pour les invités */
+/* Couleur Umbra (#7c828d) par défaut pour les invités */
 .un-message-artemis:not([style*="--jscouleur"]) {
-  --jscouleur: #7c828d !important;
+    --jscouleur: #7c828d !important;
 }
 
 .un-message-artemis:not([style*="--jscouleur"]) .infos-membre-arte {
-  background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
-}
-
-/* 1. Fil d'Ariane : passe automatiquement à la ligne avant de dépasser du cadre */
-.fil-ariane-arte,
-.fil-ariane-arte span {
-  display: inline-flex !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  row-gap: 6px !important;
-  max-width: 100% !important;
-  box-sizing: border-box !important;
-}
-
-/* 2. Empêche la PA d'être rognée à droite sur mobile/tablette */
-html body#modernbb {
-  min-width: 1420px !important;
-}
-
-/* Permet à tous les conteneurs (width: 90%) d'atteindre leurs 1380px complets */
-html body#modernbb {
-  min-width: 1560px !important;
+    background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
 }
 
 
