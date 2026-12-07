@@ -5777,4 +5777,9 @@ html body#modernbb {
   min-width: 1420px !important;
 }
 
+/* Permet à tous les conteneurs (width: 90%) d'atteindre leurs 1380px complets */
+html body#modernbb {
+  min-width: 1560px !important;
+}
+
 
