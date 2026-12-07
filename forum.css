@@ -5729,4 +5729,65 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
 }
 
+/* ==========================================================================
+   RESTAURATION DU PLEIN ÉCRAN MOBILE (COMPORTEMENT VERSION 1.0 SUR TACTILE)
+   ========================================================================== */
+@media only screen and (hover: none) and (pointer: coarse) {
+    html,
+    body#modernbb {
+        width: 1020px !important;
+        min-width: 1020px !important;
+        max-width: 1020px !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        background-color: #19191c !important;
+        background-image: none !important;
+        overflow-x: hidden !important;
+    }
+
+    html body#modernbb div#fa_toolbar {
+        min-width: 1020px !important;
+    }
+
+    /* Tous les conteneurs remplissent 980px sur les 1020px de l'écran mobile (comme la v1.0) */
+    html body#modernbb #banniere-header,
+    html body#modernbb div#page-header::after,
+    html body#modernbb #wrap,
+    html body#modernbb #page-body,
+    html body#modernbb .un-message-artemis,
+    html body#modernbb .titre-sujet-arte,
+    html body#modernbb .fil-ariane-arte,
+    html body#modernbb .nouveau-repondre-arte,
+    html body#modernbb .reponse-rapide-artemis,
+    html body#modernbb fieldset.jumpbox,
+    html body#modernbb fieldset.quickmod,
+    html body#modernbb .panel:not(:has(#PA)),
+    html body#modernbb #page-footer,
+    html body#modernbb ul.linkbottom {
+        width: 980px !important;
+        max-width: 980px !important;
+        min-width: 0 !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        box-sizing: border-box !important;
+    }
+
+    /* La PA (950px + flèche latérale) et le QEEL (950px + padding) rentrent sans aucune coupure */
+    html body#modernbb #PA,
+    html body#modernbb .forabg.starlight-cat,
+    html body#modernbb .content_qeel_arte {
+        width: 950px !important;
+        max-width: 950px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Fil d'Ariane fluide qui revient proprement à la ligne */
+    html body#modernbb .fil-ariane-arte > span {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 6px !important;
+        max-width: calc(100% - 45px) !important;
+    }
+}
 
