@@ -5739,14 +5739,13 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
         padding: 0 !important;
         background-color: #19191c !important;
         background-image: none !important;
-        overflow-x: hidden !important;
+        overflow-x: visible !important;
     }
 
     html body#modernbb div#fa_toolbar {
         min-width: 1020px !important;
     }
 
-    /* Tous les conteneurs remplissent 980px sur les 1020px de l'écran mobile (comme la v1.0) */
     html body#modernbb #banniere-header,
     html body#modernbb div#page-header::after,
     html body#modernbb #wrap,
@@ -5769,7 +5768,6 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
         box-sizing: border-box !important;
     }
 
-    /* La PA (950px + flèche latérale) et le QEEL (950px + padding) rentrent sans aucune coupure */
     html body#modernbb #PA,
     html body#modernbb .forabg.starlight-cat,
     html body#modernbb .content_qeel_arte {
@@ -5779,12 +5777,23 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
         margin-right: auto !important;
     }
 
-    /* Fil d'Ariane fluide qui revient proprement à la ligne */
+    /* Empêche le fil d'Ariane sur 2 lignes de chevaucher les boutons "Poster / Verrouillé" */
+    html body#modernbb .fil-ariane-arte {
+        height: auto !important;
+        margin-bottom: 16px !important;
+    }
+
     html body#modernbb .fil-ariane-arte > span {
         display: flex !important;
         flex-wrap: wrap !important;
         gap: 6px !important;
         max-width: calc(100% - 45px) !important;
     }
+
+    html body#modernbb .nouveau-repondre-arte {
+        clear: both !important;
+        margin-top: 12px !important;
+    }
 }
+
 
