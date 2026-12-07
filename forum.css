@@ -999,16 +999,18 @@ html body#modernbb .content_qeel_arte .avaposition {
     position: relative !important;
     z-index: 10 !important;
 }
-/* Remet le grand render pdvz.png à sa place d'origine et met uniquement la tête sx1h.png devant */
-html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
-    position: absolute !important;
-    z-index: 4 !important;
-}
-
+/* Le grand render en pied sx1h.png reste derrière les boîtes texte */
 html body#modernbb .content_qeel_arte img[src*="sx1h.png"] {
     position: relative !important;
-    z-index: 15 !important;
+    z-index: 1 !important;
 }
+
+/* Le petit sticker pdvz.png garde sa position absolue */
+html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
+    position: absolute !important;
+    z-index: 5 !important;
+}
+
 
 /* Centre parfaitement verticalement et horizontalement le nom du groupe dans son cadre */
 .crew_color h5 {
