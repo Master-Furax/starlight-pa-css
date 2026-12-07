@@ -957,7 +957,8 @@ html body#modernbb .content_qeel_arte .messandmember {
 }
 
 html body#modernbb .content_qeel_arte .members_online {
-    position: static !important;
+    position: relative !important;
+    z-index: 4 !important;
     overflow: hidden !important;
 }
 
