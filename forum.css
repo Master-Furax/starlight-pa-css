@@ -995,6 +995,11 @@ text-transform: uppercase; font-size: 34px !important; text-align: left; height:
   align-items: center; 
   display: flex; }
 
+html body#modernbb .content_qeel_arte .avaposition {
+    position: relative !important;
+    z-index: 10 !important;
+}
+
 /* Centre parfaitement verticalement et horizontalement le nom du groupe dans son cadre */
 .crew_color h5 {
     width: 227px !important;
@@ -5778,39 +5783,36 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
         margin-left: auto !important;
         margin-right: auto !important;
     }
-   
-     html body#modernbb .fil-ariane-arte {
-        height: auto !important;
-        padding: 4px 48px 4px 54px !important;
-        margin-bottom: 18px !important;
-    }
+}
+/* Fil d'Ariane fluide PC + Mobile : ne passe jamais sous les boutons "Poster / Verrouillé" */
+html body#modernbb .fil-ariane-arte {
+    height: auto !important;
+    padding: 4px 48px 4px 54px !important;
+    margin-bottom: 18px !important;
+}
 
-    html body#modernbb .fil-ariane-arte::before {
-        top: 18px !important;
-        transform: none !important;
-    }
+html body#modernbb .fil-ariane-arte::before {
+    top: 18px !important;
+    transform: none !important;
+}
 
-    html body#modernbb .fil-ariane-arte::after {
-        top: 18px !important;
-        height: calc(100% + 14px) !important;
-    }
+html body#modernbb .fil-ariane-arte::after {
+    top: 18px !important;
+    height: calc(100% + 14px) !important;
+}
 
-    html body#modernbb .fil-ariane-arte > span {
-        display: flex !important;
-        flex-wrap: wrap !important;
-        gap: 6px !important;
-        max-width: 100% !important;
-    }
+html body#modernbb .fil-ariane-arte > span {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    max-width: 100% !important;
+}
 
-    html body#modernbb .fil-ariane-arte > span a {
-        font-size: 14.5px !important;
-        padding: 4px 9px !important;
-    }
-
-    html body#modernbb .nouveau-repondre-arte {
-        clear: both !important;
-        margin-top: 12px !important;
-    }
+html body#modernbb .nouveau-repondre-arte {
+    clear: both !important;
+    margin-top: 12px !important;
 }
 
 
+   
