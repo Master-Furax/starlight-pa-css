@@ -7450,7 +7450,7 @@ html body#modernbb .sc-sig .sc-sig1-info {
 /* =========================================
    ADAPTATION MOBILE FICHES & SIGNATURES (<= 768PX)
    ========================================= */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 980px) {
   /* Fiches de présentation (Hero + grilles 2 colonnes en 1 colonne) */
   .sc-fp-hero,
   .sc-fp-grid-2,
