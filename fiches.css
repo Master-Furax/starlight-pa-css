@@ -7446,3 +7446,70 @@ html body#modernbb .sc-sig .sc-sig1-info {
   border-radius: 20px !important;
   filter: invert(0.9) hue-rotate(180deg) !important;
 }
+
+/* =========================================
+   ADAPTATION MOBILE FICHES & SIGNATURES (<= 768PX)
+   ========================================= */
+@media only screen and (max-width: 768px) {
+  /* Fiches de présentation (Hero + grilles 2 colonnes en 1 colonne) */
+  .sc-fp-hero,
+  .sc-fp-grid-2,
+  .sc-fp-id-row {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .sc-fp-hero-avatar,
+  .sc-fp-hero-avatar img,
+  .sc-fp-id-avatar,
+  .sc-fp-id-avatar img {
+    width: 100% !important;
+    max-width: 240px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .sc-fp-hero-name {
+    font-size: 32px !important;
+    word-break: break-word !important;
+  }
+
+  /* Fiches RP avec avatars latéraux (passe au-dessus du texte sur mobile) */
+  .sc-rp4-split,
+  .sc-rp4-split.is-right {
+    flex-direction: column !important;
+  }
+
+  .sc-rp4-aside,
+  .sc-rp4-aside.is-compact,
+  .sc-rp4-aside.is-mini {
+    flex: none !important;
+    width: 100% !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    border-right: none !important;
+    border-left: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+
+  /* Signatures RP sur mobile */
+  html body#modernbb .sc-sig .sc-sig1-row,
+  .sc-sig2-top {
+    flex-direction: column !important;
+  }
+
+  html body#modernbb .sc-sig .sc-sig1-banner,
+  html body#modernbb .sc-sig .sc-sig1-banner img,
+  .sc-sig2-idimg,
+  .sc-sig2-idimg img {
+    flex: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 180px !important;
+    border-right: none !important;
+  }
+}
+
+
+
