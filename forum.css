@@ -925,16 +925,48 @@ text-transform: uppercase; font-size: 34px !important; text-align: left; height:
 .content_qeel_arte .groupe_qeel {
     z-index: 5 !important;
 }
-/* Remet toutes les boîtes de texte et pastilles du QEEL devant le grand render sx1h.png */
-html body#modernbb .content_qeel_arte .qeel_bloc2,
-html body#modernbb .content_qeel_arte .qeel_bloc3,
-html body#modernbb .content_qeel_arte .qeel_bloc4,
-html body#modernbb .content_qeel_arte .block_lastvisit,
-html body#modernbb .content_qeel_arte .crew_color {
+
+
+/* ==========================================================================
+   HIÉRARCHIE DES CALQUES DU QEEL (CHAT, INSULAIRES, GROUPES & GENCHI)
+   ========================================================================== */
+
+/* 1. Genchi (sx1h.png) : tête devant le dragon du haut, mais corps derrière les boîtes */
+html body#modernbb .content_qeel_arte img[src*="sx1h.png"] {
     position: relative !important;
-    z-index: 10 !important;
+    z-index: 2 !important;
 }
 
+/* 2. Boîtes texte de base (Statistiques, Bienvenue, Visites) devant le manteau de Genchi */
+html body#modernbb .content_qeel_arte .qeel_bloc3,
+html body#modernbb .content_qeel_arte .qeel_bloc4,
+html body#modernbb .content_qeel_arte .block_lastvisit {
+    position: relative !important;
+    z-index: 5 !important;
+}
+
+/* 3. Ne pas mettre position:relative sur .qeel_bloc2 pour garder INSULAIRES bien calé */
+html body#modernbb .content_qeel_arte .qeel_bloc2 {
+    position: static !important;
+}
+
+html body#modernbb .content_qeel_arte .messandmember,
+html body#modernbb .content_qeel_arte .members_online {
+    position: relative !important;
+    z-index: 6 !important;
+}
+
+/* 4. Le chat noir (pdvz.png) et les descriptions de groupes tout au premier plan */
+html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
+    position: absolute !important;
+    z-index: 12 !important;
+}
+
+html body#modernbb .content_qeel_arte .crew_color,
+html body#modernbb .content_qeel_arte .groupe_qeel {
+    position: relative !important;
+    z-index: 15 !important;
+}
 
 .messandmember {
     background: linear-gradient(274deg, #706083, #bb768a, #f9d08b) !important;
