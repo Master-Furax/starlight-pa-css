@@ -945,7 +945,7 @@ html body#modernbb .content_qeel_arte .block_lastvisit {
     z-index: 5 !important;
 }
 
-/* 3. Garde INSULAIRES bien calé et supprime la scrollbar de .members_online */
+/* 3. Garde INSULAIRES bien calé et habille discrètement la scrollbar de .members_online */
 html body#modernbb .content_qeel_arte .qeel_bloc2 {
     position: static !important;
 }
@@ -956,8 +956,13 @@ html body#modernbb .content_qeel_arte .members_online {
     z-index: 6 !important;
 }
 
-html body#modernbb .content_qeel_arte .members_online {
-    overflow: hidden !important;
+html body#modernbb .content_qeel_arte .members_online::-webkit-scrollbar {
+    width: 4px !important;
+}
+
+html body#modernbb .content_qeel_arte .members_online::-webkit-scrollbar-thumb {
+    background: #9d2b6b !important;
+    border-radius: 4px !important;
 }
 
 /* 4. Avatar membre, chat noir (pdvz.png) et descriptions de groupes au premier plan */
