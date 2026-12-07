@@ -5763,15 +5763,15 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
 
 
 /* =========================================
-   ADAPTATION MOBILE GLOBALE (ÉCRANS <= 768PX)
+   ADAPTATION MOBILE GLOBALE (ÉCRANS <= 980PX)
    ========================================= */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 980px) {
   html, body#modernbb {
     overflow-x: hidden !important;
-    max-width: 100vw !important;
+    max-width: 100% !important;
   }
 
-  /* Bannière et bande dégradée à 100% sur mobile */
+  /* Bannière et bande dégradée à 100% */
   html body#modernbb #banniere-header,
   html body#modernbb div#page-header::after {
     width: 100% !important;
@@ -5785,20 +5785,23 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     min-height: 220px !important;
   }
 
-  /* Fil d'Ariane qui revient proprement à la ligne sans sortir */
+  /* Fil d'Ariane qui revient à la ligne sans jamais déborder */
   .fil-ariane-arte,
   .fil-ariane-arte span {
     display: flex !important;
     flex-wrap: wrap !important;
+    white-space: normal !important;
     gap: 5px !important;
+    width: 100% !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
   }
 
-  /* Conteneurs PA, Catégories et Sujets à 100% sans coupure à droite */
-  #wrap, .forabg, .forumbg, .panel, .post {
+  /* Conteneurs PA, Catégories et Sujets verrouillés à la largeur écran */
+  #wrap, .pa-container, .forabg, .forumbg, .panel, .post, .postbody {
     width: 100% !important;
     max-width: 100% !important;
+    min-width: 0 !important;
     box-sizing: border-box !important;
   }
 }
