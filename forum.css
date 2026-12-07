@@ -29,7 +29,7 @@ body#modernbb {
     background-image:
         radial-gradient(circle at 12% 35%, rgba(157, 43, 107, 0.16) 0%, transparent 35%),
         radial-gradient(circle at 88% 65%, rgba(216, 155, 60, 0.14) 0%, transparent 35%) !important;
-    background-attachment: scroll !important;
+    background-attachment: fixed !important;
 }
 
 body#modernbb {
@@ -4135,10 +4135,7 @@ html body#modernbb #banniere-header img {
         min-width: 1020px !important;
         margin: 0 auto !important;
         padding: 0 !important;
-        background-attachment: scroll !important;
-        background-size: cover !important;
-        background-position: center top !important;
-    }
+}
 
     /* Force Chrome Android à afficher la barre colorée + Connexion / S'enregistrer */
     html body#modernbb div#fa_toolbar {
