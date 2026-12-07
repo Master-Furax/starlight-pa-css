@@ -5641,17 +5641,25 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
         margin-right: auto !important;
         box-sizing: border-box !important;
     }
-
+   
     html body#modernbb #PA,
-    html body#modernbb .forabg.starlight-cat,
-    html body#modernbb .content_qeel_arte {
+    html body#modernbb .forabg.starlight-cat {
         width: 970px !important;
         max-width: 970px !important;
         box-sizing: border-box !important;
         margin-left: auto !important;
         margin-right: auto !important;
     }
+
+    html body#modernbb .content_qeel_arte {
+        width: 930px !important;
+        max-width: 930px !important;
+        box-sizing: content-box !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
 }
+
 /* Fil d'Ariane fluide PC + Mobile : ne passe jamais sous les boutons "Poster / Verrouillé" */
 html body#modernbb .fil-ariane-arte {
     height: auto !important;
