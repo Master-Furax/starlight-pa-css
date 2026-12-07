@@ -999,6 +999,16 @@ html body#modernbb .content_qeel_arte .avaposition {
     position: relative !important;
     z-index: 10 !important;
 }
+/* Force le render de Genchi (pdvz.png) et l'avatar au-dessus de la bannière dragon sur PC et Mobile */
+html body#modernbb .content_qeel_arte {
+    overflow: visible !important;
+}
+
+html body#modernbb .content_qeel_arte img[src*="pdvz.png"],
+html body#modernbb .content_qeel_arte img[src*="sx1h.png"] {
+    position: relative !important;
+    z-index: 15 !important;
+}
 
 /* Centre parfaitement verticalement et horizontalement le nom du groupe dans son cadre */
 .crew_color h5 {
