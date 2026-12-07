@@ -5761,4 +5761,20 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
   background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
 }
 
+/* 1. Fil d'Ariane : passe automatiquement à la ligne avant de dépasser du cadre */
+.fil-ariane-arte,
+.fil-ariane-arte span {
+  display: inline-flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  row-gap: 6px !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* 2. Empêche la PA d'être rognée à droite sur mobile/tablette */
+html body#modernbb {
+  min-width: 1420px !important;
+}
+
 
