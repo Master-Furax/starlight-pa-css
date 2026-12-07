@@ -999,12 +999,12 @@ html body#modernbb .content_qeel_arte .avaposition {
     position: relative !important;
     z-index: 10 !important;
 }
-/* Force le render de Genchi (pdvz.png) et l'avatar au-dessus de la bannière dragon sur PC et Mobile */
-html body#modernbb .content_qeel_arte {
-    overflow: visible !important;
+/* Remet le grand render pdvz.png à sa place d'origine et met uniquement la tête sx1h.png devant */
+html body#modernbb .content_qeel_arte img[src*="pdvz.png"] {
+    position: absolute !important;
+    z-index: 4 !important;
 }
 
-html body#modernbb .content_qeel_arte img[src*="pdvz.png"],
 html body#modernbb .content_qeel_arte img[src*="sx1h.png"] {
     position: relative !important;
     z-index: 15 !important;
