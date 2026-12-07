@@ -5525,17 +5525,16 @@ html body#modernbb .fil-ariane-arte > span a {
     }
 }
 
-/* Largeur 1520px sur PC (Accueil, Catégories et Sujets, sans toucher au mobile) */
+/* Élargit UNIQUEMENT la lecture des sujets (viewtopic_body) sans toucher aux catégories ni à l'accueil */
 @media only screen and (min-width: 1025px) and (pointer: fine) {
-    html body#modernbb #wrap,
-    html body#modernbb #page-body {
+    html body#modernbb #wrap:has(.un-message-artemis),
+    html body#modernbb #page-body:has(.un-message-artemis) {
         width: 96% !important;
         max-width: 1520px !important;
         margin-left: auto !important;
         margin-right: auto !important;
     }
 
-    html body#modernbb .forabg.starlight-cat,
     html body#modernbb .un-message-artemis,
     html body#modernbb .titre-sujet-arte,
     html body#modernbb .fil-ariane-arte,
