@@ -45,11 +45,12 @@ body#modernbb {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
-    width: 1000px !important;
-    max-width: 100% !important;
+    width: 90% !important;
+    max-width: 1380px !important;
     margin: 0 auto !important;
     padding: 0 !important;
 }
+
 
 /* Conteneur d'en-tête transparent pour laisser le fond du forum sur les côtés */
 div#page-header {
