@@ -5525,25 +5525,30 @@ html body#modernbb .fil-ariane-arte > span a {
     }
 }
 
-/* Largeur unifiée de tous les conteneurs principaux (Sujets, Pied de page, Panneaux) */
-#wrap,
-.wrap,
-#page-body,
-.un-message-artemis,
-html body#modernbb .titre-sujet-arte,
-html body#modernbb .fil-ariane-arte,
-html body#modernbb .nouveau-repondre-arte,
-html body#modernbb .reponse-rapide-artemis,
-html body#modernbb fieldset.jumpbox,
-html body#modernbb fieldset.quickmod,
-html body#modernbb .panel:not(:has(#PA)),
-html body#modernbb #page-footer,
-html body#modernbb ul.linkbottom {
-    max-width: 1380px !important;
-    width: 90% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    box-sizing: border-box !important;
+/* Largeur 1520px sur PC (Accueil, Catégories et Sujets, sans toucher au mobile) */
+@media only screen and (min-width: 1025px) and (pointer: fine) {
+    html body#modernbb #wrap,
+    html body#modernbb #page-body {
+        width: 96% !important;
+        max-width: 1520px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    html body#modernbb .forabg.starlight-cat,
+    html body#modernbb .un-message-artemis,
+    html body#modernbb .titre-sujet-arte,
+    html body#modernbb .fil-ariane-arte,
+    html body#modernbb .nouveau-repondre-arte,
+    html body#modernbb .reponse-rapide-artemis,
+    html body#modernbb fieldset.jumpbox,
+    html body#modernbb fieldset.quickmod {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        box-sizing: border-box !important;
+    }
 }
 
 html body#modernbb .corps-message-artemis {
