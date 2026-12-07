@@ -5762,3 +5762,43 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
 }
 
 
+/* =========================================
+   ADAPTATION MOBILE GLOBALE (ÉCRANS <= 768PX)
+   ========================================= */
+@media only screen and (max-width: 768px) {
+  html, body#modernbb {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+  }
+
+  /* Bannière et bande dégradée à 100% sur mobile */
+  html body#modernbb #banniere-header,
+  html body#modernbb div#page-header::after {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-left: none !important;
+    border-right: none !important;
+  }
+
+  html body#modernbb #banniere-header {
+    height: 220px !important;
+    min-height: 220px !important;
+  }
+
+  /* Fil d'Ariane qui revient proprement à la ligne sans sortir */
+  .fil-ariane-arte,
+  .fil-ariane-arte span {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 5px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Conteneurs PA, Catégories et Sujets à 100% sans coupure à droite */
+  #wrap, .forabg, .forumbg, .panel, .post {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
