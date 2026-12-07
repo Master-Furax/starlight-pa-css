@@ -7275,16 +7275,17 @@ html body#modernbb .sc-sig .sc-sig1-info {
   margin: 0 !important;
 }
 
-@media (max-width: 560px) {
-  .sc-sig1-row,
-  .sc-sig2-top {
-    flex-direction: column !important;
-  }
-  .sc-sig1-banner {
-    width: 100% !important;
-    border-right: none !important;
-    border-bottom: 2px solid var(--sig-accent) !important;
-  }
+/* Verrouille la Signature 02 en ligne horizontale (image à gauche + infos à droite) */
+html body#modernbb .sc-sig .sc-sig2-top {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+}
+
+html body#modernbb .sc-sig .sc-sig2-idimg {
+  flex: 0 0 230px !important;
+  width: 230px !important;
+  height: 200px !important;
 }
 
 .sc-sig2-meta {
