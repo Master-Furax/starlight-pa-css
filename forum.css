@@ -5771,23 +5771,40 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     html body#modernbb #PA,
     html body#modernbb .forabg.starlight-cat,
     html body#modernbb .content_qeel_arte {
-        width: 950px !important;
-        max-width: 950px !important;
+        width: 970px !important;
+        max-width: 970px !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
         margin-left: auto !important;
         margin-right: auto !important;
     }
-
-    /* Empêche le fil d'Ariane sur 2 lignes de chevaucher les boutons "Poster / Verrouillé" */
-    html body#modernbb .fil-ariane-arte {
+   
+     html body#modernbb .fil-ariane-arte {
         height: auto !important;
-        margin-bottom: 16px !important;
+        padding: 4px 48px 4px 54px !important;
+        margin-bottom: 18px !important;
+    }
+
+    html body#modernbb .fil-ariane-arte::before {
+        top: 18px !important;
+        transform: none !important;
+    }
+
+    html body#modernbb .fil-ariane-arte::after {
+        top: 18px !important;
+        height: calc(100% + 14px) !important;
     }
 
     html body#modernbb .fil-ariane-arte > span {
         display: flex !important;
         flex-wrap: wrap !important;
         gap: 6px !important;
-        max-width: calc(100% - 45px) !important;
+        max-width: 100% !important;
+    }
+
+    html body#modernbb .fil-ariane-arte > span a {
+        font-size: 14.5px !important;
+        padding: 4px 9px !important;
     }
 
     html body#modernbb .nouveau-repondre-arte {
