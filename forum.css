@@ -5741,3 +5741,9 @@ html body#modernbb #container {
     overflow-x: visible !important;
     overflow-y: visible !important;
 }
+
+/* Masque le bloc de connexion rapide vide affiché aux invités au-dessus de la PA */
+.panel:has(form[name="form_login"]),
+.panel:has(.user_login_form) {
+    display: none !important;
+}
