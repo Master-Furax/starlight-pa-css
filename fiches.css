@@ -7448,6 +7448,227 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
   filter: invert(0.9) hue-rotate(180deg) !important;
 }
 
+/* =========================================================
+   SIGNATURE #3 DUO — DOUBLE IMAGE HOVER & COULEUR DE GROUPE AUTO
+   ========================================================= */
+.sc-sig3-duo {
+    --grp-color: var(--jscouleur, #9d2b6b);
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    margin: 10px auto;
+    padding: 18px 16px 22px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #1b1a1e 0%, #121215 100%);
+    border: 1px solid #3a373f;
+    border-top: 2px solid var(--grp-color);
+    border-radius: 18px 0;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.75);
+    font-family: var(--textes, 'Roboto', sans-serif);
+    color: #f4efe6;
+}
+
+/* Titre haut droite + bande couleur du groupe */
+.sc-sig3-duo-top {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-bottom: -10px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.sc-sig3-duo-title {
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #f4efe6;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95);
+    margin-right: 6px;
+}
+
+.sc-sig3-duo-sub {
+    background: var(--grp-color);
+    color: #f4efe6;
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 2px 12px;
+    border-radius: 6px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.65);
+    margin-top: 2px;
+}
+
+/* 2 images côte à côte en couleur */
+.sc-sig3-duo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.sc-sig3-duo-card {
+    position: relative;
+    height: 138px;
+    overflow: hidden;
+    border: 1px solid #524d59;
+    border-radius: 12px 0;
+    background: #0e0e10;
+}
+
+.sc-sig3-duo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease, filter 0.35s ease;
+}
+
+.sc-sig3-duo-card:hover img {
+    transform: scale(1.06);
+    filter: brightness(0.32) blur(1.5px);
+}
+
+/* Volet hover interne sur chaque image */
+.sc-sig3-duo-hover {
+    position: absolute;
+    inset: 0;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    background: radial-gradient(circle, rgba(20, 20, 24, 0.65) 0%, rgba(12, 12, 15, 0.92) 100%);
+}
+
+.sc-sig3-duo-card:hover .sc-sig3-duo-hover {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hover gauche : Statut + Liens */
+.sc-sig3-duo-status {
+    font-size: 11.5px;
+    line-height: 1.35;
+    color: #f4efe6;
+}
+
+.sc-sig3-duo-status strong {
+    display: block;
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--grp-color);
+}
+
+.sc-sig3-duo-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+.sc-sig3-duo-links a {
+    padding: 3px 8px;
+    background: var(--grp-color);
+    border: 1px solid #f4efe6;
+    border-radius: 6px 0;
+    color: #f4efe6 !important;
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.sc-sig3-duo-links a:hover {
+    filter: brightness(1.2);
+    transform: translateY(-1px);
+}
+
+/* Hover droite : Rang/Groupe + Lecteur Audio */
+.sc-sig3-duo-rank {
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--grp-color);
+    line-height: 1.2;
+}
+
+.sc-sig3-duo-track {
+    font-size: 11px;
+    color: #f4efe6;
+    opacity: 0.9;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sc-sig3-duo-hover audio {
+    width: 100%;
+    height: 26px;
+    border-radius: 8px;
+    filter: invert(0.92) hue-rotate(180deg);
+}
+
+/* Bloc bas chevauchant (Bandeau citation couleur groupe + Titre creux) */
+.sc-sig3-duo-bottom {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: -12px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.sc-sig3-duo-quote {
+    max-width: 58%;
+    background: var(--grp-color);
+    border-left: 3px solid #f4efe6;
+    padding: 5px 10px;
+    border-radius: 0 8px 0 8px;
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 12.5px;
+    line-height: 1.15;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: #f4efe6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+}
+
+.sc-sig3-duo-hollow {
+    font-family: var(--titres, 'Teko', sans-serif);
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 0.85;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-stroke: 1.2px var(--grp-color);
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.85);
+    margin-right: 4px;
+}
+
+
 /* ==========================================================================
    SIGNATURE CERCLE TIAMAT + LECTEUR MP3 FAÇON PA
    ========================================================================== */
