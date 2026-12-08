@@ -7648,7 +7648,7 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 .sc-sig3-duo-bottom {
     position: relative;
     display: flex;
-    align-items: flex-end;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 10px;
     margin-top: -12px;
