@@ -5549,6 +5549,17 @@ html body#modernbb .fil-ariane-arte > span a {
         box-sizing: border-box !important;
     }
 }
+/* Empêche le cadre de contenu d'être écrasé en hauteur quand le message est court */
+html body#modernbb .corps-message-artemis {
+    align-items: stretch !important;
+}
+
+html body#modernbb .message-contenu-arte {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    min-height: 100% !important;
+}
 
 html body#modernbb .corps-message-artemis {
     display: flex !important;
@@ -5602,6 +5613,14 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
 
 .un-message-artemis:not([style*="--jscouleur"]) .infos-membre-arte {
     background: linear-gradient(90deg, #141416 0%, color-mix(in srgb, #7c828d 35%, #1e1e20) 100%) !important;
+}
+
+/* Empêche un message ou une fiche d'être masqué ou coupé en lecture de sujet */
+html body#modernbb .message-contenu-arte,
+html body#modernbb .message-contenu-arte > div,
+html body#modernbb .content {
+    max-height: none !important;
+    overflow: visible !important;
 }
 
 /* ==========================================================================
