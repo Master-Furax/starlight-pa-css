@@ -5701,6 +5701,16 @@ html body#modernbb .nouveau-repondre-arte {
 html body#modernbb .nouveau-repondre-arte > div::after {
     position: relative !important;
     right: -7px !important;
-    top: 4px !important;
+    top: 8px !important;
 }
    
+/* Empêche #wrap et le corps du forum d'avoir une barre de défilement horizontale propre au-dessus du footer */
+html body#modernbb #wrap,
+html body#modernbb #page-body,
+html body#modernbb #main-content,
+html body#modernbb #outer-wrapper,
+html body#modernbb #wrapper,
+html body#modernbb #container {
+    overflow-x: visible !important;
+    overflow-y: visible !important;
+}
