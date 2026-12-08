@@ -7581,24 +7581,30 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 
 .sc-sig3-duo-links a {
     padding: 3px 8px;
-    background: var(--grp-color);
+    background: var(--grp-grad);
     border: 1px solid #f4efe6;
     border-radius: 6px 0;
-    color: #f4efe6 !important;
+    color: #ffffff !important;
     font-family: var(--titres, 'Teko', sans-serif);
     font-size: 12px;
     letter-spacing: 0.8px;
     text-transform: uppercase;
     text-decoration: none !important;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 0.6px #141416;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.95);
     transition: transform 0.2s ease, filter 0.2s ease;
 }
 
+.message-contenu-arte .sc-sig3-duo-links a:hover,
 .sc-sig3-duo-links a:hover {
     color: #ffffff !important;
-    filter: brightness(1.15) !important;
+    filter: brightness(1.12) !important;
     transform: translateY(-1px) !important;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85) !important;
+    -webkit-text-stroke: 0.8px #0e0e10 !important;
+    text-shadow: 0 1px 2px #000000 !important;
 }
+
 
 
 /* Hover droite : Rang/Groupe + Lecteur Audio */
