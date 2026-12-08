@@ -7452,18 +7452,16 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
    SIGNATURE #3 DUO — DOUBLE IMAGE HOVER & COULEUR DE GROUPE AUTO
    ========================================================= */
 .sc-sig3-duo {
-    --grp-color: var(--jscouleur, #9d2b6b);
+    --grp-color: var(--sig-accent, var(--jscouleur, #9d2b6b));
     position: relative;
     width: 100%;
     max-width: 520px;
-    margin: 10px auto;
-    padding: 18px 16px 22px;
+    margin: 6px auto;
+    padding: 8px 4px 12px;
     box-sizing: border-box;
-    background: linear-gradient(135deg, #1b1a1e 0%, #121215 100%);
-    border: 1px solid #3a373f;
-    border-top: 2px solid var(--grp-color);
-    border-radius: 18px 0;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.75);
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
     font-family: var(--textes, 'Roboto', sans-serif);
     color: #f4efe6;
 }
@@ -7658,13 +7656,13 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 .sc-sig3-duo-hollow {
     font-family: var(--titres, 'Teko', sans-serif);
     font-size: 27px;
-    font-weight: 700;
+    font-weight: 400;
     line-height: 0.85;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: transparent;
-    -webkit-text-stroke: 1.2px var(--grp-color);
-    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.85);
+    -webkit-text-stroke: 1.5px var(--grp-color);
+    text-shadow: none;
     margin-right: 4px;
 }
 
