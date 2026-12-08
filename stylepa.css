@@ -783,38 +783,112 @@ overflow: hidden;
 display: none;
 }
 
-/* Liste déroulante des pistes dans le lecteur PA */
+
+/* #PAmusique Playlist */
 #PAmusique {
-    height: auto !important;
-    min-height: 85px !important;
-    padding-top: 8px !important;
-    padding-bottom: 8px !important;
+    position: relative !important;
+    overflow: visible !important;
 }
 
-#PA-track-select {
-    width: 100% !important;
-    margin-top: 6px !important;
-    padding: 3px 8px !important;
-    background-color: #141416 !important;
-    color: #f4efe6 !important;
-    border: 1px solid #9e988e !important;
-    border-radius: 8px 0 !important;
-    font-family: var(--font, 'Oswald', sans-serif) !important;
-    font-size: 11.5px !important;
-    letter-spacing: 0.4px !important;
+#PAmusique-info {
+    position: relative !important;
+}
+
+/* Petit déclencheur texte discret en bas à droite de la barre de progression */
+#PA-playlist-toggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    margin-top: 4px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    color: #d89b3c !important;
+    font-family: var(--titres, 'Teko', sans-serif) !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
     cursor: pointer !important;
-    outline: none !important;
-    transition: border-color 0.2s ease !important;
+    transition: color 0.2s ease, transform 0.2s ease !important;
 }
 
-#PA-track-select:hover,
-#PA-track-select:focus {
-    border-color: #d89b3c !important;
-}
-
-#PA-track-select option {
-    background-color: #1e1e20 !important;
+#PA-playlist-toggle:hover {
     color: #f4efe6 !important;
+}
+
+#PA-playlist-toggle .pa-arrow {
+    display: inline-block !important;
+    font-size: 10px !important;
+    transition: transform 0.25s ease !important;
+}
+
+#PA-playlist-toggle.open .pa-arrow {
+    transform: rotate(90deg) !important;
+}
+
+/* Infobulle flottante de la playlist (n'agrandit pas le lecteur) */
+#PA-playlist-popover {
+    display: none !important;
+    position: absolute !important;
+    top: calc(100% + 6px) !important;
+    right: 0 !important;
+    width: 280px !important;
+    max-height: 210px !important;
+    overflow-y: auto !important;
+    background: #141416 !important;
+    border: 1.5px solid #d89b3c !important;
+    border-radius: 16px 0 !important;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.92) !important;
+    padding: 6px !important;
+    z-index: 999 !important;
+}
+
+#PA-playlist-popover.open {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+}
+
+/* Pistes cliquables dans l'infobulle */
+.pa-playlist-item {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    padding: 5px 10px !important;
+    border-radius: 8px 0 !important;
+    background: transparent !important;
+    border: none !important;
+    color: #f4efe6 !important;
+    font-family: var(--textes, 'Roboto', sans-serif) !important;
+    font-size: 11.5px !important;
+    text-align: left !important;
+    cursor: pointer !important;
+    transition: background 0.2s ease, padding-left 0.2s ease !important;
+}
+
+.pa-playlist-item:hover {
+    background: rgba(157, 43, 107, 0.35) !important;
+    padding-left: 13px !important;
+}
+
+.pa-playlist-item.active {
+    background: linear-gradient(90deg, #9d2b6b, #d89b3c) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+.pa-playlist-item-title {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+.pa-playlist-item-artist {
+    flex-shrink: 0 !important;
+    font-size: 10px !important;
+    opacity: 0.75 !important;
 }
 
 
