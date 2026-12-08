@@ -5550,28 +5550,38 @@ html body#modernbb .fil-ariane-arte > span a {
     }
 }
 
-/* Empêche .signature_div de s'insérer à droite du message et de l'écraser à 53px */
+/* Grille 2 colonnes d'origine : avatar à gauche sur toute la hauteur, message + signature empilés à droite */
 html body#modernbb .corps-message-artemis {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: flex-start !important;
-   gap: 20px !important; 
-   width: 100% !important; 
-   box-sizing: border-box !important;
+    display: grid !important;
+    grid-template-columns: 260px minmax(0, 1fr) !important;
+    column-gap: 20px !important;
+    row-gap: 16px !important;
+    align-items: start !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
 }
 
-html body#modernbb .message-contenu-arte {
-    flex: 1 1 calc(100% - 280px) !important;
-    width: auto !important;
+html body#modernbb .corps-message-artemis > .avatar-du-membre-post {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 3 !important;
+}
+
+html body#modernbb .corps-message-artemis > .message-contenu-arte {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+    width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
 
-html body#modernbb .signature_div {
-    flex: 0 0 100% !important;
+html body#modernbb .corps-message-artemis > .signature_div {
+    grid-column: 2 / 3 !important;
+    grid-row: 2 / 3 !important;
     width: 100% !important;
-    margin-top: 16px !important;
+    max-width: 100% !important;
+    margin-top: 0 !important;
+    box-sizing: border-box !important;
 }
 
 
