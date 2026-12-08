@@ -7679,3 +7679,5 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
   margin-left: 0 !important;
 }
 
+.sc-sig-player audio { display: none !important; }
+
