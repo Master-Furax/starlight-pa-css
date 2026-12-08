@@ -5549,10 +5549,6 @@ html body#modernbb .fil-ariane-arte > span a {
         box-sizing: border-box !important;
     }
 }
-/* Empêche le cadre de contenu d'être écrasé en hauteur quand le message est court */
-html body#modernbb .corps-message-artemis {
-    align-items: stretch !important;
-}
 
 html body#modernbb .message-contenu-arte {
     display: flex !important;
@@ -5563,7 +5559,7 @@ html body#modernbb .message-contenu-arte {
 
 html body#modernbb .corps-message-artemis {
     display: flex !important;
-    align-items: flex-start !important;
+    align-items: stretch !important;
     gap: 20px !important;
     width: 100% !important;
     box-sizing: border-box !important;
