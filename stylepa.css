@@ -782,6 +782,39 @@ overflow: hidden;
 #recent-topics .h3 {
 display: none;
 }
-/******* FIN PA *******/
+
+/* Liste déroulante des pistes dans le lecteur PA */
+#PAmusique {
+    height: auto !important;
+    min-height: 85px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+}
+
+#PA-track-select {
+    width: 100% !important;
+    margin-top: 6px !important;
+    padding: 3px 8px !important;
+    background-color: #141416 !important;
+    color: #f4efe6 !important;
+    border: 1px solid #9e988e !important;
+    border-radius: 8px 0 !important;
+    font-family: var(--font, 'Oswald', sans-serif) !important;
+    font-size: 11.5px !important;
+    letter-spacing: 0.4px !important;
+    cursor: pointer !important;
+    outline: none !important;
+    transition: border-color 0.2s ease !important;
+}
+
+#PA-track-select:hover,
+#PA-track-select:focus {
+    border-color: #d89b3c !important;
+}
+
+#PA-track-select option {
+    background-color: #1e1e20 !important;
+    color: #f4efe6 !important;
+}
 
 
