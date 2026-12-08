@@ -7666,6 +7666,21 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
     margin-right: 4px;
 }
 
+/* Dégradé dynamique des groupes sur les bandeaux et boutons de la Signature #3 Duo */
+.sc-sig3-duo {
+    --grp-grad: var(--sig-grad, linear-gradient(90deg, #8e245d 0%, #d89b3c 100%));
+}
+
+.sc-sig3-duo-sub,
+.sc-sig3-duo-quote,
+.sc-sig3-duo-links a {
+    background: var(--grp-grad) !important;
+}
+
+.sc-sig3-duo-quote {
+    border-left: 3px solid var(--grp-color) !important;
+}
+
 
 /* ==========================================================================
    SIGNATURE CERCLE TIAMAT + LECTEUR MP3 FAÇON PA
