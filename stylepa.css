@@ -1043,3 +1043,12 @@ display: none;
     cursor: pointer !important;
 }
 
+.pa-mini-tool-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.pa-mini-tool-btn.active svg {
+    filter: drop-shadow(0 0 5px rgba(216, 155, 60, 0.75)) !important;
+}
