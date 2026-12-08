@@ -827,11 +827,26 @@ display: none;
     transform: rotate(90deg) !important;
 }
 
-/* Infobulle flottante de la playlist (n'agrandit pas le lecteur) */
+/* Infobulle flottante de la playlist */
+#PA,
+#PAhaut,
+#PAdroite,
+#PAmusique,
+#PAmusique-info {
+    overflow: visible !important;
+}
+
+#PAdroite,
+#PAmusique {
+    z-index: 50 !important;
+}
+
+/* Infobulle flottante au-dessus de tout */
 #PA-playlist-popover {
     display: none !important;
     position: absolute !important;
     top: calc(100% + 6px) !important;
+    bottom: auto !important;
     right: 0 !important;
     width: 280px !important;
     max-height: 210px !important;
@@ -839,10 +854,12 @@ display: none;
     background: #141416 !important;
     border: 1.5px solid #d89b3c !important;
     border-radius: 16px 0 !important;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.92) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.95) !important;
     padding: 6px !important;
-    z-index: 999 !important;
+    z-index: 9999 !important;
 }
+
+
 
 #PA-playlist-popover.open {
     display: flex !important;
