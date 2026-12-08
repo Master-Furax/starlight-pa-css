@@ -908,4 +908,23 @@ display: none;
     opacity: 0.75 !important;
 }
 
+/* Libère le dépassement sur tous les conteneurs de la PA, y compris ceux de Forumactif */
+.panel.introduction,
+.panel.introduction .mes-txt,
+#PA,
+#PAhaut,
+#PAdroite,
+#PAmusique,
+#PAmusique-info {
+    overflow: visible !important;
+}
+
+.panel.introduction,
+#PA,
+#PAdroite,
+#PAmusique {
+    position: relative !important;
+    z-index: 50 !important;
+}
+
 
