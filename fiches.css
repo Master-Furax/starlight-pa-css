@@ -7594,9 +7594,12 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 }
 
 .sc-sig3-duo-links a:hover {
-    filter: brightness(1.2);
-    transform: translateY(-1px);
+    color: #ffffff !important;
+    filter: brightness(1.15) !important;
+    transform: translateY(-1px) !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85) !important;
 }
+
 
 /* Hover droite : Rang/Groupe + Lecteur Audio */
 .sc-sig3-duo-rank {
