@@ -7605,6 +7605,14 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
     text-shadow: 0 1px 2px #000000 !important;
 }
 
+/* Contour sombre net derrière le texte des bandeaux pour une lisibilité parfaite sur les dégradés clairs */
+.sc-sig3-duo-sub,
+.sc-sig3-duo-quote {
+    color: #ffffff !important;
+    paint-order: stroke fill !important;
+    -webkit-text-stroke: 0.7px #141416 !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+}
 
 
 /* Hover droite : Rang/Groupe + Lecteur Audio */
