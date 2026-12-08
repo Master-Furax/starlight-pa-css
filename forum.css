@@ -5553,8 +5553,8 @@ html body#modernbb .fil-ariane-arte > span a {
 /* Grille 2 colonnes d'origine : avatar à gauche sur toute la hauteur, message + signature empilés à droite */
 html body#modernbb .corps-message-artemis {
     display: grid !important;
-    grid-template-columns: 260px minmax(0, 1fr) !important;
-    column-gap: 20px !important;
+    grid-template-columns: 200px minmax(0, 1fr) !important;
+    column-gap: 16px !important;
     row-gap: 16px !important;
     align-items: start !important;
     width: 100% !important;
