@@ -7632,4 +7632,30 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
   box-shadow: 0 0 8px #ffb01f;
 }
 
+/* Cache l'emoji bleu Emojione si présent et dessine le triangle blanc pur façon PA */
+.sc-sig-play-btn img.emojione {
+  display: none !important;
+}
+
+.sc-sig-play-btn::after {
+  content: "" !important;
+  display: block !important;
+  width: 0 !important;
+  height: 0 !important;
+  border-style: solid !important;
+  border-width: 6px 0 6px 10px !important;
+  border-color: transparent transparent transparent #ffffff !important;
+  margin-left: 2px !important;
+}
+
+.sc-sig-play-btn.is-playing::after {
+  width: 8px !important;
+  height: 11px !important;
+  border-style: double !important;
+  border-width: 0 0 0 8px !important;
+  border-color: #ffffff !important;
+  margin-left: 0 !important;
+}
+
+
 
