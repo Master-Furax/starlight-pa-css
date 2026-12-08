@@ -7543,6 +7543,8 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
   gap: 12px;
   box-sizing: border-box;
 }
+.sc-sig-player audio { display: none !important; }
+
 
 .sc-sig-play-btn {
   flex: 0 0 34px;
@@ -7679,5 +7681,5 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
   margin-left: 0 !important;
 }
 
-.sc-sig-player audio { display: none !important; }
+
 
