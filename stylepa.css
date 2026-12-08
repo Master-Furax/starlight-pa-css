@@ -927,4 +927,119 @@ display: none;
     z-index: 50 !important;
 }
 
+/* Barre d'actions discrète sous la barre de progression (Playlist + Random + Volume) */
+#PA-extra-actions {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    margin-top: 4px !important;
+}
+
+#PA-playlist-toggle {
+    margin-top: 0 !important;
+}
+
+#PA-right-tools {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    position: relative !important;
+}
+
+/* Boutons Random et Son */
+.pa-mini-tool-btn {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 2px !important;
+    color: #9e988e !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    transition: color 0.2s ease, transform 0.2s ease, text-shadow 0.2s ease !important;
+}
+
+.pa-mini-tool-btn:hover {
+    color: #f4efe6 !important;
+    transform: scale(1.12) !important;
+}
+
+.pa-mini-tool-btn.active {
+    color: #d89b3c !important;
+    text-shadow: 0 0 8px rgba(216, 155, 60, 0.7) !important;
+}
+
+/* Conteneur + Infobulle de volume qui monte vers le haut */
+#PA-volume-wrap {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+#PA-volume-popover {
+    display: none !important;
+    position: absolute !important;
+    bottom: calc(100% + 8px) !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 32px !important;
+    height: 104px !important;
+    background: #141416 !important;
+    border: 1.5px solid #d89b3c !important;
+    border-radius: 12px 0 !important;
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.95) !important;
+    padding: 10px 0 !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 9999 !important;
+}
+
+#PA-volume-wrap:hover #PA-volume-popover,
+#PA-volume-popover.open {
+    display: flex !important;
+}
+
+/* Pont invisible pour que la bulle reste ouverte entre l'icône et le curseur */
+#PA-volume-popover::after {
+    content: "" !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 10px !important;
+}
+
+/* Curseur de volume vertical doré/prune */
+#PA-volume-slider {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    width: 78px !important;
+    height: 5px !important;
+    background: #2c2a2e !important;
+    border-radius: 4px !important;
+    outline: none !important;
+    transform: rotate(-90deg) !important;
+    cursor: pointer !important;
+}
+
+#PA-volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(135deg, #9d2b6b, #d89b3c) !important;
+    border: 1px solid #f4efe6 !important;
+    cursor: pointer !important;
+}
+
+#PA-volume-slider::-moz-range-thumb {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(135deg, #9d2b6b, #d89b3c) !important;
+    border: 1px solid #f4efe6 !important;
+    cursor: pointer !important;
+}
 
