@@ -7673,7 +7673,7 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 
 .sc-sig3-duo-hollow {
     font-family: var(--titres, 'Teko', sans-serif);
-    font-size: 27px;
+    font-size: 28px;
     font-weight: 400;
     line-height: 0.85;
     letter-spacing: 2px;
@@ -7681,8 +7681,10 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
     color: transparent;
     -webkit-text-stroke: 1.5px var(--grp-color);
     text-shadow: none;
+    margin-top: 16px;
     margin-right: 4px;
 }
+
 
 /* Dégradé dynamique des groupes sur les bandeaux et boutons de la Signature #3 Duo */
 .sc-sig3-duo {
