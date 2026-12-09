@@ -7968,3 +7968,78 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
     border: 0 !important;
     margin: 0 !important;
 }
+
+/* =========================================================
+   CORRECTIF ICÔNES BOUTONS DU LECTEUR DE FICHE (.sc-pa-player)
+   ========================================================= */
+.sc-pa-player .sc-pa-btns button {
+    position: relative !important;
+    font-size: 0 !important;
+    color: transparent !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Bouton central Play (2e bouton) : triangle ▶ */
+.sc-pa-player .sc-pa-btns button:nth-child(2)::before {
+    content: "" !important;
+    display: block !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-style: solid !important;
+    border-width: 5px 0 5px 8px !important;
+    border-color: transparent transparent transparent #f4efe6 !important;
+    margin-left: 2px !important;
+}
+
+/* Bouton central en état Pause (.is-playing) : double barre ❚❚ */
+.sc-pa-player .sc-pa-btns button:nth-child(2).is-playing::before {
+    width: 7px !important;
+    height: 9px !important;
+    border-width: 0 2.5px !important;
+    border-style: solid !important;
+    border-color: #f4efe6 !important;
+    margin-left: 0 !important;
+}
+
+/* Bouton gauche Précédent (1er bouton) : ⏮ */
+.sc-pa-player .sc-pa-btns button:first-child::before {
+    content: "" !important;
+    display: block !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-style: solid !important;
+    border-width: 4px 6px 4px 0 !important;
+    border-color: transparent #f4efe6 transparent transparent !important;
+}
+
+.sc-pa-player .sc-pa-btns button:first-child::after {
+    content: "" !important;
+    display: block !important;
+    width: 1.5px !important;
+    height: 8px !important;
+    background: #f4efe6 !important;
+    order: -1 !important;
+    margin-right: 1px !important;
+}
+
+/* Bouton droit Suivant (3e bouton) : ⏭ */
+.sc-pa-player .sc-pa-btns button:last-child::before {
+    content: "" !important;
+    display: block !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-style: solid !important;
+    border-width: 4px 0 4px 6px !important;
+    border-color: transparent transparent transparent #f4efe6 !important;
+}
+
+.sc-pa-player .sc-pa-btns button:last-child::after {
+    content: "" !important;
+    display: block !important;
+    width: 1.5px !important;
+    height: 8px !important;
+    background: #f4efe6 !important;
+    margin-left: 1px !important;
+}
