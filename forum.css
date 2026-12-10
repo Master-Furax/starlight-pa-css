@@ -5753,3 +5753,10 @@ html body#modernbb #container {
 .panel dl dd label {
     color: #e6e2d5 !important;
 }
+
+/* Masque le texte brut du champ Avatars aléatoires dans les messages et le profil */
+.un-message-artemis dd:has(*),
+.un-message-artemis li,
+#profile-advanced-details dl {
+    overflow-wrap: break-word;
+}
