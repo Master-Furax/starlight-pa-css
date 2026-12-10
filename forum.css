@@ -5749,6 +5749,7 @@ html body#modernbb #container {
 
 .panel p,
 .panel dl dt,
+.panel dl dt label,
 .panel dl dd label {
     color: #e6e2d5 !important;
 }
