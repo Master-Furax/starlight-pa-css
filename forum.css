@@ -5782,19 +5782,21 @@ html body#modernbb #container {
 .sceditor-dropdown.sceditor-servimg,
 .sceditor-dropdown:has(iframe[src*="servimg"]),
 .sceditor-dropdown:has(iframe) {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translate(-50%, -50%) !important;
     width: 310px !important;
     max-width: 92vw !important;
     min-width: 280px !important;
-    left: auto !important;
-    right: 12px !important;
     margin: 0 !important;
-    transform: none !important;
     background: #1c1c1f !important;
     border: 1.5px solid #d89b3c !important;
     border-radius: 14px 0 !important;
     padding: 8px !important;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.9) !important;
-    z-index: 9999 !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.95) !important;
+    z-index: 99999 !important;
 }
 
 
