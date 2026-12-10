@@ -493,8 +493,8 @@ white-space: pre-wrap !important;
 /* Intégration .sc-fiche dans les sujets + Bascule JS .sc-light-mode */
 html body#modernbb .message-contenu-arte .sc-fiche,
 html body#modernbb #preview .sc-fiche {
-width: 100% !important;
-max-width: 100% !important;
+width: 70% !important;
+max-width: 70% !important;
 margin: 0 auto !important;
 box-sizing: border-box !important;
 overflow: hidden !important;
