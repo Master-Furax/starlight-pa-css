@@ -5785,8 +5785,8 @@ html body#modernbb #container {
     width: 320px !important;
     max-width: 92vw !important;
     min-width: 290px !important;
-    left: 0 !important;
-    right: 0 !important;
+    left: auto !important;
+    right: 12px !important;
     margin: 0 auto !important;
     transform: none !important;
     background: #1c1c1f !important;
