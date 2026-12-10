@@ -8021,3 +8021,7 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
     background: #f4efe6 !important;
     margin-left: 1px !important;
 }
+
+.sc-yt-crop img.emojione {
+    display: none !important;
+}
