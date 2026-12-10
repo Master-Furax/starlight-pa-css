@@ -5746,3 +5746,9 @@ html body#modernbb #container {
 .panel:has(form[name="form_login"]):not(:has(.h3)) {
     display: none !important;
 }
+
+.panel p,
+.panel dl dt,
+.panel dl dd label {
+    color: #e6e2d5 !important;
+}
