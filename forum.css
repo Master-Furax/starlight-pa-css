@@ -5760,3 +5760,30 @@ html body#modernbb #container {
 #profile-advanced-details dl {
     overflow-wrap: break-word;
 }
+
+/* =========================================================
+   CORRECTIF FENÊTRE SERVIMG DANS L'ÉDITEUR (MOBILE & PC)
+   ========================================================= */
+.sceditor-dropdown.sceditor-servimg,
+.sceditor-dropdown:has(iframe[src*="servimg"]) {
+    width: 320px !important;
+    max-width: 92vw !important;
+    min-width: 290px !important;
+    height: auto !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #1c1c1f !important;
+    border: 1.5px solid #d89b3c !important;
+    border-radius: 14px 0 !important;
+    padding: 8px !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.9) !important;
+    z-index: 9999 !important;
+}
+
+.sceditor-dropdown.sceditor-servimg iframe,
+.sceditor-dropdown iframe[src*="servimg"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 210px !important;
+    border: none !important;
+}
