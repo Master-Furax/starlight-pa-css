@@ -5787,13 +5787,14 @@ html body#modernbb #container {
     border: none !important;
 }
 
-/* Sur téléphone uniquement : centrée horizontalement sans sortir de l'écran */
+/* Sur téléphone uniquement : centrée par rapport à l'écran réel sous la barre d'outils */
 @media (max-width: 768px) {
     .sceditor-dropdown.sceditor-servimg,
     .sceditor-dropdown:has(iframe[src*="servimg"]) {
-        left: 50% !important;
+        left: 50vw !important;
         right: auto !important;
-        transform: translateX(-50%) !important;
+        margin-left: -155px !important;
+        transform: none !important;
     }
 }
 
