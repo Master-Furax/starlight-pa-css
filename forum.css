@@ -5787,3 +5787,15 @@ html body#modernbb #container {
     min-height: 210px !important;
     border: none !important;
 }
+.sceditor-dropdown {
+    min-width: 280px !important;
+    max-width: 92vw !important;
+}
+.sceditor-dropdown:has(iframe) {
+    width: 320px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+}
+
+
+
