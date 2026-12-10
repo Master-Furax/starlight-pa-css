@@ -5782,12 +5782,12 @@ html body#modernbb #container {
 .sceditor-dropdown.sceditor-servimg,
 .sceditor-dropdown:has(iframe[src*="servimg"]),
 .sceditor-dropdown:has(iframe) {
-    width: 320px !important;
+    width: 310px !important;
     max-width: 92vw !important;
-    min-width: 290px !important;
+    min-width: 280px !important;
     left: auto !important;
     right: 12px !important;
-    margin: 0 auto !important;
+    margin: 0 !important;
     transform: none !important;
     background: #1c1c1f !important;
     border: 1.5px solid #d89b3c !important;
