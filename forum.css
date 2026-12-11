@@ -5801,6 +5801,14 @@ html body#modernbb #container {
     }
 }
 
+.sceditor-dropdown input[type="button"],
+.sceditor-dropdown input[type="submit"],
+.sceditor-dropdown button,
+.sceditor-dropdown .button {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
 
 
 
