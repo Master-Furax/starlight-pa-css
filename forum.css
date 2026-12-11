@@ -1195,7 +1195,7 @@ button.button2,
 fieldset.submit-buttons input,
 #quick_reply input[type="submit"],
 .reponse-rapide-artemis input[type="submit"],
-form input[type="submit"] {
+form input[type="submit"]:not(.sceditor-dropdown input) {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -1721,7 +1721,7 @@ h2.titre-sujet-arte a {
     transform: translateY(-1px) !important;
 }
 
-.reponse-rapide-artemis, fieldset.jumpbox, fieldset.quickmod { width: 950px; max-width: 100%; margin: 16px auto; padding: 14px 18px; box-sizing: border-box; background: var(--bg-dark); border: 1px solid var(--border-grey); border-radius: 20px 0; color: var(--border-cream); }
+.reponse-rapide-artemis, fieldset.jumpbox, fieldset.quickmod { width: 950px; max-width: 100%; margin: 16px auto; padding: 14px 18px; box-sizing: border-box; background: var(--bg-dark); border: 1px solid var(--border-grey); border-radius: 20px 0; color: var(--border-cream); overflow: visible !important; }
 .reponse-rapide-artemis .h3 { font-family: var(--titres); font-size: 22px; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid rgba(158, 152, 142, 0.3); margin-bottom: 10px; }
 
 /* Boîte de lecture du message : fond crème semi-sombre (#d8d2c7) + texte foncé lisible */
@@ -5764,8 +5764,14 @@ html body#modernbb #container {
 }
 
 /* =========================================================
-   FENÊTRE SERVIMG — POSITION NATURALE SUR PC, CENTRÉE SUR MOBILE
+   FENÊTRE SERVIMG & MENUS DÉROULANTS DE L'ÉDITEUR (PC + MOBILE)
    ========================================================= */
+.sceditor-dropdown {
+    z-index: 999999 !important;
+    height: auto !important;
+    max-height: none !important;
+}
+
 .sceditor-dropdown.sceditor-servimg,
 .sceditor-dropdown:has(iframe[src*="servimg"]) {
     width: 310px !important;
@@ -5776,7 +5782,6 @@ html body#modernbb #container {
     border-radius: 14px 0 !important;
     padding: 8px !important;
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.9) !important;
-    z-index: 9999 !important;
 }
 
 .sceditor-dropdown.sceditor-servimg iframe,
@@ -5787,52 +5792,15 @@ html body#modernbb #container {
     border: none !important;
 }
 
-/* Laisse SCEditor placer Servimg naturellement sous son bouton sur tous les écrans */
 @media (max-width: 1024px), (hover: none) and (pointer: coarse) {
-  .sceditor-dropdown.sceditor-servimg,
-  .sceditor-dropdown:has(iframe[src*="servimg"]) {
-    position: absolute !important;
-    transform: none !important;
-    margin: 0 !important;
-  }
+    .sceditor-dropdown.sceditor-servimg,
+    .sceditor-dropdown:has(iframe[src*="servimg"]) {
+        position: absolute !important;
+        transform: none !important;
+        margin: 0 !important;
+    }
 }
 
-
-/* Empêche le cadre de réponse rapide de couper le bouton "Insérer" */
-#quick_reply,
-.quickreply,
-#quickreply,
-.sceditor-container,
-.sceditor-container *,
-form[name="post"],
-form[name="post"] .panel,
-form[name="post"] .inner,
-form[name="post"] .frm-form {
-  overflow: visible !important;
-}
-
-/* S'assure que le menu passe bien au-dessus des boutons Prévisualisation / Envoyer */
-.sceditor-dropdown {
-  z-index: 999999 !important;
-  height: auto !important;
-  max-height: none !important;
-}
-
-/* 1. Débloque le cadre de réponse rapide Artemis pour que le menu ne soit plus coupé */
-.reponse-rapide-artemis,
-.reponse-rapide-artemis * {
-  overflow: visible !important;
-}
-
-/* 2. Rend au bouton "Insérer" des menus de l'éditeur une taille compacte adaptée */
-.sceditor-dropdown input[type="submit"],
-.sceditor-dropdown .button {
-  font-size: 13px !important;
-  padding: 5px 14px !important;
-  margin-top: 8px !important;
-  width: auto !important;
-  height: auto !important;
-}
 
 
 
