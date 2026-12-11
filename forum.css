@@ -5796,10 +5796,13 @@ html body#modernbb #container {
     .sceditor-dropdown.sceditor-servimg,
     .sceditor-dropdown:has(iframe[src*="servimg"]) {
         position: absolute !important;
-        transform: none !important;
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
         margin: 0 !important;
     }
 }
+
 
 .sceditor-dropdown input[type="button"],
 .sceditor-dropdown input[type="submit"],
