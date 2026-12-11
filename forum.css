@@ -5797,16 +5797,26 @@ html body#modernbb #container {
   }
 }
 
-/* Empêche les menus déroulants de l'éditeur d'être coupés en bas */
-.sceditor-container {
+
+/* Empêche le cadre de réponse rapide de couper le bouton "Insérer" */
+#quick_reply,
+.quickreply,
+#quickreply,
+.sceditor-container,
+.sceditor-container *,
+form[name="post"],
+form[name="post"] .panel,
+form[name="post"] .inner,
+form[name="post"] .frm-form {
   overflow: visible !important;
-  z-index: 20 !important;
 }
 
+/* S'assure que le menu passe bien au-dessus des boutons Prévisualisation / Envoyer */
 .sceditor-dropdown {
-  z-index: 9999 !important;
+  z-index: 999999 !important;
+  height: auto !important;
+  max-height: none !important;
 }
-
 
 
 
