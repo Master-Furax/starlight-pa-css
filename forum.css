@@ -5777,6 +5777,7 @@ html body#modernbb #container {
     width: 310px !important;
     max-width: 92vw !important;
     min-width: 280px !important;
+    margin-left: 0 !important;
     background: #1c1c1f !important;
     border: 1.5px solid #d89b3c !important;
     border-radius: 14px 0 !important;
@@ -5791,27 +5792,6 @@ html body#modernbb #container {
     min-height: 210px !important;
     border: none !important;
 }
-
-.sceditor-dropdown.sceditor-servimg,
-.sceditor-dropdown:has(iframe[src*="servimg"]) {
-    width: 310px !important;
-    background: #1c1c1f !important;
-    border: 1.5px solid #d89b3c !important;
-    border-radius: 14px 0 !important;
-    padding: 8px !important;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.9) !important;
-    margin-left: 80px !important;
-}
-
-.sceditor-dropdown input[type="button"],
-.sceditor-dropdown input[type="submit"],
-.sceditor-dropdown button,
-.sceditor-dropdown .button {
-    display: inline-block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-}
-
 
 /* Force tous les conteneurs de la réponse rapide à laisser dépasser le menu */
 .reponse-rapide-artemis,
