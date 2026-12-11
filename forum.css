@@ -5792,17 +5792,15 @@ html body#modernbb #container {
     border: none !important;
 }
 
-@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
-    .sceditor-dropdown.sceditor-servimg,
-    .sceditor-dropdown:has(iframe[src*="servimg"]) {
-        position: absolute !important;
-        left: 50% !important;
-        right: auto !important;
-        transform: translateX(-50%) !important;
-        margin: 0 !important;
-    }
+.sceditor-dropdown.sceditor-servimg,
+.sceditor-dropdown:has(iframe[src*="servimg"]) {
+    width: 310px !important;
+    background: #1c1c1f !important;
+    border: 1.5px solid #d89b3c !important;
+    border-radius: 14px 0 !important;
+    padding: 8px !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.9) !important;
 }
-
 
 .sceditor-dropdown input[type="button"],
 .sceditor-dropdown input[type="submit"],
