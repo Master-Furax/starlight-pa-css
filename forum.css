@@ -5787,17 +5787,16 @@ html body#modernbb #container {
     border: none !important;
 }
 
-/* Sur téléphone uniquement : centrée par rapport à l'écran réel sous la barre d'outils */
-@media (max-width: 768px) {
-    .sceditor-dropdown.sceditor-servimg,
-    .sceditor-dropdown:has(iframe[src*="servimg"]) {
-        left: 50vw !important;
-        right: auto !important;
-        margin-left: -155px !important;
-        transform: none !important;
-    }
+/* Sur téléphone et tablette : centrée proprement */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  .sceditor-dropdown.sceditor-servimg,
+  .sceditor-dropdown:has(iframe[src*="servimg"]) {
+    left: 50% !important;
+    right: auto !important;
+    margin-left: 0 !important;
+    transform: translateX(-50%) !important;
+  }
 }
-
 
 
 
