@@ -5811,5 +5811,22 @@ html body#modernbb #container {
 }
 
 
+/* Force tous les conteneurs de la réponse rapide à laisser dépasser le menu */
+.reponse-rapide-artemis,
+.reponse-rapide-artemis div,
+.reponse-rapide-artemis form,
+.reponse-rapide-artemis fieldset,
+#quick_reply,
+#quick_reply div,
+#quick_reply form,
+.sceditor-container {
+    overflow: visible !important;
+}
+
+/* Rétablit le scroll uniquement pour la zone de texte interne */
+.sceditor-container textarea,
+.sceditor-container iframe {
+    overflow: auto !important;
+}
 
 
