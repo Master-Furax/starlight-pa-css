@@ -5787,19 +5787,28 @@ html body#modernbb #container {
     border: none !important;
 }
 
-/* Sur téléphone et tablette : centrée au milieu de l'écran visible */
+/* Laisse SCEditor placer Servimg naturellement sous son bouton sur tous les écrans */
 @media (max-width: 1024px), (hover: none) and (pointer: coarse) {
   .sceditor-dropdown.sceditor-servimg,
   .sceditor-dropdown:has(iframe[src*="servimg"]) {
-    position: fixed !important;
-    top: 50% !important;
-    left: 50% !important;
-    right: auto !important;
-    bottom: auto !important;
+    position: absolute !important;
+    transform: none !important;
     margin: 0 !important;
-    transform: translate(-50%, -50%) !important;
   }
 }
+
+/* Empêche les menus déroulants de l'éditeur d'être coupés en bas */
+.sceditor-container {
+  overflow: visible !important;
+  z-index: 20 !important;
+}
+
+.sceditor-dropdown {
+  z-index: 9999 !important;
+}
+
+
+
 
 
 
