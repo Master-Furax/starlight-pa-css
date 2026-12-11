@@ -1229,7 +1229,7 @@ button.button2:hover,
 fieldset.submit-buttons input:hover,
 #quick_reply input[type="submit"]:hover,
 .reponse-rapide-artemis input[type="submit"]:hover,
-form input[type="submit"]:hover {
+form input[type="submit"]:not(.sceditor-dropdown input):hover {
     background: var(--grad-btn) !important;
     background-image: var(--grad-btn) !important;
     color: #ffffff !important;
