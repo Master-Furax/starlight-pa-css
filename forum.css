@@ -5815,8 +5815,12 @@ html body#modernbb #container {
    NOTIFICATION "NOUVEAU MESSAGE" DANS LA NAVBAR (SANS FOND ROUGE)
    ========================================================= */
 html body#modernbb #headerbar-top li:has(a[href*="privmsg"]),
+html body#modernbb #headerbar-top li.new-messages,
+html body#modernbb #headerbar-top li.new-message,
 html body#modernbb #headerbar-top a[href*="privmsg"],
 html body#modernbb #headerbar-top a[href*="privmsg"] *,
+html body#modernbb #headerbar-top a[href*="privmsg"]::before,
+html body#modernbb #headerbar-top a[href*="privmsg"]::after,
 html body#modernbb .navbar a[href*="privmsg"],
 html body#modernbb a.mainmenu[href*="privmsg"],
 html body#modernbb a.new-messages,
@@ -5826,6 +5830,14 @@ html body#modernbb a.new-message {
     background-image: none !important;
     box-shadow: none !important;
     border: none !important;
+}
+
+html body#modernbb #headerbar-top a[href*="privmsg"],
+html body#modernbb #headerbar-top a[href*="privmsg"] *,
+html body#modernbb .navbar a[href*="privmsg"],
+html body#modernbb a.mainmenu[href*="privmsg"],
+html body#modernbb a.new-messages,
+html body#modernbb a.new-message {
     color: #ffe082 !important;
     -webkit-text-fill-color: #ffe082 !important;
     paint-order: stroke fill !important;
