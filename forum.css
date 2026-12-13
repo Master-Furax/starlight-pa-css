@@ -5811,4 +5811,35 @@ html body#modernbb #container {
     overflow: auto !important;
 }
 
+/* =========================================================
+   NOTIFICATION "NOUVEAU MESSAGE" DANS LA NAVBAR (SANS FOND ROUGE)
+   ========================================================= */
+.navbar a[href*="privmsg"],
+#page-header .navbar a[href*="privmsg"],
+ul.linklist.navlinks a[href*="privmsg"],
+.navbar a.new-message,
+a.mainmenu[href*="privmsg"] {
+    background: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    color: #ffe082 !important;
+    -webkit-text-fill-color: #ffe082 !important;
+    paint-order: stroke fill !important;
+    -webkit-text-stroke: 2.5px #141416 !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 10px rgba(255, 224, 130, 0.45) !important;
+    font-weight: 700 !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+}
+
+.navbar a[href*="privmsg"]:hover,
+#page-header .navbar a[href*="privmsg"]:hover,
+ul.linklist.navlinks a[href*="privmsg"]:hover,
+a.mainmenu[href*="privmsg"]:hover {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transform: translateY(-1px) !important;
+}
+
+
 
