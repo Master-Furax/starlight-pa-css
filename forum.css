@@ -5832,17 +5832,14 @@ html body#modernbb a.new-message {
     border: none !important;
 }
 
-/* Couleur dorée UNIQUEMENT quand il y a un nouveau message */
-html body#modernbb #headerbar-top li.new-messages a[href*="privmsg"],
-html body#modernbb #headerbar-top li.new-messages a[href*="privmsg"] *,
-html body#modernbb #headerbar-top li.new-message a[href*="privmsg"],
-html body#modernbb #headerbar-top li.new-message a[href*="privmsg"] *,
-html body#modernbb #headerbar-top a.new-messages,
-html body#modernbb #headerbar-top a.new-messages *,
-html body#modernbb #headerbar-top a.new-message,
-html body#modernbb #headerbar-top a.new-message *,
-html body#modernbb a.new-messages,
-html body#modernbb a.new-message {
+/* Couleur dorée UNIQUEMENT quand il y a un message non lu (balise interne ou classe non-lu) */
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(*),
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(*) *,
+html body#modernbb #headerbar-top li[class*="new"] a[href*="privmsg"],
+html body#modernbb #headerbar-top li[class*="unread"] a[href*="privmsg"],
+html body#modernbb #headerbar-top a[href*="privmsg"][class*="new"],
+html body#modernbb #headerbar-top a[href*="privmsg"][class*="unread"],
+html body#modernbb #headerbar-top a[href*="privmsg"].sc-has-unread {
     color: #ffe082 !important;
     -webkit-text-fill-color: #ffe082 !important;
     paint-order: stroke fill !important;
