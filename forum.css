@@ -5814,12 +5814,15 @@ html body#modernbb #container {
 /* =========================================================
    NOTIFICATION "NOUVEAU MESSAGE" DANS LA NAVBAR (SANS FOND ROUGE)
    ========================================================= */
-.navbar a[href*="privmsg"],
-#page-header .navbar a[href*="privmsg"],
-ul.linklist.navlinks a[href*="privmsg"],
-.navbar a.new-message,
-a.mainmenu[href*="privmsg"] {
+html body#modernbb #headerbar-top li:has(a[href*="privmsg"]),
+html body#modernbb #headerbar-top a[href*="privmsg"],
+html body#modernbb #headerbar-top a[href*="privmsg"] *,
+html body#modernbb .navbar a[href*="privmsg"],
+html body#modernbb a.mainmenu[href*="privmsg"],
+html body#modernbb a.new-messages,
+html body#modernbb a.new-message {
     background: transparent !important;
+    background-color: transparent !important;
     background-image: none !important;
     box-shadow: none !important;
     border: none !important;
@@ -5832,14 +5835,13 @@ a.mainmenu[href*="privmsg"] {
     transition: transform 0.2s ease, color 0.2s ease !important;
 }
 
-.navbar a[href*="privmsg"]:hover,
-#page-header .navbar a[href*="privmsg"]:hover,
-ul.linklist.navlinks a[href*="privmsg"]:hover,
-a.mainmenu[href*="privmsg"]:hover {
+html body#modernbb #headerbar-top a[href*="privmsg"]:hover,
+html body#modernbb #headerbar-top a[href*="privmsg"]:hover *,
+html body#modernbb .navbar a[href*="privmsg"]:hover,
+html body#modernbb a.mainmenu[href*="privmsg"]:hover {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
     transform: translateY(-1px) !important;
 }
-
 
 
