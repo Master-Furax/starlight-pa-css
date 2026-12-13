@@ -5832,10 +5832,15 @@ html body#modernbb a.new-message {
     border: none !important;
 }
 
-html body#modernbb #headerbar-top a[href*="privmsg"],
-html body#modernbb #headerbar-top a[href*="privmsg"] *,
-html body#modernbb .navbar a[href*="privmsg"],
-html body#modernbb a.mainmenu[href*="privmsg"],
+/* Couleur dorée UNIQUEMENT quand il y a un nouveau message */
+html body#modernbb #headerbar-top li.new-messages a[href*="privmsg"],
+html body#modernbb #headerbar-top li.new-messages a[href*="privmsg"] *,
+html body#modernbb #headerbar-top li.new-message a[href*="privmsg"],
+html body#modernbb #headerbar-top li.new-message a[href*="privmsg"] *,
+html body#modernbb #headerbar-top a.new-messages,
+html body#modernbb #headerbar-top a.new-messages *,
+html body#modernbb #headerbar-top a.new-message,
+html body#modernbb #headerbar-top a.new-message *,
 html body#modernbb a.new-messages,
 html body#modernbb a.new-message {
     color: #ffe082 !important;
@@ -5844,7 +5849,6 @@ html body#modernbb a.new-message {
     -webkit-text-stroke: 2.5px #141416 !important;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 10px rgba(255, 224, 130, 0.45) !important;
     font-weight: 700 !important;
-    transition: transform 0.2s ease, color 0.2s ease !important;
 }
 
 html body#modernbb #headerbar-top a[href*="privmsg"]:hover,
