@@ -5812,19 +5812,11 @@ html body#modernbb #container {
 }
 
 /* =========================================================
-   NOTIFICATION "NOUVEAU MESSAGE" DANS LA NAVBAR (SANS FOND ROUGE)
+   NOTIFICATION "1 MESSAGE NON LU" (DORÉ) VS "MESSAGERIE" (NORMAL)
    ========================================================= */
-html body#modernbb #headerbar-top li:has(a[href*="privmsg"]),
-html body#modernbb #headerbar-top li.new-messages,
-html body#modernbb #headerbar-top li.new-message,
+/* 1. Supprime le fond rouge natif */
 html body#modernbb #headerbar-top a[href*="privmsg"],
-html body#modernbb #headerbar-top a[href*="privmsg"] *,
-html body#modernbb #headerbar-top a[href*="privmsg"]::before,
-html body#modernbb #headerbar-top a[href*="privmsg"]::after,
-html body#modernbb .navbar a[href*="privmsg"],
-html body#modernbb a.mainmenu[href*="privmsg"],
-html body#modernbb a.new-messages,
-html body#modernbb a.new-message {
+html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
     background: transparent !important;
     background-color: transparent !important;
     background-image: none !important;
@@ -5832,14 +5824,17 @@ html body#modernbb a.new-message {
     border: none !important;
 }
 
-/* Couleur dorée UNIQUEMENT quand il y a un message non lu (balise interne ou classe non-lu) */
-html body#modernbb #headerbar-top a[href*="privmsg"]:has(*),
-html body#modernbb #headerbar-top a[href*="privmsg"]:has(*) *,
-html body#modernbb #headerbar-top li[class*="new"] a[href*="privmsg"],
-html body#modernbb #headerbar-top li[class*="unread"] a[href*="privmsg"],
-html body#modernbb #headerbar-top a[href*="privmsg"][class*="new"],
-html body#modernbb #headerbar-top a[href*="privmsg"][class*="unread"],
-html body#modernbb #headerbar-top a[href*="privmsg"].sc-has-unread {
+/* 2. "Messagerie" au repos : reste sombre avec contour crème comme les autres liens */
+html body#modernbb #headerbar-top a[href*="privmsg"]:not(:has(.toread-message)) {
+    color: var(--bg-dark) !important;
+    -webkit-text-fill-color: var(--bg-dark) !important;
+    -webkit-text-stroke: 0 !important;
+    text-shadow: -1px -1px 0 var(--border-cream), 1px -1px 0 var(--border-cream), -1px 1px 0 var(--border-cream), 1px 1px 0 var(--border-cream) !important;
+}
+
+/* 3. "1 message non lu" : passe en doré lumineux avec contour sombre */
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(.toread-message),
+html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
     color: #ffe082 !important;
     -webkit-text-fill-color: #ffe082 !important;
     paint-order: stroke fill !important;
@@ -5848,13 +5843,11 @@ html body#modernbb #headerbar-top a[href*="privmsg"].sc-has-unread {
     font-weight: 700 !important;
 }
 
+/* 4. Survol commun */
 html body#modernbb #headerbar-top a[href*="privmsg"]:hover,
-html body#modernbb #headerbar-top a[href*="privmsg"]:hover *,
-html body#modernbb .navbar a[href*="privmsg"]:hover,
-html body#modernbb a.mainmenu[href*="privmsg"]:hover {
+html body#modernbb #headerbar-top a[href*="privmsg"]:hover .toread-message {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
     transform: translateY(-1px) !important;
 }
-
 
