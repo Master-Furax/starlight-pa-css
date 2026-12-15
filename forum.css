@@ -4773,15 +4773,21 @@ html body#modernbb .sc-pm-review-wrap .postprofile-avatar img {
     filter: none !important;
 }
 
-html body#modernbb .sc-pm-review-wrap .postprofile-avatar a {
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar > *,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar a,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar span {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
-    background: transparent !important;
+    background: #141416 !important;
+    background-color: #141416 !important;
     border: none !important;
+    box-shadow: none !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
 }
+
 
 html body#modernbb .sc-pm-review-wrap .postbody {
     width: 100% !important;
