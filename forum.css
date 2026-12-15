@@ -4932,59 +4932,62 @@ html body#modernbb .sc-pm-review-wrap .postbody blockquote {
     color: #b8b2a8 !important;
 }
 
-@media (max-width: 780px) {
-    html body#modernbb .sc-pm-post-card,
-    html body#modernbb .sc-pm-review-wrap .post,
-    html body#modernbb .sc-pm-review-wrap .post.row1,
-    html body#modernbb .sc-pm-review-wrap .post.row2,
-    html body#modernbb .sc-pm-review-wrap .post.curr_privmsg {
-        grid-template-columns: 1fr !important;
-    }
-
-    html body#modernbb .sc-pm-sidebar {
-        position: static !important;
-    }
-
-    html body#modernbb .sc-pm-review-wrap .postprofile {
-        width: 100% !important;
-        max-width: 100% !important;
-    }
-
-    html body#modernbb .sc-pm-sticky-profile,
-    html body#modernbb .sc-pm-review-wrap .postprofile dl,
-    html body#modernbb .sc-pm-review-wrap .postprofile dt {
-        flex-direction: row !important;
-        align-items: center !important;
-        justify-content: space-between !important;
-        gap: 14px !important;
-    }
-
-    html body#modernbb .sc-pm-author-name,
-    html body#modernbb .sc-pm-review-wrap .postprofile-name {
-        width: auto !important;
-        flex: 1 1 auto !important;
-        text-align: left !important;
-        border-bottom: none !important;
-        padding-bottom: 0 !important;
-    }
-
-    html body#modernbb .sc-pm-contact-icons {
-        width: auto !important;
-        flex-shrink: 0 !important;
-        border-top: none !important;
-        padding-top: 0 !important;
-    }
-
-    html body#modernbb .sc-pm-avatar-frame,
-    html body#modernbb .sc-pm-review-wrap .postprofile-avatar {
-        width: 96px !important;
-        min-width: 96px !important;
-        height: 84px !important;
-        padding: 3px !important;
-        margin: 0 !important;
-        flex-shrink: 0 !important;
-    }
+/* =========================================================
+   DISPOSITION HORIZONTALE UNIFIÉE DES MP (PC + MOBILE)
+   ========================================================= */
+html body#modernbb .sc-pm-post-card,
+html body#modernbb .sc-pm-review-wrap .post,
+html body#modernbb .sc-pm-review-wrap .post.row1,
+html body#modernbb .sc-pm-review-wrap .post.row2,
+html body#modernbb .sc-pm-review-wrap .post.curr_privmsg {
+    grid-template-columns: 1fr !important;
 }
+
+html body#modernbb .sc-pm-sidebar {
+    position: static !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postprofile {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+html body#modernbb .sc-pm-sticky-profile,
+html body#modernbb .sc-pm-review-wrap .postprofile dl,
+html body#modernbb .sc-pm-review-wrap .postprofile dt {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+}
+
+html body#modernbb .sc-pm-author-name,
+html body#modernbb .sc-pm-review-wrap .postprofile-name {
+    width: auto !important;
+    flex: 1 1 auto !important;
+    text-align: left !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+    font-size: 20px !important;
+}
+
+html body#modernbb .sc-pm-contact-icons {
+    width: auto !important;
+    flex-shrink: 0 !important;
+    border-top: none !important;
+    padding-top: 0 !important;
+}
+
+html body#modernbb .sc-pm-avatar-frame,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar {
+    width: 115px !important;
+    min-width: 115px !important;
+    height: 100px !important;
+    padding: 3px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+}
+
 
 /* Remplace l'image native "NOUVEAU" par un bouton texte 100 % harmonisé avec les autres boutons MP */
 html body#modernbb .sc-pm-new-btn a img.i_msg_newpost,
