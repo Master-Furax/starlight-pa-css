@@ -4773,6 +4773,16 @@ html body#modernbb .sc-pm-review-wrap .postprofile-avatar img {
     filter: none !important;
 }
 
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar a {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
 html body#modernbb .sc-pm-review-wrap .postbody {
     width: 100% !important;
     float: none !important;
