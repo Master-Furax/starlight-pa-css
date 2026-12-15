@@ -4509,20 +4509,45 @@ html body#modernbb .sc-pm-author-name {
 }
 
 html body#modernbb .sc-pm-avatar-frame {
-    width: 200px;
-    height: 320px;
-    border-radius: 4px;
-    overflow: hidden;
-    background: #121215;
-    border: 1px solid rgba(216, 210, 199, 0.16);
+    position: relative !important;
+    width: 184px !important;
+    height: 160px !important;
+    padding: 4px !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: linear-gradient(
+        135deg,
+        var(--jscouleur, #d89b3c) 0%,
+        color-mix(in srgb, var(--jscouleur, #d89b3c) 55%, #ffffff) 50%,
+        color-mix(in srgb, var(--jscouleur, #9d2b6b) 45%, #141416) 100%
+    ) !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 4px auto !important;
+    transition: transform 0.25s ease, filter 0.25s ease !important;
+}
+
+html body#modernbb .sc-pm-avatar-frame:hover {
+    transform: scale(1.04) !important;
+    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--jscouleur, #d89b3c) 65%, transparent)) !important;
 }
 
 html body#modernbb .sc-pm-avatar-frame img {
-width: 200px !important;
-height: 320px !important;
-object-fit: cover !important;
-display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: block !important;
 }
+
 html body#modernbb .sc-pm-contact-icons {
 display: flex;
 flex-wrap: wrap;
@@ -4619,23 +4644,7 @@ color: #b8b2a8;
 html body#modernbb .sc-pm-review-wrap {
 margin-top: 24px;
 }
-@media (max-width: 780px) {
-html body#modernbb .sc-pm-post-card {
-grid-template-columns: 1fr;
-}
-html body#modernbb .sc-pm-sidebar {
-position: static;
-}
-html body#modernbb .sc-pm-sticky-profile {
-flex-direction: row;
-justify-content: space-between;
-}
-html body#modernbb .sc-pm-avatar-frame,
-html body#modernbb .sc-pm-avatar-frame img {
-width: 72px !important;
-height: 115px !important;
-}
-}
+
 /* ==========================================================================
    COMPLÉMENT MP : HOVER DÉGRADÉ (--grad-btn) + HISTORIQUE DES MESSAGES
    ========================================================================== */
@@ -4811,28 +4820,156 @@ html body#modernbb .sc-pm-review-wrap .postbody blockquote {
     color: #b8b2a8 !important;
 }
 
+/* =========================================================
+   AVATARS HEXAGONAUX AVEC BORDURE DÉGRADÉE DE GROUPE (MP PC + MOBILE)
+   ========================================================= */
+html body#modernbb .sc-pm-avatar-frame,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar {
+    position: relative !important;
+    width: 184px !important;
+    height: 160px !important;
+    padding: 4px !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: linear-gradient(
+        135deg,
+        var(--jscouleur, #d89b3c) 0%,
+        color-mix(in srgb, var(--jscouleur, #d89b3c) 55%, #ffffff) 50%,
+        color-mix(in srgb, var(--jscouleur, #9d2b6b) 45%, #141416) 100%
+    ) !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 4px auto !important;
+    transition: transform 0.25s ease, filter 0.25s ease !important;
+}
+
+html body#modernbb .sc-pm-avatar-frame:hover,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar:hover {
+    transform: scale(1.04) !important;
+    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--jscouleur, #d89b3c) 65%, transparent)) !important;
+}
+
+html body#modernbb .sc-pm-avatar-frame img,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar img {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: block !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+html body#modernbb .sc-pm-content-col,
+html body#modernbb .sc-pm-review-wrap .postbody {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+    background: #19191c !important;
+    border: 1px solid rgba(216, 210, 199, 0.14) !important;
+    border-radius: 6px !important;
+    padding: 18px 22px !important;
+    min-height: 245px !important;
+    box-sizing: border-box !important;
+    color: #d8d2c7 !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postbody .h3 {
+    font-family: 'Oswald', sans-serif !important;
+    font-size: 16px !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    color: #d8d2c7 !important;
+    margin-bottom: 6px !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postbody .author {
+    font-size: 12.5px !important;
+    color: #9e9990 !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 14px !important;
+    border-bottom: 1px solid rgba(216, 210, 199, 0.12) !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postbody .content {
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+    color: #d8d2c7 !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postbody blockquote {
+    background: #222226 !important;
+    border-left: 3px solid var(--jscouleur, #d89b3c) !important;
+    padding: 12px 16px !important;
+    margin: 12px 0 !important;
+    border-radius: 0 4px 4px 0 !important;
+    color: #b8b2a8 !important;
+}
+
 @media (max-width: 780px) {
+    html body#modernbb .sc-pm-post-card,
     html body#modernbb .sc-pm-review-wrap .post,
     html body#modernbb .sc-pm-review-wrap .post.row1,
     html body#modernbb .sc-pm-review-wrap .post.row2,
     html body#modernbb .sc-pm-review-wrap .post.curr_privmsg {
         grid-template-columns: 1fr !important;
     }
+
+    html body#modernbb .sc-pm-sidebar {
+        position: static !important;
+    }
+
     html body#modernbb .sc-pm-review-wrap .postprofile {
         width: 100% !important;
         max-width: 100% !important;
     }
+
+    html body#modernbb .sc-pm-sticky-profile,
     html body#modernbb .sc-pm-review-wrap .postprofile dl,
     html body#modernbb .sc-pm-review-wrap .postprofile dt {
         flex-direction: row !important;
+        align-items: center !important;
         justify-content: space-between !important;
+        gap: 14px !important;
     }
-    html body#modernbb .sc-pm-review-wrap .postprofile-avatar,
-    html body#modernbb .sc-pm-review-wrap .postprofile-avatar img {
-        width: 72px !important;
-        height: 115px !important;
+
+    html body#modernbb .sc-pm-author-name,
+    html body#modernbb .sc-pm-review-wrap .postprofile-name {
+        width: auto !important;
+        flex: 1 1 auto !important;
+        text-align: left !important;
+        border-bottom: none !important;
+        padding-bottom: 0 !important;
+    }
+
+    html body#modernbb .sc-pm-contact-icons {
+        width: auto !important;
+        flex-shrink: 0 !important;
+        border-top: none !important;
+        padding-top: 0 !important;
+    }
+
+    html body#modernbb .sc-pm-avatar-frame,
+    html body#modernbb .sc-pm-review-wrap .postprofile-avatar {
+        width: 96px !important;
+        min-width: 96px !important;
+        height: 84px !important;
+        padding: 3px !important;
+        margin: 0 !important;
+        flex-shrink: 0 !important;
     }
 }
+
 /* Remplace l'image native "NOUVEAU" par un bouton texte 100 % harmonisé avec les autres boutons MP */
 html body#modernbb .sc-pm-new-btn a img.i_msg_newpost,
 html body#modernbb .sc-pm-new-btn a img {
