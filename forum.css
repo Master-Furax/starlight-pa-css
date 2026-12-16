@@ -4933,60 +4933,128 @@ html body#modernbb .sc-pm-review-wrap .postbody blockquote {
 }
 
 /* =========================================================
-   DISPOSITION HORIZONTALE UNIFIÉE DES MP (PC + MOBILE)
+   AVATAR HEXAGONAL COULEUR DE GROUPE (LECTURE + RÉPONSE MP)
    ========================================================= */
-html body#modernbb .sc-pm-post-card,
-html body#modernbb .sc-pm-review-wrap .post,
-html body#modernbb .sc-pm-review-wrap .post.row1,
-html body#modernbb .sc-pm-review-wrap .post.row2,
-html body#modernbb .sc-pm-review-wrap .post.curr_privmsg {
-    grid-template-columns: 1fr !important;
-}
-
-html body#modernbb .sc-pm-sidebar {
-    position: static !important;
-}
-
-html body#modernbb .sc-pm-review-wrap .postprofile {
-    width: 100% !important;
-    max-width: 100% !important;
-}
-
-html body#modernbb .sc-pm-sticky-profile,
-html body#modernbb .sc-pm-review-wrap .postprofile dl,
-html body#modernbb .sc-pm-review-wrap .postprofile dt {
-    flex-direction: row !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 16px !important;
-}
-
-html body#modernbb .sc-pm-author-name,
-html body#modernbb .sc-pm-review-wrap .postprofile-name {
-    width: auto !important;
-    flex: 1 1 auto !important;
-    text-align: left !important;
-    border-bottom: none !important;
-    padding-bottom: 0 !important;
-    font-size: 20px !important;
-}
-
-html body#modernbb .sc-pm-contact-icons {
-    width: auto !important;
-    flex-shrink: 0 !important;
-    border-top: none !important;
-    padding-top: 0 !important;
-}
-
 html body#modernbb .sc-pm-avatar-frame,
-html body#modernbb .sc-pm-review-wrap .postprofile-avatar {
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar,
+html body#modernbb #topic-review .postprofile-avatar,
+html body#modernbb .topic-review .postprofile-avatar {
+    position: relative !important;
     width: 115px !important;
     min-width: 115px !important;
     height: 100px !important;
     padding: 3px !important;
     margin: 0 !important;
     flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: linear-gradient(
+        135deg,
+        var(--jscouleur, #d89b3c) 0%,
+        color-mix(in srgb, var(--jscouleur, #d89b3c) 55%, #ffffff) 50%,
+        color-mix(in srgb, var(--jscouleur, #9d2b6b) 45%, #141416) 100%
+    ) !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
+
+html body#modernbb .sc-pm-avatar-frame > *,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar > *,
+html body#modernbb #topic-review .postprofile-avatar > *,
+html body#modernbb .topic-review .postprofile-avatar > * {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #141416 !important;
+    border: none !important;
+    box-shadow: none !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+}
+
+html body#modernbb .sc-pm-avatar-frame img,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar img,
+html body#modernbb #topic-review .postprofile-avatar img,
+html body#modernbb .topic-review .postprofile-avatar img {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: block !important;
+}
+
+/* =========================================================
+   BANDEAU HORIZONTAL UNIFIÉ (LECTURE + RÉPONSE MP)
+   ========================================================= */
+html body#modernbb .sc-pm-post-card,
+html body#modernbb .sc-pm-review-wrap .post,
+html body#modernbb #topic-review .post,
+html body#modernbb .topic-review .post {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    background: var(--bg-dark, #141416) !important;
+    border: 1px solid var(--border-grey, #333) !important;
+    border-radius: 16px 0 !important;
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+}
+
+html body#modernbb .sc-pm-sidebar,
+html body#modernbb #topic-review .postprofile,
+html body#modernbb .topic-review .postprofile {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    border: none !important;
+    background: transparent !important;
+    margin-bottom: 10px !important;
+}
+
+html body#modernbb .sc-pm-sticky-profile,
+html body#modernbb .sc-pm-review-wrap .postprofile dl,
+html body#modernbb .sc-pm-review-wrap .postprofile dt,
+html body#modernbb #topic-review .postprofile dl,
+html body#modernbb #topic-review .postprofile dt,
+html body#modernbb .topic-review .postprofile dl,
+html body#modernbb .topic-review .postprofile dt {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+    width: 100% !important;
+}
+
+html body#modernbb .sc-pm-author-name,
+html body#modernbb .sc-pm-review-wrap .postprofile-name,
+html body#modernbb #topic-review .postprofile-name,
+html body#modernbb .topic-review .postprofile-name {
+    width: auto !important;
+    flex: 1 1 auto !important;
+    text-align: left !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+}
+
+html body#modernbb #topic-review .postbody,
+html body#modernbb .topic-review .postbody {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+}
+
 
 
 /* Remplace l'image native "NOUVEAU" par un bouton texte 100 % harmonisé avec les autres boutons MP */
