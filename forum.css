@@ -6095,12 +6095,12 @@ html body#modernbb #headerbar-top a[href*="privmsg"] .new-message {
     font-weight: 700 !important;
 }
 
-/* 4. Survol : identique à Profil (sombre + halo crème) au repos, et doré lumineux quand il y a un MP */
+/* 4. Survol : 100 % identique à Profil (texte doré + contour sombre + halo crème) */
 html body#modernbb #headerbar-top a[href*="privmsg"]:not(:has(.toread-message)):not(:has(.new-message)):hover {
-    color: var(--bg-dark) !important;
-    -webkit-text-fill-color: var(--bg-dark) !important;
+    color: var(--gold) !important;
+    -webkit-text-fill-color: var(--gold) !important;
     -webkit-text-stroke: 0 !important;
-    text-shadow: -1px -1px 0 var(--border-cream), 1px -1px 0 var(--border-cream), -1px 1px 0 var(--border-cream), 1px 1px 0 var(--border-cream), 0 0 10px #ffffff, 0 0 16px var(--border-cream) !important;
+    text-shadow: -1px -1px 0 var(--bg-dark), 1px -1px 0 var(--bg-dark), -1px 1px 0 var(--bg-dark), 1px 1px 0 var(--bg-dark), 0 0 10px rgba(244, 239, 230, 0.85) !important;
     transform: translateY(-1px) !important;
 }
 
