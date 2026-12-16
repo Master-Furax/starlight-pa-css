@@ -5020,6 +5020,15 @@ html body#modernbb .topic-review .postprofile {
     margin-bottom: 10px !important;
 }
 
+/* 1. Place l'hexagone en premier à gauche dans le message principal et l'historique */
+html body#modernbb .sc-pm-avatar-frame,
+html body#modernbb .sc-pm-review-wrap .postprofile-avatar,
+html body#modernbb #topic-review .postprofile-avatar,
+html body#modernbb .topic-review .postprofile-avatar {
+    order: -1 !important;
+}
+
+/* 2. Aligne les éléments en ligne depuis la gauche (Avatar -> Nom -> Icônes) */
 html body#modernbb .sc-pm-sticky-profile,
 html body#modernbb .sc-pm-review-wrap .postprofile dl,
 html body#modernbb .sc-pm-review-wrap .postprofile dt,
@@ -5030,22 +5039,34 @@ html body#modernbb .topic-review .postprofile dt {
     display: flex !important;
     flex-direction: row !important;
     align-items: center !important;
-    justify-content: space-between !important;
-    gap: 16px !important;
+    justify-content: flex-start !important;
+    gap: 18px !important;
     width: 100% !important;
 }
 
+/* 3. Centre le pseudo dans l'espace disponible à droite de l'hexagone */
 html body#modernbb .sc-pm-author-name,
 html body#modernbb .sc-pm-review-wrap .postprofile-name,
 html body#modernbb #topic-review .postprofile-name,
 html body#modernbb .topic-review .postprofile-name {
+    order: 0 !important;
     width: auto !important;
     flex: 1 1 auto !important;
-    text-align: left !important;
+    text-align: center !important;
     border-bottom: none !important;
     padding-bottom: 0 !important;
     font-size: 20px !important;
     font-weight: 700 !important;
+}
+
+/* 4. Place les icônes de contact tout à droite du message principal */
+html body#modernbb .sc-pm-contact-icons {
+    order: 1 !important;
+    width: auto !important;
+    flex-shrink: 0 !important;
+    border-top: none !important;
+    padding-top: 0 !important;
+    margin-left: auto !important;
 }
 
 html body#modernbb #topic-review .postbody,
