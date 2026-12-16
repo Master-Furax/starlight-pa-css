@@ -5055,7 +5055,31 @@ html body#modernbb .topic-review .postbody {
     margin: 0 !important;
 }
 
+/* Force l'historique des MP à afficher le profil au-dessus du message (comme en haut) */
+html body#modernbb .sc-pm-review-wrap .post,
+html body#modernbb .sc-pm-review-wrap .post.row1,
+html body#modernbb .sc-pm-review-wrap .post.row2,
+html body#modernbb .sc-pm-review-wrap .post.curr_privmsg {
+    display: flex !important;
+    flex-direction: column !important;
+}
 
+html body#modernbb .sc-pm-review-wrap .postprofile {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid var(--border-grey, #333) !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 12px !important;
+}
+
+html body#modernbb .sc-pm-review-wrap .postbody {
+    width: 100% !important;
+    min-height: auto !important;
+    float: none !important;
+    margin: 0 !important;
+}
 
 /* Remplace l'image native "NOUVEAU" par un bouton texte 100 % harmonisé avec les autres boutons MP */
 html body#modernbb .sc-pm-new-btn a img.i_msg_newpost,
@@ -6036,11 +6060,13 @@ html body#modernbb #container {
 }
 
 /* =========================================================
-   NOTIFICATION "1 MESSAGE NON LU" (DORÉ) VS "MESSAGERIE" (NORMAL)
+   NOTIFICATION "1 MESSAGE NON LU / NOUVEAU MESSAGE" VS "MESSAGERIE"
    ========================================================= */
-/* 1. Supprime le fond rouge natif */
+/* 1. Supprime le fond rouge natif partout (index + pages internes) */
 html body#modernbb #headerbar-top a[href*="privmsg"],
-html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
+html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message,
+html body#modernbb #headerbar-top a[href*="privmsg"] .new-message,
+html body#modernbb #headerbar-top a[href*="privmsg"] span {
     background: transparent !important;
     background-color: transparent !important;
     background-image: none !important;
@@ -6049,16 +6075,18 @@ html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
 }
 
 /* 2. "Messagerie" au repos : reste sombre avec contour crème comme les autres liens */
-html body#modernbb #headerbar-top a[href*="privmsg"]:not(:has(.toread-message)) {
+html body#modernbb #headerbar-top a[href*="privmsg"]:not(:has(.toread-message)):not(:has(.new-message)) {
     color: var(--bg-dark) !important;
     -webkit-text-fill-color: var(--bg-dark) !important;
     -webkit-text-stroke: 0 !important;
     text-shadow: -1px -1px 0 var(--border-cream), 1px -1px 0 var(--border-cream), -1px 1px 0 var(--border-cream), 1px 1px 0 var(--border-cream) !important;
 }
 
-/* 3. "1 message non lu" : passe en doré lumineux avec contour sombre */
+/* 3. "1 nouveau message" / "1 message non lu" : doré lumineux avec contour sombre */
 html body#modernbb #headerbar-top a[href*="privmsg"]:has(.toread-message),
-html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(.new-message),
+html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message,
+html body#modernbb #headerbar-top a[href*="privmsg"] .new-message {
     color: #ffe082 !important;
     -webkit-text-fill-color: #ffe082 !important;
     paint-order: stroke fill !important;
@@ -6067,11 +6095,23 @@ html body#modernbb #headerbar-top a[href*="privmsg"] .toread-message {
     font-weight: 700 !important;
 }
 
-/* 4. Survol commun */
-html body#modernbb #headerbar-top a[href*="privmsg"]:hover,
-html body#modernbb #headerbar-top a[href*="privmsg"]:hover .toread-message {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
+/* 4. Survol : identique à Profil (sombre + halo crème) au repos, et doré lumineux quand il y a un MP */
+html body#modernbb #headerbar-top a[href*="privmsg"]:not(:has(.toread-message)):not(:has(.new-message)):hover {
+    color: var(--bg-dark) !important;
+    -webkit-text-fill-color: var(--bg-dark) !important;
+    -webkit-text-stroke: 0 !important;
+    text-shadow: -1px -1px 0 var(--border-cream), 1px -1px 0 var(--border-cream), -1px 1px 0 var(--border-cream), 1px 1px 0 var(--border-cream), 0 0 10px #ffffff, 0 0 16px var(--border-cream) !important;
     transform: translateY(-1px) !important;
 }
 
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(.toread-message):hover,
+html body#modernbb #headerbar-top a[href*="privmsg"]:has(.new-message):hover,
+html body#modernbb #headerbar-top a[href*="privmsg"]:hover .toread-message,
+html body#modernbb #headerbar-top a[href*="privmsg"]:hover .new-message {
+    color: #fff3c4 !important;
+    -webkit-text-fill-color: #fff3c4 !important;
+    paint-order: stroke fill !important;
+    -webkit-text-stroke: 2.5px #141416 !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95), 0 0 14px rgba(255, 224, 130, 0.85) !important;
+    transform: translateY(-1px) !important;
+}
