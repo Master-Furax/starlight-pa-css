@@ -6324,33 +6324,32 @@ html body#modernbb .tooltipster-base .tooltip-actions button:hover {
 }
 
 /* =========================================================
-   DÉSACTIVE L'ÉCRAN NOIR BLOQUANT DE L'INFOBULLE SUR MOBILE
+   INFOBULLE DE PROFIL : PC INTACT + MODAL CENTRÉE SUR MOBILE
    ========================================================= */
-html body#modernbb .tooltipster-base,
-html body#modernbb .tooltipster-sidetip,
-html body#modernbb .tooltipster-default {
-    position: absolute !important;
-    inset: auto !important;
-    width: auto !important;
-    height: auto !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    pointer-events: none !important;
-}
-
-html body#modernbb .tooltipster-base .main-tooltip,
-html body#modernbb .tooltipster-sidetip .main-tooltip {
-    pointer-events: auto !important;
-}
-
-/* Masque tout overlay noir plein écran généré par Tooltipster sur mobile */
+/* 1. Sur PC : on ne touche PAS au positionnement natif de Tooltipster */
 html body#modernbb .tooltipster-overlay,
-html body#modernbb .tooltip-overlay,
-html body#modernbb div[class*="tooltip"][style*="position: fixed"] {
+html body#modernbb .tooltip-overlay {
     display: none !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
 }
+
+/* 2. Sur Mobile uniquement : affiche l'infobulle centrée à l'écran sans faire défiler en haut */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+    html body#modernbb .tooltipster-base,
+    html body#modernbb .tooltipster-sidetip {
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        right: auto !important;
+        bottom: auto !important;
+        transform: translate(-50%, -50%) !important;
+        width: auto !important;
+        height: auto !important;
+        background: transparent !important;
+        z-index: 999999 !important;
+        pointer-events: auto !important;
+    }
+}
+
 
 
 
