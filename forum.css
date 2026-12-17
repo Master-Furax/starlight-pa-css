@@ -6343,7 +6343,6 @@ html body#modernbb .tooltip-overlay {
     html body#modernbb .tooltipster-base,
     html body#modernbb .tooltipster-sidetip {
         position: absolute !important;
-        transform: none !important;
         width: auto !important;
         height: auto !important;
         background: transparent !important;
