@@ -6153,7 +6153,7 @@ html body#modernbb .mentiontag {
     border-radius: 0 !important;
     font-weight: 700 !important;
     text-decoration: none !important;
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.9) !important;
+    text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.9) !important;
 }
 
 /* Si le tag n'a pas de span coloré interne, utilise une couleur dorée lisible */
