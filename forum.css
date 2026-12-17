@@ -6174,35 +6174,32 @@ html body#modernbb a.mentiontag:hover {
 }
 
 /* =========================================================
-   2. INFOBULLE DE PROFIL TOOLTIPSTER (PROPRE ET COMPACTE)
+   2. INFOBULLE DE PROFIL TOOLTIPSTER (.main-tooltip)
    ========================================================= */
 html body#modernbb .tooltipster-base,
-html body#modernbb .tooltipster-default {
+html body#modernbb .tooltipster-default,
+html body#modernbb .tooltipster-box,
+html body#modernbb .tooltipster-content {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
+    padding: 0 !important;
 }
 
-html body#modernbb .tooltipster-base .tooltipster-box,
-html body#modernbb .tooltipster-default .tooltipster-box {
+/* Carte principale anthracite biseautée */
+html body#modernbb .tooltipster-base .main-tooltip {
     background: #1e1e22 !important;
     background-color: #1e1e22 !important;
+    color: var(--border-cream, #f4efe6) !important;
     border: 1.5px solid var(--jscouleur, var(--border-grey, #3a3a40)) !important;
     border-radius: 16px 0 !important;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.92) !important;
-}
-
-html body#modernbb .tooltipster-base .tooltipster-content,
-html body#modernbb .tooltipster-default .tooltipster-content {
-    background: transparent !important;
-    color: var(--border-cream, #f4efe6) !important;
     padding: 12px 14px !important;
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: center !important;
-    gap: 12px !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.92) !important;
+    min-width: 250px !important;
+    box-sizing: border-box !important;
 }
 
+/* Petite flèche du bas assortie */
 html body#modernbb .tooltipster-base .tooltipster-arrow-background {
     border-top-color: #1e1e22 !important;
     border-bottom-color: #1e1e22 !important;
@@ -6213,69 +6210,81 @@ html body#modernbb .tooltipster-base .tooltipster-arrow-border {
     border-bottom-color: var(--jscouleur, var(--border-grey, #3a3a40)) !important;
 }
 
-html body#modernbb .tooltipster-base .tooltipster-content * {
-    background-color: transparent !important;
+/* Zone haute : Avatar hexagonal à gauche + Infos à droite */
+html body#modernbb .tooltipster-base .tooltip-content {
+    display: grid !important;
+    grid-template-columns: 74px 1fr !important;
+    column-gap: 12px !important;
+    row-gap: 2px !important;
+    align-items: center !important;
+    background: transparent !important;
     color: var(--border-cream, #f4efe6) !important;
 }
 
-/* Cible UNIQUEMENT l'avatar principal (et pas les petites icônes de boutons) */
-html body#modernbb .tooltipster-base .tooltipster-content .tooltip-avatar,
-html body#modernbb .tooltipster-base .tooltipster-content > a:first-child:has(img),
-html body#modernbb .tooltipster-base .tooltipster-content > div:first-child:has(img) {
-    position: relative !important;
+/* Avatar hexagonal non écrasé avec halo/contour aux couleurs du groupe */
+html body#modernbb .tooltipster-base .tooltip-content > img {
+    grid-column: 1 !important;
+    grid-row: 1 / span 3 !important;
     width: 74px !important;
-    min-width: 74px !important;
     height: 64px !important;
-    padding: 3px !important;
-    margin: 0 !important;
-    flex-shrink: 0 !important;
-    box-sizing: border-box !important;
-    border: none !important;
-    border-radius: 0 !important;
-    background: linear-gradient(
-        135deg,
-        var(--jscouleur, #d89b3c) 0%,
-        color-mix(in srgb, var(--jscouleur, #d89b3c) 55%, #ffffff) 50%,
-        color-mix(in srgb, var(--jscouleur, #9d2b6b) 45%, #141416) 100%
-    ) !important;
-    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-}
-
-html body#modernbb .tooltipster-base .tooltipster-content .tooltip-avatar img,
-html body#modernbb .tooltipster-base .tooltipster-content > a:first-child img,
-html body#modernbb .tooltipster-base .tooltipster-content > div:first-child img {
-    width: 100% !important;
-    min-width: 0 !important;
-    height: 100% !important;
     max-width: none !important;
     max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
     border: none !important;
     border-radius: 0 !important;
     object-fit: cover !important;
     object-position: center 20% !important;
     clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
-    display: block !important;
+    filter: drop-shadow(0 0 2px var(--jscouleur, #d89b3c)) drop-shadow(0 0 5px var(--jscouleur, #d89b3c)) !important;
 }
 
-/* Garde les petites icônes du bas normales */
-html body#modernbb .tooltipster-base .tooltipster-content img[src*="icon"],
-html body#modernbb .tooltipster-base .tooltipster-content img[src*="btn"] {
-    width: auto !important;
-    height: auto !important;
-    clip-path: none !important;
+/* Colonne de droite : Pseudo, Rang, Messages */
+html body#modernbb .tooltipster-base .tooltip-title,
+html body#modernbb .tooltipster-base .tooltip-subtitle,
+html body#modernbb .tooltipster-base .tooltip-counts {
+    grid-column: 2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+    background: transparent !important;
 }
 
-/* Pseudo aux couleurs du groupe */
-html body#modernbb .tooltipster-base .tooltipster-content a:not(:has(img)),
-html body#modernbb .tooltipster-base .tooltipster-content a:not(:has(img)) span {
+html body#modernbb .tooltipster-base .tooltip-title,
+html body#modernbb .tooltipster-base .tooltip-title a,
+html body#modernbb .tooltipster-base .tooltip-title span {
     color: var(--jscouleur, var(--gold, #d89b3c)) !important;
     font-weight: 700 !important;
+    font-size: 14px !important;
     text-decoration: none !important;
 }
 
+html body#modernbb .tooltipster-base .tooltip-subtitle,
+html body#modernbb .tooltipster-base .tooltip-counts,
+html body#modernbb .tooltipster-base .tooltip-counts li {
+    color: var(--border-cream, #f4efe6) !important;
+    font-size: 12px !important;
+    list-style: none !important;
+}
+
+/* Barre des boutons d'action en bas (Profil, MP, etc.) */
+html body#modernbb .tooltipster-base .tooltip-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+html body#modernbb .tooltipster-base .tooltip-actions a,
+html body#modernbb .tooltipster-base .tooltip-actions button {
+    background: #141416 !important;
+    border: 1px solid var(--border-grey, #3a3a40) !important;
+    border-radius: 6px 0 !important;
+    padding: 4px 8px !important;
+    color: var(--border-cream, #f4efe6) !important;
+}
 
 
 
