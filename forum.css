@@ -6323,5 +6323,35 @@ html body#modernbb .tooltipster-base .tooltip-actions button:hover {
     filter: brightness(1.2) !important;
 }
 
+/* =========================================================
+   DÉSACTIVE L'ÉCRAN NOIR BLOQUANT DE L'INFOBULLE SUR MOBILE
+   ========================================================= */
+html body#modernbb .tooltipster-base,
+html body#modernbb .tooltipster-sidetip,
+html body#modernbb .tooltipster-default {
+    position: absolute !important;
+    inset: auto !important;
+    width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    pointer-events: none !important;
+}
+
+html body#modernbb .tooltipster-base .main-tooltip,
+html body#modernbb .tooltipster-sidetip .main-tooltip {
+    pointer-events: auto !important;
+}
+
+/* Masque tout overlay noir plein écran généré par Tooltipster sur mobile */
+html body#modernbb .tooltipster-overlay,
+html body#modernbb .tooltip-overlay,
+html body#modernbb div[class*="tooltip"][style*="position: fixed"] {
+    display: none !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+
 
 
