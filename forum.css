@@ -6224,13 +6224,16 @@ html body#modernbb .tooltipster-base .tooltip-content {
     color: var(--border-cream, #f4efe6) !important;
 }
 
-/* Bordure hexagonale dégradée couleur de groupe derrière l'avatar (88 x 76 px) */
+/* Bordure hexagonale dégradée couleur de groupe alignée au pixel près dans la grille */
 html body#modernbb .tooltipster-base .tooltip-content::before {
     content: "" !important;
-    position: absolute !important;
-    top: 50% !important;
-    left: 0 !important;
-    transform: translateY(-50%) !important;
+    grid-column: 1 !important;
+    grid-row: 1 / span 3 !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    margin: auto !important;
     width: 88px !important;
     height: 76px !important;
     background: linear-gradient(
@@ -6241,7 +6244,9 @@ html body#modernbb .tooltipster-base .tooltip-content::before {
     ) !important;
     clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
     z-index: 1 !important;
+    display: block !important;
 }
+
 
 /* Image intérieure centrée dans le cadre hexagonal (82 x 70 px = bordure de 3px visible) */
 html body#modernbb .tooltipster-base .tooltip-content > img {
