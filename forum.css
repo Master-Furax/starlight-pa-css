@@ -6195,7 +6195,7 @@ html body#modernbb .tooltipster-base .main-tooltip {
     border: 1.5px solid var(--jscouleur, var(--border-grey, #3a3a40)) !important;
     border-radius: 18px 0 !important;
     padding: 16px 18px !important;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.94) !important;
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0.94) !important;
     min-width: 315px !important;
     max-width: 350px !important;
     box-sizing: border-box !important;
