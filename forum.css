@@ -6174,45 +6174,50 @@ html body#modernbb a.mentiontag:hover {
 }
 
 /* =========================================================
-   2. INFOBULLE DE PROFIL AU SURVOL D'UN TAG (ANTHRACITE + HEXAGONE GROUPE)
+   2. INFOBULLE DE PROFIL TOOLTIPSTER (ANTHRACITE + HEXAGONE GROUPE)
    ========================================================= */
-html body#modernbb .tooltip-user,
-html body#modernbb #tooltip-user,
-html body#modernbb .mention-tooltip,
-html body#modernbb div[id*="tooltip"] {
-    width: auto !important;
-    min-width: 245px !important;
-    max-width: 310px !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    inset: auto !important;
-    background: #1e1e22 !important;
-    background-color: #1e1e22 !important;
-    color: var(--border-cream, #f4efe6) !important;
-    border: 1.5px solid var(--border-grey, #3a3a40) !important;
-    border-radius: 16px 0 !important;
-    padding: 12px 14px !important;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.92) !important;
-    z-index: 999999 !important;
+html body#modernbb .tooltipster-base,
+html body#modernbb .tooltipster-default {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
 }
 
-/* Disposition interne propre (Avatar hexagone à gauche + Infos à droite) */
-html body#modernbb .tooltip-user *,
-html body#modernbb #tooltip-user *,
-html body#modernbb .mention-tooltip *,
-html body#modernbb div[id*="tooltip"] * {
+html body#modernbb .tooltipster-base .tooltipster-box,
+html body#modernbb .tooltipster-default .tooltipster-box {
+    background: #1e1e22 !important;
+    background-color: #1e1e22 !important;
+    border: 1.5px solid var(--jscouleur, var(--border-grey, #3a3a40)) !important;
+    border-radius: 16px 0 !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.92) !important;
+}
+
+html body#modernbb .tooltipster-base .tooltipster-content,
+html body#modernbb .tooltipster-default .tooltipster-content {
+    background: transparent !important;
+    color: var(--border-cream, #f4efe6) !important;
+    padding: 12px 14px !important;
+}
+
+html body#modernbb .tooltipster-base .tooltipster-arrow-background {
+    border-top-color: #1e1e22 !important;
+    border-bottom-color: #1e1e22 !important;
+}
+
+html body#modernbb .tooltipster-base .tooltipster-arrow-border {
+    border-top-color: var(--jscouleur, var(--border-grey, #3a3a40)) !important;
+    border-bottom-color: var(--jscouleur, var(--border-grey, #3a3a40)) !important;
+}
+
+html body#modernbb .tooltipster-base .tooltipster-content * {
     background-color: transparent !important;
     color: var(--border-cream, #f4efe6) !important;
 }
 
-/* Conteneur de l'avatar transformé en hexagone avec bordure dégradée couleur de groupe */
-html body#modernbb .tooltip-user .tooltip-avatar,
-html body#modernbb #tooltip-user .tooltip-avatar,
-html body#modernbb .mention-tooltip .tooltip-avatar,
-html body#modernbb div[id*="tooltip"] .tooltip-avatar,
-html body#modernbb div[id*="tooltip"] > div:first-child:has(img),
-html body#modernbb div[id*="tooltip"] a:has(img) {
+/* Conteneur avatar en hexagone avec bordure dégradée couleur de groupe */
+html body#modernbb .tooltipster-base .tooltipster-content a:has(img),
+html body#modernbb .tooltipster-base .tooltipster-content div:has(> img),
+html body#modernbb .tooltipster-base .tooltipster-content span:has(> img) {
     position: relative !important;
     width: 74px !important;
     min-width: 74px !important;
@@ -6234,13 +6239,11 @@ html body#modernbb div[id*="tooltip"] a:has(img) {
     align-items: center !important;
     justify-content: center !important;
     vertical-align: middle !important;
+    float: left !important;
 }
 
-/* Image intérieure de l'infobulle non écrasée */
-html body#modernbb .tooltip-user img,
-html body#modernbb #tooltip-user img,
-html body#modernbb .mention-tooltip img,
-html body#modernbb div[id*="tooltip"] img {
+/* Image intérieure non écrasée */
+html body#modernbb .tooltipster-base .tooltipster-content img {
     width: 100% !important;
     min-width: 0 !important;
     height: 100% !important;
@@ -6255,12 +6258,13 @@ html body#modernbb div[id*="tooltip"] img {
 }
 
 /* Pseudo dans l'infobulle aux couleurs du groupe */
-html body#modernbb div[id*="tooltip"] a:not(:has(img)),
-html body#modernbb div[id*="tooltip"] a:not(:has(img)) span {
+html body#modernbb .tooltipster-base .tooltipster-content a:not(:has(img)),
+html body#modernbb .tooltipster-base .tooltipster-content a:not(:has(img)) span {
     color: var(--jscouleur, var(--gold, #d89b3c)) !important;
     font-weight: 700 !important;
     text-decoration: none !important;
 }
+
 
 
 
