@@ -6324,24 +6324,26 @@ html body#modernbb .tooltipster-base .tooltip-actions button:hover {
 }
 
 /* =========================================================
-   INFOBULLE DE PROFIL : PC INTACT + MODAL CENTRÉE SUR MOBILE
+   INFOBULLE DE PROFIL : IDENTIQUE AU PC SUR MOBILE (AU-DESSUS DU TAG)
    ========================================================= */
-/* 1. Sur PC : on ne touche PAS au positionnement natif de Tooltipster */
 html body#modernbb .tooltipster-overlay,
 html body#modernbb .tooltip-overlay {
     display: none !important;
 }
 
-/* 2. Sur Mobile uniquement : affiche l'infobulle centrée à l'écran sans faire défiler en haut */
 @media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+    /* Empêche le blocage noir plein écran et le retour en haut de page */
+    html,
+    html body#modernbb {
+        overflow: auto !important;
+        position: static !important;
+        height: auto !important;
+    }
+
     html body#modernbb .tooltipster-base,
     html body#modernbb .tooltipster-sidetip {
-        position: fixed !important;
-        top: 50% !important;
-        left: 50% !important;
-        right: auto !important;
-        bottom: auto !important;
-        transform: translate(-50%, -50%) !important;
+        position: absolute !important;
+        transform: none !important;
         width: auto !important;
         height: auto !important;
         background: transparent !important;
@@ -6349,6 +6351,7 @@ html body#modernbb .tooltip-overlay {
         pointer-events: auto !important;
     }
 }
+
 
 
 
