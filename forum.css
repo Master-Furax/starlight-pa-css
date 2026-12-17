@@ -5359,6 +5359,15 @@ html body#modernbb .panel ul.group_list li:has(a[href*="/g8-"])::after {
     background: linear-gradient(90deg, #112c70, #2892ac) !important;
 }
 
+/* Umbra (/g9-) */
+html body#modernbb .panel ul.noList:not(.group_list) li a[href*="/g9-"]::before,
+html body#modernbb .panel ul.group_list li:has(a[href*="/g9-"])::before {
+    background-image: url('https://zupimages.net/up/26/47/r5fa.png') !important;
+}
+html body#modernbb .panel ul.group_list li:has(a[href*="/g9-"])::after {
+    background: linear-gradient(90deg, #434950, #7C828D) !important;
+}
+
 @media (max-width: 760px) {
     html body#modernbb .panel ul.group_list {
         grid-template-columns: 1fr !important;
