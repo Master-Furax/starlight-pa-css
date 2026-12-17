@@ -6137,3 +6137,62 @@ html body#modernbb #headerbar-top a[href*="privmsg"]:hover .new-message {
     transform: translateY(-1px) !important;
 }
 
+/* =========================================================
+   1. TAGS / MENTIONS DE MEMBRES (@Pseudo) SANS FOND BLEU
+   ========================================================= */
+html body#modernbb a.mentiontag,
+html body#modernbb a.mentiontag:link,
+html body#modernbb a.mentiontag:visited,
+html body#modernbb .mentiontag {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 2px !important;
+    border-radius: 0 !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95) !important;
+}
+
+/* Si le tag n'a pas de span coloré interne, utilise une couleur dorée lisible */
+html body#modernbb a.mentiontag:not(:has(span[style*="color"])) {
+    color: var(--gold, #d89b3c) !important;
+}
+
+/* Force le span interne (couleur du groupe) à garder sa couleur */
+html body#modernbb a.mentiontag span[style*="color"],
+html body#modernbb a.mentiontag strong[style*="color"] {
+    background: transparent !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95) !important;
+}
+
+html body#modernbb a.mentiontag:hover {
+    text-decoration: underline !important;
+    filter: brightness(1.15) !important;
+}
+
+/* =========================================================
+   2. INFOBULLE DE PROFIL AU SURVOL D'UN TAG (COMPACTE)
+   ========================================================= */
+html body#modernbb .tooltip-user,
+html body#modernbb #tooltip-user,
+html body#modernbb .mention-tooltip,
+html body#modernbb div[id*="tooltip"] {
+    width: auto !important;
+    max-width: 280px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    inset: auto !important;
+    background: #18181b !important;
+    border: 1.5px solid var(--border-grey, #3a3a40) !important;
+    border-radius: 14px 0 !important;
+    padding: 10px 12px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.9) !important;
+    z-index: 999999 !important;
+}
+
+
+
