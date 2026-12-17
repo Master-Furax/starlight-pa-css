@@ -6339,7 +6339,7 @@ html body#modernbb .tooltip-overlay {
         position: static !important;
         height: auto !important;
     }
-
+   
     html body#modernbb .tooltipster-base,
     html body#modernbb .tooltipster-sidetip {
         position: absolute !important;
@@ -6348,10 +6348,15 @@ html body#modernbb .tooltip-overlay {
         background: transparent !important;
         z-index: 999999 !important;
         pointer-events: auto !important;
+        opacity: 0 !important;
+        transition: opacity 0.15s ease !important;
+    }
+
+    html body#modernbb .tooltipster-base.sc-tip-ready,
+    html body#modernbb .tooltipster-sidetip.sc-tip-ready {
+        opacity: 1 !important;
     }
 }
-
-
 
 
 
