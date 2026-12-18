@@ -6367,32 +6367,27 @@ html body#modernbb .tooltip-overlay {
     }
 }
 
-/* Alignement de "Utilisateurs parcourant ce forum" */
-form[name="jumpbox"],
-form[name="jumpbox"] + p,
-.vf_jumpbox {
-    max-width: 90%; /* Ou la largeur exacte de ton conteneur principal si différente */
-    margin-left: auto !important;
-    margin-right: auto !important;
-    box-sizing: border-box;
-}
-
-/* Rapprochement vertical entre les blocs */
-form[name="jumpbox"] {
-    margin-top: 10px !important;
-    margin-bottom: 15px !important;
-    padding: 0 20px; /* Ajuste ce chiffre pour caler au pixel près avec le bord droit */
-}
-
-/* Alignement harmonisé de Sauter vers et Utilisateurs en ligne */
-form[name="jumpbox"],
-.forum-users-online {
+/* Alignement harmonisé de la barre Sauter vers + Utilisateurs en ligne */
+.vf-bottom-bar {
     width: 100%;
-    max-width: 1100px; /* Remplace par la largeur exacte de tes tableaux .forumline si différente */
-    margin: 10px auto !important;
-    padding: 0 15px;
-    box-sizing: border-box;
+    max-width: 1100px; /* Mets la même largeur max que #info_open ou .forumline si différente */
+    margin: 15px auto !important;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
+
+.vf-bottom-bar form[name="jumpbox"] {
+    margin: 0 !important;
+}
+
+.forum-users-online {
+    font-size: 13px;
+}
+
 
 
 
