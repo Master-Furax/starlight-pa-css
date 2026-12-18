@@ -6370,7 +6370,7 @@ html body#modernbb .tooltip-overlay {
 /* Alignement harmonisé de la barre Sauter vers + Utilisateurs en ligne */
 .vf-bottom-bar {
     width: 100%;
-    max-width: 1100px; /* Mets la même largeur max que #info_open ou .forumline si différente */
+    max-width: 1000px; /* Ajuste cette valeur (ex: 980px ou 1020px) pour coller au bord exact de #info_open */
     margin: 15px auto !important;
     display: flex;
     flex-direction: row-reverse;
@@ -6378,13 +6378,19 @@ html body#modernbb .tooltip-overlay {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
+    box-sizing: border-box;
 }
 
 .vf-bottom-bar form[name="jumpbox"] {
+    width: auto !important;
     margin: 0 !important;
+    padding: 0 !important;
 }
 
-.forum-users-online {
+.vf-bottom-bar .forum-users-online {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
     font-size: 13px;
 }
 
