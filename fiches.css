@@ -2621,7 +2621,7 @@ html body#modernbb .arstek-msg > br:first-child {
 /* ================= BOTTIN DES RANGS & MÉTIERS ================= */
 .sc-bottin-box {
   width: 100% !important;
-  max-width: 100% !important;
+  max-width: 850px !important;
   margin: 0 auto !important;
   box-sizing: border-box !important;
   background: #282827 !important;
