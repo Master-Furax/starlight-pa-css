@@ -6367,6 +6367,22 @@ html body#modernbb .tooltip-overlay {
     }
 }
 
+/* Alignement de "Sauter vers" et "Utilisateurs parcourant ce forum" */
+form[name="jumpbox"],
+form[name="jumpbox"] + p,
+.vf_jumpbox {
+    max-width: 90%; /* Ou la largeur exacte de ton conteneur principal si différente */
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+/* Rapprochement vertical entre les blocs */
+form[name="jumpbox"] {
+    margin-top: 10px !important;
+    margin-bottom: 15px !important;
+    padding: 0 20px; /* Ajuste ce chiffre pour caler au pixel près avec le bord droit */
+}
 
 
 
