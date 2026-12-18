@@ -6385,7 +6385,7 @@ html body#modernbb .tooltip-overlay {
 .vf-bottom-bar .forum-users-online {
     width: 100% !important;
     text-align: left;
-    margin: 0 !important;
+    margin: 10px !important;
     padding: 0 !important;
     font-size: 13px;
 }
