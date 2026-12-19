@@ -8048,6 +8048,10 @@ sc-talk {
     text-align: left !important;
 }
 
+sc-talk:not(:has(.talk-ava)) {
+    display: block !important;
+}
+
 sc-talk br { display: none !important; }
 sc-talk .talk-body br { display: inline !important; }
 
@@ -8180,19 +8184,19 @@ sc-talk.is-mind .talk-name {
 }
 
 /* =========================================================
-   TERMINAL A.S.T.R.A. (<sc-astra>) — STYLE CAPTURE 3 (FOND SOMBRE UNI)
+   TERMINAL A.S.T.R.A. (<sc-astra>) — DÉGRADÉ VIOLET/OR SUR NORMAL + UNIS SUR SECRET/DANGER
    ========================================================= */
 sc-astra {
-    --astra-col: #60a5fa;
-    --astra-tint: rgba(59, 130, 246, 0.14);
-    --astra-border: rgba(96, 165, 250, 0.6);
+    --astra-col: #9d7ff7;
+    --astra-border: rgba(157, 127, 247, 0.55);
     display: block !important;
     margin: 16px 0 !important;
     padding: 16px 20px !important;
-    background: linear-gradient(0deg, var(--astra-tint), var(--astra-tint)), #18181c !important;
+    /* Dégradé Violet profond -> Sombre doré pour le mode Normal */
+    background: linear-gradient(180deg, rgba(88, 56, 148, 0.34) 0%, rgba(30, 26, 40, 0.96) 52%, rgba(72, 62, 38, 0.42) 100%), #18181c !important;
     color: #f4efe6 !important;
     border: 1.5px solid var(--astra-border) !important;
-    border-left: 5px solid var(--astra-col) !important;
+    border-left: 5px solid #e6c373 !important;
     border-radius: 12px 0 !important;
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55) !important;
     font-family: 'Roboto', sans-serif !important;
@@ -8205,18 +8209,20 @@ sc-astra {
 sc-astra br { display: none !important; }
 sc-astra .astra-body br { display: inline !important; }
 
-/* Niveau Secret / Archive (Doré) */
+/* Niveau Secret / Archive (Doré uni) */
 sc-astra.is-secret {
     --astra-col: #f5b942;
-    --astra-tint: rgba(245, 185, 66, 0.13);
     --astra-border: rgba(245, 185, 66, 0.6);
+    background: linear-gradient(0deg, rgba(245, 185, 66, 0.13), rgba(245, 185, 66, 0.13)), #18181c !important;
+    border-left: 5px solid var(--astra-col) !important;
 }
 
-/* Niveau Urgent / Danger (Rouge vif façon capture 3) */
+/* Niveau Urgent / Danger (Rouge vif uni) */
 sc-astra.is-danger {
     --astra-col: #ff5c5c;
-    --astra-tint: rgba(171, 7, 7, 0.22);
     --astra-border: rgba(239, 68, 68, 0.7);
+    background: linear-gradient(0deg, rgba(171, 7, 7, 0.22), rgba(171, 7, 7, 0.22)), #18181c !important;
+    border-left: 5px solid var(--astra-col) !important;
 }
 
 sc-astra .astra-head {
