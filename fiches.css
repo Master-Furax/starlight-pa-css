@@ -8310,7 +8310,7 @@ html body#modernbb .sc-ls-rel-text::-webkit-scrollbar-thumb {
 
 /* Hauteur libre uniquement pour l'encart Biographie (dernier .sc-text-box avant .sc-player-section) */
 html body#modernbb .sc-body > .sc-text-box:has(~ .sc-player-section):not(:has(~ .sc-text-box ~ .sc-player-section)) {
-    max-height: none !important;
+    max-height: 450px !important;
     height: auto !important;
     overflow-y: visible !important;
 }
