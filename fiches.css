@@ -5367,6 +5367,7 @@ html body#modernbb .sc-tech-theme-btn,
 html body#modernbb .sc-gc-theme,
 html body#modernbb .sc-ic-theme,
 html body#modernbb .arstek-theme-btn,
+html body#modernbb .sc-ac-theme-btn,
 html body#modernbb .sc-lex-theme {
     display: inline-flex !important;
     align-items: center !important;
@@ -5407,6 +5408,7 @@ html body#modernbb .sc-tech-theme-btn::before,
 html body#modernbb .sc-gc-theme::before,
 html body#modernbb .sc-ic-theme::before,
 html body#modernbb .arstek-theme-btn::before,
+html body#modernbb .sc-ac-theme-btn::before,
 html body#modernbb .sc-lex-theme::before {
     content: "" !important;
     display: inline-block !important;
@@ -5435,6 +5437,7 @@ html body#modernbb .sc-tech-theme-btn:has(input:checked),
 html body#modernbb .sc-gc-theme:has(input:checked),
 html body#modernbb .sc-ic-theme:has(input:checked),
 html body#modernbb .arstek-theme-btn:has(input:checked),
+html body#modernbb .sc-ac-theme-btn:has(input:checked),
 html body#modernbb .sc-lex-theme:has(input:checked),
 html body#modernbb .sc-fiche:has(#sc-fiche-mode:checked) .sc-theme-btn {
     background: #e8e2d7 !important;
@@ -5456,6 +5459,7 @@ html body#modernbb .sc-tech-theme-btn:has(input:checked)::before,
 html body#modernbb .sc-gc-theme:has(input:checked)::before,
 html body#modernbb .sc-ic-theme:has(input:checked)::before,
 html body#modernbb .arstek-theme-btn:has(input:checked)::before,
+html body#modernbb .sc-ac-theme-btn:has(input:checked)::before,
 html body#modernbb .sc-lex-theme:has(input:checked)::before,
 html body#modernbb .sc-fiche:has(#sc-fiche-mode:checked) .sc-theme-btn::before {
     background: #000000c7 !important;
