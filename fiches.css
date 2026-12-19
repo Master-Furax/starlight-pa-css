@@ -8027,23 +8027,53 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 }
 
 /* =========================================================
-   1. BOÎTES DE DIALOGUE SANS AVATAR (<sc-talk>)
+   BOÎTES DE DIALOGUE & INTERVENTIONS RP (<sc-talk>)
    ========================================================= */
 sc-talk {
-    display: block !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
     margin: 14px 0 !important;
     padding: 14px 18px !important;
-    background: #1c1c20 !important;
+    background: #18181c !important;
     color: #f4efe6 !important;
-    border: 1px solid #3a3a42 !important;
+    border: 1.5px solid #3a3a42 !important;
     border-left: 4px solid var(--talk-col, #e6c373) !important;
     border-radius: 14px 0 !important;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45) !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5) !important;
     font-family: 'Roboto', sans-serif !important;
     font-size: 13.5px !important;
-    line-height: 1.55 !important;
+    line-height: 1.6 !important;
     box-sizing: border-box !important;
     text-align: left !important;
+}
+
+sc-talk br { display: none !important; }
+sc-talk .talk-body br { display: inline !important; }
+
+/* Avatar hexagonal optionnel (si présent dans le HTML) */
+sc-talk .talk-ava {
+    width: 68px !important;
+    min-width: 68px !important;
+    height: 60px !important;
+    padding: 2.5px !important;
+    background: var(--talk-col, #e6c373) !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    flex-shrink: 0 !important;
+}
+
+sc-talk .talk-ava img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: block !important;
+}
+
+sc-talk .talk-body {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
 }
 
 sc-talk .talk-head {
@@ -8054,14 +8084,14 @@ sc-talk .talk-head {
     gap: 8px !important;
     margin-bottom: 6px !important;
     padding-bottom: 5px !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
 }
 
 sc-talk .talk-name {
     font-family: 'Teko', sans-serif !important;
-    font-size: 20px !important;
+    font-size: 21px !important;
     font-weight: 700 !important;
-    letter-spacing: 0.8px !important;
+    letter-spacing: 0.9px !important;
     text-transform: uppercase !important;
     color: var(--talk-col, #e6c373) !important;
 }
@@ -8074,13 +8104,14 @@ sc-talk .talk-tag {
     padding: 1px 9px !important;
     border-radius: 6px 0 !important;
     background: rgba(255, 255, 255, 0.06) !important;
-    color: #c8c2b6 !important;
-    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    color: #d8d2c7 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
 }
 
 /* Variante inversée à droite */
 sc-talk.is-right {
-    border-left: 1px solid #3a3a42 !important;
+    flex-direction: row-reverse !important;
+    border-left: 1.5px solid #3a3a42 !important;
     border-right: 4px solid var(--talk-col, #e6c373) !important;
     border-radius: 0 14px !important;
 }
@@ -8088,55 +8119,82 @@ sc-talk.is-right .talk-head {
     flex-direction: row-reverse !important;
 }
 
-/* Variante Radio */
+/* Variante 1 : Transmission Radio */
 sc-talk.is-radio {
-    background: repeating-linear-gradient(0deg, #16181d 0px, #16181d 3px, #1c2026 3px, #1c2026 6px) !important;
+    background: repeating-linear-gradient(0deg, #15171c 0px, #15171c 3px, #1b1e24 3px, #1b1e24 6px) !important;
     border: 1px dashed var(--talk-col, #e6c373) !important;
     border-left: 4px solid var(--talk-col, #e6c373) !important;
     font-family: 'Courier New', monospace !important;
 }
+sc-talk.is-radio.is-right {
+    border-left: 1px dashed var(--talk-col, #e6c373) !important;
+    border-right: 4px solid var(--talk-col, #e6c373) !important;
+}
 
-/* Variante Hologramme Brouillé / Asynchrone */
+/* Variante 2 : Hologramme Brouillé / Asynchrone (Contour Rouge Vif + Titre & Avatar animés) */
 sc-talk.is-glitch {
-    background: linear-gradient(135deg, rgba(16, 26, 36, 0.95) 0%, rgba(28, 18, 34, 0.95) 100%) !important;
-    border: 1px solid rgba(110, 210, 255, 0.45) !important;
-    border-left: 4px solid var(--talk-col, #56ccf2) !important;
-    box-shadow: 0 0 18px rgba(86, 204, 242, 0.16) !important;
+    --talk-col: #ef4444;
+    background: linear-gradient(0deg, rgba(239, 68, 68, 0.13), rgba(239, 68, 68, 0.13)), #18181c !important;
+    border: 1.5px solid rgba(239, 68, 68, 0.75) !important;
+    border-left: 5px solid #ef4444 !important;
+    box-shadow: 0 0 18px rgba(239, 68, 68, 0.22) !important;
+}
+sc-talk.is-glitch.is-right {
+    border-left: 1.5px solid rgba(239, 68, 68, 0.75) !important;
+    border-right: 5px solid #ef4444 !important;
+}
+sc-talk.is-glitch .talk-ava,
+sc-talk.is-glitch .talk-name {
+    display: inline-block !important;
+    animation: sc-holo-pulse 2.4s infinite ease-in-out !important;
 }
 sc-talk.is-glitch .talk-name {
-    text-shadow: -1.5px 0 rgba(255, 70, 110, 0.75), 1.5px 0 rgba(86, 204, 242, 0.85) !important;
+    color: #ff6b6b !important;
+    text-shadow: -1.5px 0 rgba(239, 68, 68, 0.9), 1.5px 0 rgba(56, 189, 248, 0.85) !important;
 }
 
-/* Variante Lien Mental Synchronyste / Ancre (contraste renforcé) */
+@keyframes sc-holo-pulse {
+    0%, 100% { opacity: 1; transform: translateX(0); }
+    46% { opacity: 1; transform: translateX(0); }
+    48% { opacity: 0.6; transform: translateX(-2px); }
+    50% { opacity: 0.95; transform: translateX(2px); }
+    52% { opacity: 0.75; transform: translateX(-1px); }
+    54% { opacity: 1; transform: translateX(0); }
+}
+
+/* Variante 3 : Lien Mental Synchronyste / Ancre (Fond sombre uniforme façon capture 3) */
 sc-talk.is-mind {
-    background: linear-gradient(135deg, #241923 0%, #18181d 75%) !important;
-    border: 1px solid rgba(224, 92, 132, 0.45) !important;
-    border-left: 4px double var(--talk-col, #e05c84) !important;
-    border-radius: 18px 4px !important;
+    background: linear-gradient(0deg, rgba(213, 1, 86, 0.14), rgba(213, 1, 86, 0.14)), #18181c !important;
+    border: 1.5px solid rgba(213, 1, 86, 0.55) !important;
+    border-left: 5px double var(--talk-col, #ff5c93) !important;
+    border-radius: 16px 0 !important;
     font-style: italic !important;
 }
 sc-talk.is-mind.is-right {
-    border-left: 1px solid rgba(224, 92, 132, 0.45) !important;
-    border-right: 4px double var(--talk-col, #e05c84) !important;
-    border-radius: 4px 18px !important;
+    border-left: 1.5px solid rgba(213, 1, 86, 0.55) !important;
+    border-right: 5px double var(--talk-col, #ff5c93) !important;
+    border-radius: 0 16px !important;
+}
+sc-talk.is-mind .talk-name {
+    color: var(--talk-col, #ff75a3) !important;
 }
 
 /* =========================================================
-   2. TERMINAL A.S.T.R.A. (<sc-astra>) — NORMAL / SECRET / URGENT
+   TERMINAL A.S.T.R.A. (<sc-astra>) — STYLE CAPTURE 3 (FOND SOMBRE UNI)
    ========================================================= */
 sc-astra {
-    --astra-col: #7c68ee;
-    --astra-bg: rgba(124, 104, 238, 0.11);
-    --astra-border: rgba(124, 104, 238, 0.55);
+    --astra-col: #60a5fa;
+    --astra-tint: rgba(59, 130, 246, 0.14);
+    --astra-border: rgba(96, 165, 250, 0.6);
     display: block !important;
     margin: 16px 0 !important;
     padding: 16px 20px !important;
-    background: linear-gradient(180deg, var(--astra-bg) 0%, rgba(22, 22, 26, 0.96) 100%) !important;
+    background: linear-gradient(0deg, var(--astra-tint), var(--astra-tint)), #18181c !important;
     color: #f4efe6 !important;
     border: 1.5px solid var(--astra-border) !important;
     border-left: 5px solid var(--astra-col) !important;
     border-radius: 12px 0 !important;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5) !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55) !important;
     font-family: 'Roboto', sans-serif !important;
     font-size: 13.5px !important;
     line-height: 1.6 !important;
@@ -8144,18 +8202,21 @@ sc-astra {
     text-align: left !important;
 }
 
+sc-astra br { display: none !important; }
+sc-astra .astra-body br { display: inline !important; }
+
 /* Niveau Secret / Archive (Doré) */
 sc-astra.is-secret {
-    --astra-col: #e6c373;
-    --astra-bg: rgba(230, 195, 115, 0.12);
-    --astra-border: rgba(230, 195, 115, 0.55);
+    --astra-col: #f5b942;
+    --astra-tint: rgba(245, 185, 66, 0.13);
+    --astra-border: rgba(245, 185, 66, 0.6);
 }
 
-/* Niveau Urgent / Danger (Rouge) */
+/* Niveau Urgent / Danger (Rouge vif façon capture 3) */
 sc-astra.is-danger {
-    --astra-col: #ee5574;
-    --astra-bg: rgba(238, 85, 116, 0.14);
-    --astra-border: rgba(238, 85, 116, 0.65);
+    --astra-col: #ff5c5c;
+    --astra-tint: rgba(171, 7, 7, 0.22);
+    --astra-border: rgba(239, 68, 68, 0.7);
 }
 
 sc-astra .astra-head {
@@ -8171,7 +8232,7 @@ sc-astra .astra-head {
 
 sc-astra .astra-title {
     font-family: 'Teko', sans-serif !important;
-    font-size: 21px !important;
+    font-size: 22px !important;
     font-weight: 700 !important;
     letter-spacing: 0.9px !important;
     text-transform: uppercase !important;
@@ -8186,7 +8247,7 @@ sc-astra .astra-code {
     text-transform: uppercase !important;
     padding: 2px 9px !important;
     border-radius: 6px 0 !important;
-    background: rgba(15, 15, 18, 0.75) !important;
+    background: rgba(14, 14, 18, 0.8) !important;
     color: var(--astra-col) !important;
     border: 1px solid var(--astra-border) !important;
 }
@@ -8194,69 +8255,3 @@ sc-astra .astra-code {
 sc-astra strong {
     color: var(--astra-col) !important;
 }
-
-
-/* =========================================================
-   VARIANTES <sc-talk> : RADIO, HOLOGRAMME BROUILLÉ & LIEN MENTAL
-   ========================================================= */
-
-/* --- Variante 1 : Transmission Radio / Canal Vocal (is-radio) --- */
-sc-talk.is-radio {
-    background: repeating-linear-gradient(
-        0deg,
-        #16181d 0px,
-        #16181d 3px,
-        #1c2026 3px,
-        #1c2026 6px
-    ) !important;
-    border: 1px dashed var(--talk-col, #e6c373) !important;
-    border-left: 4px solid var(--talk-col, #e6c373) !important;
-    font-family: 'Courier New', monospace !important;
-}
-
-sc-talk.is-radio .talk-ava img {
-    filter: contrast(1.15) saturate(0.75) !important;
-}
-
-/* --- Variante 2 : Hologramme Brouillé / Asynchrone (is-glitch) --- */
-sc-talk.is-glitch {
-    background: linear-gradient(135deg, rgba(16, 26, 36, 0.94) 0%, rgba(28, 18, 34, 0.94) 100%) !important;
-    border: 1px solid rgba(110, 210, 255, 0.45) !important;
-    border-left: 4px solid var(--talk-col, #56ccf2) !important;
-    box-shadow: 0 0 18px rgba(86, 204, 242, 0.18), inset 0 0 14px rgba(201, 70, 104, 0.15) !important;
-}
-
-sc-talk.is-glitch .talk-ava {
-    animation: sc-holo-pulse 2.6s infinite ease-in-out !important;
-}
-
-sc-talk.is-glitch .talk-ava img {
-    filter: hue-rotate(15deg) contrast(1.2) opacity(0.88) !important;
-}
-
-sc-talk.is-glitch .talk-name {
-    text-shadow: -1.5px 0 rgba(255, 70, 110, 0.75), 1.5px 0 rgba(86, 204, 242, 0.85) !important;
-}
-
-@keyframes sc-holo-pulse {
-    0%, 100% { opacity: 1; transform: translateX(0); }
-    48% { opacity: 1; transform: translateX(0); }
-    50% { opacity: 0.65; transform: translateX(-1.5px); }
-    52% { opacity: 0.95; transform: translateX(1.5px); }
-    54% { opacity: 1; transform: translateX(0); }
-}
-
-/* --- Variante 3 : Lien Mental / Pensée Synchronyste-Ancre (is-mind) --- */
-sc-talk.is-mind {
-    background: radial-gradient(circle at top left, rgba(157, 43, 107, 0.22), rgba(24, 24, 29, 0.96) 70%) !important;
-    border: 1px solid rgba(201, 70, 104, 0.4) !important;
-    border-left: 3px double var(--talk-col, #c94668) !important;
-    border-radius: 20px 4px !important;
-    font-style: italic !important;
-    color: #ede6dc !important;
-}
-
-sc-talk.is-mind .talk-ava {
-    box-shadow: 0 0 12px var(--talk-col, #c94668) !important;
-}
-
