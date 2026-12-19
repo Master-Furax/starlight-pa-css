@@ -3603,6 +3603,26 @@ html body#modernbb .sceditor-dropdown button {
     margin-top: 6px !important;
 }
 
+/* Limiter la hauteur du panneau Twemoji et activer son défilement proprement */
+html body#modernbb .sceditor-dropdown.sceditor-twemojifa {
+    max-height: 260px !important;
+    width: 265px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    z-index: 99999 !important;
+    padding: 8px !important;
+    box-sizing: border-box !important;
+}
+
+html body#modernbb .sceditor-dropdown.sceditor-twemojifa img.emoji {
+    width: 18px !important;
+    height: 18px !important;
+    margin: 3px !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+}
+
+
 /* =========================================================
    FINITIONS : MENTIONS SCEditor, TITRES PROFIL & CODE TAUPE
    ========================================================= */
