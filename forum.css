@@ -6395,7 +6395,11 @@ html body#modernbb .tooltip-overlay {
     display: none;
 }
 
-
+/* Masquer le champ "Avatars aléatoires" dans le mini-profil des messages */
+.infos-hover-arte .sc-post-hover-row:has(a[href*="supabase.co"]),
+.infos-hover-arte .sc-post-hover-row:first-child:has(.sc-post-hover-val a) {
+    display: none !important;
+}
 
 
 
