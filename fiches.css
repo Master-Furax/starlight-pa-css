@@ -8112,3 +8112,67 @@ sc-talk.is-right {
     border-radius: 0 14px !important;
 }
 
+/* =========================================================
+   VARIANTES <sc-talk> : RADIO, HOLOGRAMME BROUILLÉ & LIEN MENTAL
+   ========================================================= */
+
+/* --- Variante 1 : Transmission Radio / Canal Vocal (is-radio) --- */
+sc-talk.is-radio {
+    background: repeating-linear-gradient(
+        0deg,
+        #16181d 0px,
+        #16181d 3px,
+        #1c2026 3px,
+        #1c2026 6px
+    ) !important;
+    border: 1px dashed var(--talk-col, #e6c373) !important;
+    border-left: 4px solid var(--talk-col, #e6c373) !important;
+    font-family: 'Courier New', monospace !important;
+}
+
+sc-talk.is-radio .talk-ava img {
+    filter: contrast(1.15) saturate(0.75) !important;
+}
+
+/* --- Variante 2 : Hologramme Brouillé / Asynchrone (is-glitch) --- */
+sc-talk.is-glitch {
+    background: linear-gradient(135deg, rgba(16, 26, 36, 0.94) 0%, rgba(28, 18, 34, 0.94) 100%) !important;
+    border: 1px solid rgba(110, 210, 255, 0.45) !important;
+    border-left: 4px solid var(--talk-col, #56ccf2) !important;
+    box-shadow: 0 0 18px rgba(86, 204, 242, 0.18), inset 0 0 14px rgba(201, 70, 104, 0.15) !important;
+}
+
+sc-talk.is-glitch .talk-ava {
+    animation: sc-holo-pulse 2.6s infinite ease-in-out !important;
+}
+
+sc-talk.is-glitch .talk-ava img {
+    filter: hue-rotate(15deg) contrast(1.2) opacity(0.88) !important;
+}
+
+sc-talk.is-glitch .talk-name {
+    text-shadow: -1.5px 0 rgba(255, 70, 110, 0.75), 1.5px 0 rgba(86, 204, 242, 0.85) !important;
+}
+
+@keyframes sc-holo-pulse {
+    0%, 100% { opacity: 1; transform: translateX(0); }
+    48% { opacity: 1; transform: translateX(0); }
+    50% { opacity: 0.65; transform: translateX(-1.5px); }
+    52% { opacity: 0.95; transform: translateX(1.5px); }
+    54% { opacity: 1; transform: translateX(0); }
+}
+
+/* --- Variante 3 : Lien Mental / Pensée Synchronyste-Ancre (is-mind) --- */
+sc-talk.is-mind {
+    background: radial-gradient(circle at top left, rgba(157, 43, 107, 0.22), rgba(24, 24, 29, 0.96) 70%) !important;
+    border: 1px solid rgba(201, 70, 104, 0.4) !important;
+    border-left: 3px double var(--talk-col, #c94668) !important;
+    border-radius: 20px 4px !important;
+    font-style: italic !important;
+    color: #ede6dc !important;
+}
+
+sc-talk.is-mind .talk-ava {
+    box-shadow: 0 0 12px var(--talk-col, #c94668) !important;
+}
+
