@@ -2120,7 +2120,7 @@ html body#modernbb .sc-arstek-com:has(.sc-ac-theme-btn input:checked) .sc-ac-msg
 
 /* Bulle envoyée en mode clair */
 html body#modernbb .sc-arstek-com:has(.sc-ac-theme-btn input:checked) .sc-ac-msg.out {
-    background: #f5e6cc !important;
+    background: #f5e6cc80 !important;
     color: #19191c !important;
     border: 1px solid color-mix(in srgb, var(--ac-grp, #d89b3c) 45%, transparent) !important;
     border-right: 4px solid var(--ac-grp, #d89b3c) !important;
