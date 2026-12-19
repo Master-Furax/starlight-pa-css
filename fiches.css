@@ -8153,8 +8153,8 @@ sc-talk.is-glitch .talk-name {
     animation: sc-holo-pulse 2.4s infinite ease-in-out !important;
 }
 sc-talk.is-glitch .talk-name {
-    color: #ff6b6b !important;
-    text-shadow: -1.5px 0 rgba(239, 68, 68, 0.9), 1.5px 0 rgba(56, 189, 248, 0.85) !important;
+    color: #e71111 !important;
+    text-shadow: -1.5px 0 rgb(142 82 234 / 90%), 1.5px 0 rgb(247 49 4 / 85%) !important;
 }
 
 @keyframes sc-holo-pulse {
