@@ -8025,3 +8025,90 @@ html body#modernbb .sc-sig .sc-sig2-idimg {
 .sc-yt-crop img.emojione {
     display: none !important;
 }
+
+/* =========================================================
+   BOÎTES DE DIALOGUE & INTERVENTIONS RP / FICHES (<sc-talk>)
+   ========================================================= */
+sc-talk {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    margin: 14px 0 !important;
+    padding: 14px 16px !important;
+    background: #1c1c20 !important;
+    color: #f4efe6 !important;
+    border: 1px solid #3a3a42 !important;
+    border-left: 4px solid var(--talk-col, #e6c373) !important;
+    border-radius: 14px 0 !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45) !important;
+    font-family: 'Roboto', sans-serif !important;
+    font-size: 13.5px !important;
+    line-height: 1.55 !important;
+    box-sizing: border-box !important;
+}
+
+/* Avatar hexagonal de l'interlocuteur */
+sc-talk .talk-ava {
+    width: 68px !important;
+    min-width: 68px !important;
+    height: 60px !important;
+    padding: 2.5px !important;
+    background: var(--talk-col, #e6c373) !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    flex-shrink: 0 !important;
+}
+
+sc-talk .talk-ava img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%) !important;
+    display: block !important;
+}
+
+/* Contenu texte */
+sc-talk .talk-body {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+sc-talk .talk-head {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    margin-bottom: 4px !important;
+    padding-bottom: 4px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+sc-talk .talk-name {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.8px !important;
+    text-transform: uppercase !important;
+    color: var(--talk-col, #e6c373) !important;
+}
+
+sc-talk .talk-tag {
+    font-family: 'Teko', sans-serif !important;
+    font-size: 13px !important;
+    letter-spacing: 0.6px !important;
+    text-transform: uppercase !important;
+    padding: 1px 8px !important;
+    border-radius: 6px 0 !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: #b8b2a6 !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Variante inversée (interlocuteur à droite) */
+sc-talk.is-right {
+    flex-direction: row-reverse !important;
+    border-left: 1px solid #3a3a42 !important;
+    border-right: 4px solid var(--talk-col, #e6c373) !important;
+    border-radius: 0 14px !important;
+}
+
