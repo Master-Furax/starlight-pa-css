@@ -8315,5 +8315,3 @@ html body#modernbb .sc-ls-rel-text::-webkit-scrollbar-thumb {
     background: var(--rel-grp, #d89b3c) !important;
     border-radius: 4px !important;
 }
-.sc-predef-toggle { display: none !important; }
-.sc-predef-box:has(.sc-predef-toggle:checked) { ... }
