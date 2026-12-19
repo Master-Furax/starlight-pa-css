@@ -8296,3 +8296,22 @@ html body#modernbb a.sc-action-btn:hover {
     border-color: #ffffff !important;
 }
 
+/* =========================================================
+   LIMITATION DE HAUTEUR + SCROLL SUR LES DESCRIPTIONS DE LIENS
+   ========================================================= */
+html body#modernbb .sc-ls-rel-text {
+    max-height: 92px !important;
+    overflow-y: auto !important;
+    padding-right: 6px !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: var(--rel-grp, #d89b3c) rgba(0, 0, 0, 0.1) !important;
+}
+
+html body#modernbb .sc-ls-rel-text::-webkit-scrollbar {
+    width: 4px !important;
+}
+
+html body#modernbb .sc-ls-rel-text::-webkit-scrollbar-thumb {
+    background: var(--rel-grp, #d89b3c) !important;
+    border-radius: 4px !important;
+}
