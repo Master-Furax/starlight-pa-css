@@ -2022,7 +2022,7 @@ html body#modernbb .sc-arstek-com[class*="grp-"] .sc-ac-send {
     align-self: flex-end !important;
     background: #29231b !important;
     color: #f4efe6 !important;
-    border: 1px solid rgba(255, 176, 31, 0.4) !important;
+    border: 1px solid color-mix(in srgb, var(--ac-grp, #ffb01f) 45%, transparent) !important;
     border-right: 3px solid #ffb01f !important;
     border-radius: 14px 0 14px 14px !important;
 }
@@ -2122,8 +2122,8 @@ html body#modernbb .sc-arstek-com:has(.sc-ac-theme-btn input:checked) .sc-ac-msg
 html body#modernbb .sc-arstek-com:has(.sc-ac-theme-btn input:checked) .sc-ac-msg.out {
     background: #f5e6cc !important;
     color: #19191c !important;
-    border-color: #d89b3c !important;
-    border-right: 3px solid #d89b3c !important;
+    border: 1px solid color-mix(in srgb, var(--ac-grp, #d89b3c) 45%, transparent) !important;
+    border-right: 4px solid var(--ac-grp, #d89b3c) !important;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08) !important;
 }
 
