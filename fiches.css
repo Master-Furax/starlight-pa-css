@@ -8312,5 +8312,5 @@ html body#modernbb .sc-ls-rel-text::-webkit-scrollbar-thumb {
 html body#modernbb .sc-body > .sc-text-box:has(~ .sc-player-section):not(:has(~ .sc-text-box ~ .sc-player-section)) {
     max-height: 450px !important;
     height: auto !important;
-    overflow-y: visible !important;
+    overflow-y: auto !important;
 }
