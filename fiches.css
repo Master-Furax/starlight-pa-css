@@ -8269,3 +8269,30 @@ sc-astra .astra-code {
 sc-astra strong {
     color: var(--astra-col) !important;
 }
+
+
+/* Bouton d'action biseauté dans les en-têtes (.sc-action-btn) */
+html body#modernbb a.sc-action-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 4px 14px !important;
+    background: #212126 !important;
+    color: #e6c373 !important;
+    border: 1.5px solid #e6c373 !important;
+    border-radius: 10px 0 !important;
+    font-family: 'Teko', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.9px !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+}
+
+html body#modernbb a.sc-action-btn:hover {
+    background: linear-gradient(90deg, #4e386a 0%, #c94668 55%, #d6a456 100%) !important;
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
