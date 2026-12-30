@@ -1995,8 +1995,8 @@ html body#modernbb #postingbox fieldset.fields1 > dl {
 }
 
 html body#modernbb #message-box {
-    width: calc(100% - 268px) !important;
-    flex: 1 1 calc(100% - 268px) !important;
+    width: calc(100% - 258px) !important;
+    flex: 1 1 calc(100% - 258px) !important;
     clear: none !important;
     float: none !important;
     margin: 0 !important;
@@ -2010,9 +2010,9 @@ html body#modernbb #smiley-box {
     border: 1px solid var(--border-grey) !important;
     border-radius: 14px 0 !important;
     padding: 8px !important;
-    width: 250px !important;
-    min-width: 250px !important;
-    flex: 0 0 250px !important;
+    width: 240px !important;
+    min-width: 240px !important;
+    flex: 0 0 240px !important;
     clear: none !important;
     float: none !important;
     margin: 34px 0 0 0 !important; /* Aligne le bloc avec l'éditeur */
