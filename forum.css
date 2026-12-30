@@ -5906,8 +5906,8 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
 .postbody img[src*="smiles"] {
     width: auto !important;
     height: auto !important;
-    max-width: 32px !important;
-    max-height: 32px !important;
+    max-width: 70px !important;
+    max-height: 70px !important;
     display: inline-block !important;
     vertical-align: middle !important;
 }
