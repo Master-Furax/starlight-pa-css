@@ -2020,14 +2020,15 @@ html body#modernbb #smiley-box {
 }
 
 /* 3. Corrige la hauteur coupée de l'iframe des smileys */
+html body#modernbb #smiley-box #smileyContainer,
 html body#modernbb #smiley-box iframe,
 html body#modernbb #smilies_box {
     background-color: #d8d2c7 !important;
     border: 1px solid var(--border-grey) !important;
     border-radius: 10px 0 !important;
     width: 100% !important;
+    box-sizing: border-box !important; 
     height: 250px !important; /* Rétablit une hauteur complète pour éviter la coupure */
-    box-sizing: border-box !important;
     overflow-x: hidden !important;
 }
 
