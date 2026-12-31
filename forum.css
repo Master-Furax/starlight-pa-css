@@ -1980,37 +1980,22 @@ html body#modernbb .sceditor-container.sourceMode textarea {
     padding: 10px !important;
 }
 
-/* 2. Alignement côte à côte propre de l'éditeur (#message-box) et des smileys (#smiley-box) */
+/* Empêcher la zone de texte de passer sous la boîte de smileys */
 html body#modernbb #postingbox fieldset.fields1 {
     display: flex !important;
     flex-wrap: wrap !important;
-    justify-content: space-between !important;
-    align-items: flex-start !important;
-    gap: 14px !important;
-}
-
-/* Empêcher la zone de texte de passer sous la boîte de smileys */
-html body#modernbb *:has(> #smiley-box) {
-    display: flex !important;
-    flex-wrap: nowrap !important;
     align-items: flex-start !important;
     gap: 16px !important;
 }
 
-html body#modernbb *:has(> #smiley-box) > br {
-    display: none !important;
+/* Le titre du message prend toute la 1re ligne */
+html body#modernbb #postingbox fieldset.fields1 > dl {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    margin-bottom: 0 !important;
 }
 
-html body#modernbb #message-box {
-    width: auto !important;
-    min-width: 0 !important;
-    flex: 1 1 auto !important;
-    clear: none !important;
-    float: none !important;
-    margin: 0 !important;
-    box-sizing: border-box !important;
-}
-
+/* La boîte de smileys (240px) et l'éditeur se partagent la 2e ligne */
 html body#modernbb #smiley-box {
     background: #1e1e20 !important;
     background-color: #1e1e20 !important;
@@ -2023,10 +2008,19 @@ html body#modernbb #smiley-box {
     flex: 0 0 240px !important;
     clear: none !important;
     float: none !important;
-    margin: 34px 0 0 0 !important; /* Aligne le bloc avec l'éditeur */
+    margin: 34px 0 0 0 !important;
     box-sizing: border-box !important;
 }
 
+html body#modernbb #message-box {
+    width: calc(100% - 256px) !important;
+    min-width: 0 !important;
+    flex: 1 1 calc(100% - 256px) !important;
+    clear: none !important;
+    float: none !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
 
 /* 3. Corrige la hauteur coupée de l'iframe des smileys */
 html body#modernbb #smiley-box #smileyContainer,
