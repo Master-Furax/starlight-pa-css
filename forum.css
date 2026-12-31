@@ -6412,15 +6412,21 @@ html body#modernbb .tooltip-overlay {
     font-size: 13px;
 }
 
-/* Empêcher les codes HTML externes de déborder de la zone de message sur mobile/petit écran */
-html body#modernbb .contenu-message-arte > div,
-html body#modernbb .contenu-message-arte > table,
-html body#modernbb .contenu-message-arte > center > div,
-html body#modernbb .contenu-message-arte > center > table,
-html body#modernbb .postbody .content > div,
-html body#modernbb .postbody .content > table {
+/* Empêcher tous les codes HTML externes de déborder de la zone de message sur mobile */
+html body#modernbb .contenu-message-arte,
+html body#modernbb .postbody .content {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+html body#modernbb .contenu-message-arte :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]),
+html body#modernbb .postbody .content :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]) {
     max-width: 100% !important;
     box-sizing: border-box !important;
+}
+
+html body#modernbb .contenu-message-arte > :is(div, table, center):not([class*="sc-"]):not([class*="arstek"]),
+html body#modernbb .contenu-message-arte > center > :is(div, table):not([class*="sc-"]):not([class*="arstek"]) {
     overflow-x: auto !important;
 }
 
@@ -6429,18 +6435,5 @@ html body#modernbb .postbody .content img {
     max-width: 100% !important;
     height: auto !important;
 }
-
-
-/* Supprime les sauts de ligne automatiques dans .forum-users-online si besoin */
-.vf-bottom-bar .forum-users-online br {
-    display: none;
-}
-
-/* Masquer le champ "Avatars aléatoires" dans le mini-profil des messages */
-html body#modernbb div.infos-hover-arte > div.sc-post-hover-row:has(.sc-post-hover-val a) {
-    display: none !important;
-}
-
-
 
 
