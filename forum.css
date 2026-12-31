@@ -6412,25 +6412,28 @@ html body#modernbb .tooltip-overlay {
     font-size: 13px;
 }
 
-/* Empêcher tous les codes HTML externes de déborder de la zone de message sur mobile */
+/* Forcer TOUS les conteneurs de message et codes HTML externes à rentrer dans l'écran mobile */
+html body#modernbb .un-message-artemis,
+html body#modernbb .corps-message-arte,
 html body#modernbb .contenu-message-arte,
-html body#modernbb .postbody .content,
-html body#modernbb .postbody {
-    min-width: 0 !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-}
-
-html body#modernbb .contenu-message-arte :is(div, table, center, section, article)[id]:not([class*="sc-"]):not([class*="arstek"]),
-html body#modernbb .contenu-message-arte :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]),
-html body#modernbb .postbody .content :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]) {
+html body#modernbb .post,
+html body#modernbb .postbody,
+html body#modernbb .postbody .content {
     min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
 
-html body#modernbb .contenu-message-arte > :is(div, table, center):not([class*="sc-"]):not([class*="arstek"]),
-html body#modernbb .contenu-message-arte > center > :is(div, table):not([class*="sc-"]):not([class*="arstek"]) {
+html body#modernbb div.un-message-artemis div.contenu-message-arte :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]),
+html body#modernbb div.postbody div.content :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]) {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: auto !important;
+    box-sizing: border-box !important;
+}
+
+html body#modernbb div.un-message-artemis div.contenu-message-arte > :is(div, table, center):not([class*="sc-"]):not([class*="arstek"]),
+html body#modernbb div.un-message-artemis div.contenu-message-arte > center > :is(div, table):not([class*="sc-"]):not([class*="arstek"]) {
     overflow-x: auto !important;
 }
 
