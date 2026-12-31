@@ -6414,13 +6414,17 @@ html body#modernbb .tooltip-overlay {
 
 /* Empêcher tous les codes HTML externes de déborder de la zone de message sur mobile */
 html body#modernbb .contenu-message-arte,
-html body#modernbb .postbody .content {
+html body#modernbb .postbody .content,
+html body#modernbb .postbody {
+    min-width: 0 !important;
     max-width: 100% !important;
     overflow-x: hidden !important;
 }
 
+html body#modernbb .contenu-message-arte :is(div, table, center, section, article)[id]:not([class*="sc-"]):not([class*="arstek"]),
 html body#modernbb .contenu-message-arte :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]),
 html body#modernbb .postbody .content :is(div, table, center, section, article):not([class*="sc-"]):not([class*="arstek"]) {
+    min-width: 0 !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
 }
