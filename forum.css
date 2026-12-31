@@ -6446,4 +6446,61 @@ html body#modernbb .postbody .content img {
     height: auto !important;
 }
 
+/* ==========================================================================
+   FINALISATION ÉDITEUR & BOÎTE SMILEYS 240PX CÔTE À CÔTE (PRIORITÉ MAXIMALE)
+   ========================================================================== */
+html body#modernbb #postingbox fieldset.fields1 {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+html body#modernbb #postingbox fieldset.fields1 > dl {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    margin-bottom: 4px !important;
+}
+
+html body#modernbb #postingbox #parent_editor_simple {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Boîte de smileys verrouillée à 240px sur toutes les pages (Répondre, Éditer, Signature) */
+html body#modernbb #postingbox #smiley-box,
+html body#modernbb #postingbox fieldset.fields1 > #smiley-box,
+html body#modernbb #postingbox #parent_editor_simple > #smiley-box {
+    flex: 0 0 240px !important;
+    width: 240px !important;
+    min-width: 240px !important;
+    max-width: 240px !important;
+    margin: 0 !important;
+    float: none !important;
+    clear: none !important;
+    box-sizing: border-box !important;
+}
+
+/* Zone de texte SCEditor calée exactement sur l'espace restant à droite */
+html body#modernbb #postingbox #message-box,
+html body#modernbb #postingbox fieldset.fields1 > #message-box,
+html body#modernbb #postingbox #parent_editor_simple > #message-box {
+    flex: 1 1 calc(100% - 256px) !important;
+    width: calc(100% - 256px) !important;
+    min-width: 0 !important;
+    max-width: calc(100% - 256px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+    clear: none !important;
+    box-sizing: border-box !important;
+}
+
 
