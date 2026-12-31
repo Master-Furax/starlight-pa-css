@@ -1989,14 +1989,19 @@ html body#modernbb #postingbox fieldset.fields1 {
     gap: 14px !important;
 }
 
-html body#modernbb #postingbox fieldset.fields1 > dl {
-    width: 100% !important;
-    flex: 0 0 100% !important;
+/* Empêcher la zone de texte de passer sous la boîte de smileys */
+html body#modernbb #postingbox fieldset.fields1,
+html body#modernbb #postingbox #parent_editor_simple {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
 }
 
 html body#modernbb #message-box {
-    width: calc(100% - 258px) !important;
-    flex: 1 1 calc(100% - 258px) !important;
+    width: auto !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
     clear: none !important;
     float: none !important;
     margin: 0 !important;
