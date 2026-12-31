@@ -5905,10 +5905,24 @@ html body#modernbb .reponse-rapide-artemis .sceditor-container textarea {
     object-position: top center !important;
 }
 
-/* Empêche les smileys de s'étirer à 100% dans les messages */
-.message-contenu-arte img[src*="smiles"],
+/* 1. Emojis standards (marteau, vague, microscope, etc.) : verrouillés à la taille du texte (20px) */
 .message-contenu-arte img.emojione,
-.postbody img[src*="smiles"] {
+.postbody img.emojione,
+.message-contenu-arte img.emoji,
+.postbody img.emoji,
+.message-contenu-arte img[src*="twemoji"],
+.postbody img[src*="twemoji"] {
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    display: inline-block !important;
+    vertical-align: -0.2em !important;
+}
+
+/* 2. Émotes personnalisées du forum (chats, smileys) : taille d'origine jusqu'à 70px max sans zoomer les petites */
+.message-contenu-arte img[src*="smiles"]:not(.emojione):not(.emoji),
+.postbody img[src*="smiles"]:not(.emojione):not(.emoji) {
     width: auto !important;
     height: auto !important;
     max-width: 70px !important;
