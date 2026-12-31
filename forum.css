@@ -6412,6 +6412,25 @@ html body#modernbb .tooltip-overlay {
     font-size: 13px;
 }
 
+/* Empêcher les codes HTML externes de déborder de la zone de message sur mobile/petit écran */
+html body#modernbb .contenu-message-arte > div,
+html body#modernbb .contenu-message-arte > table,
+html body#modernbb .contenu-message-arte > center > div,
+html body#modernbb .contenu-message-arte > center > table,
+html body#modernbb .postbody .content > div,
+html body#modernbb .postbody .content > table {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: auto !important;
+}
+
+html body#modernbb .contenu-message-arte img,
+html body#modernbb .postbody .content img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+
 /* Supprime les sauts de ligne automatiques dans .forum-users-online si besoin */
 .vf-bottom-bar .forum-users-online br {
     display: none;
