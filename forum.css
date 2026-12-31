@@ -1990,12 +1990,15 @@ html body#modernbb #postingbox fieldset.fields1 {
 }
 
 /* Empêcher la zone de texte de passer sous la boîte de smileys */
-html body#modernbb #postingbox fieldset.fields1,
-html body#modernbb #postingbox #parent_editor_simple {
+html body#modernbb *:has(> #smiley-box) {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: flex-start !important;
     gap: 16px !important;
+}
+
+html body#modernbb *:has(> #smiley-box) > br {
+    display: none !important;
 }
 
 html body#modernbb #message-box {
@@ -2023,6 +2026,7 @@ html body#modernbb #smiley-box {
     margin: 34px 0 0 0 !important; /* Aligne le bloc avec l'éditeur */
     box-sizing: border-box !important;
 }
+
 
 /* 3. Corrige la hauteur coupée de l'iframe des smileys */
 html body#modernbb #smiley-box #smileyContainer,
